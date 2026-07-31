@@ -58,5 +58,6 @@ aliases: [lessons]
 | [[frontend-validator-vs-input-mask\|Máscara aceita formato que o validador rejeita (falso "inválido")]] | validador, mascara, input-mask, isValidPhone, +55, country-code, false-rejection, formulario |
 | [[quota-guard-todos-entry-points\|Regra de limite/quota driblada por entry-point alternativo]] | quota, limite, bypass, entry-point, callback, embedded-signup, service-layer, guard |
 | [[graphify-readonly-repo-scratch-pattern\|graphify sempre cria graphify-out/ no path escaneado — perigoso em repo read-only]] | graphify, read-only, repo empresa, graphify-out, scratch-dir, vendor-exclude, multi-repo, build-all |
+| [[git-push-protection-secret-in-note\|Push bloqueado por secret vazado numa nota (GitHub push protection)]] | push-protection, GH013, secret-scanning, token-leak, hf_, dotenv, env-var, gitignore, git-amend, breadcrumb |
 
 Ver [[routing]] · [[_strategy]] · daily em `daily/`.
