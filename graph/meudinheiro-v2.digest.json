@@ -1,36 +1,17 @@
 {
   "slug": "meudinheiro-v2",
-  "n_nodes": 622,
-  "n_edges": 1301,
-  "n_comms": 35,
+  "n_nodes": 653,
+  "n_edges": 1348,
+  "n_comms": 43,
   "top_comms": [
     {
       "id": 0,
-      "label": "modules",
-      "size": 121,
-      "dirs": {
-        "modules": 52,
-        "components": 42,
-        "app": 22,
-        "lib": 5
-      },
-      "samples": [
-        "page.tsx",
-        "page.tsx",
-        "page.tsx",
-        "page.tsx",
-        "utils.ts",
-        "page.tsx"
-      ]
-    },
-    {
-      "id": 1,
       "label": "app",
-      "size": 73,
+      "size": 76,
       "dirs": {
         "app": 57,
-        "lib": 9,
-        "server": 7
+        "server": 10,
+        "lib": 9
       },
       "samples": [
         "executeRoute()",
@@ -42,7 +23,7 @@
       ]
     },
     {
-      "id": 2,
+      "id": 1,
       "label": "modules",
       "size": 50,
       "dirs": {
@@ -58,20 +39,40 @@
       ]
     },
     {
-      "id": 3,
-      "label": "modules",
-      "size": 30,
+      "id": 2,
+      "label": "components",
+      "size": 40,
       "dirs": {
-        "modules": 27,
-        "server": 3
+        "components": 20,
+        "app": 12,
+        "modules": 7,
+        "lib": 1
       },
       "samples": [
-        "simulations.ts",
-        "SimulationsService",
-        "simulations-service.ts",
-        "SimulationsRepository",
-        "SimulationsController",
-        "simulations-controller.ts"
+        "page.tsx",
+        "page.tsx",
+        "page.tsx",
+        "operation-form.tsx",
+        "dialog.tsx",
+        "input.tsx"
+      ]
+    },
+    {
+      "id": 3,
+      "label": "app",
+      "size": 30,
+      "dirs": {
+        "app": 13,
+        "modules": 10,
+        "components": 7
+      },
+      "samples": [
+        "page.tsx",
+        "card.tsx",
+        "page.tsx",
+        "Card",
+        "CardContent",
+        "sankey-section.tsx"
       ]
     },
     {
@@ -93,38 +94,55 @@
     {
       "id": 5,
       "label": "modules",
-      "size": 25,
+      "size": 27,
       "dirs": {
-        "modules": 25
+        "modules": 27
       },
       "samples": [
-        "CategoriesRepository",
-        "categories-service.ts",
-        "CategoriesService",
-        "categories-controller.ts",
-        "CategoriesController",
-        "categories.dto.ts"
+        "SimulationsService",
+        "simulations-service.ts",
+        "SimulationsRepository",
+        "SimulationsController",
+        "simulations-controller.ts",
+        "simulations.dto.ts"
       ]
     },
     {
       "id": 6,
       "label": "modules",
-      "size": 23,
+      "size": 24,
       "dirs": {
-        "modules": 12,
-        "app": 11
+        "modules": 17,
+        "app": 4,
+        "lib": 3
       },
       "samples": [
         "page.tsx",
-        "dashboard.ts",
-        "sankey-section.tsx",
-        "ExchangeRates",
-        "bar-tooltip.tsx",
-        "exchange-rates-widget.tsx"
+        "utils.ts",
+        "formatCurrency()",
+        "account-investment-form.tsx",
+        "update-value-dialog.tsx",
+        "account-investment-card.tsx"
       ]
     },
     {
       "id": 7,
+      "label": "modules",
+      "size": 24,
+      "dirs": {
+        "modules": 24
+      },
+      "samples": [
+        "transfers-service.ts",
+        "TransfersRepository",
+        "TransfersService",
+        "transfers-controller.ts",
+        "TransfersController",
+        "transfers.dto.ts"
+      ]
+    },
+    {
+      "id": 8,
       "label": "modules",
       "size": 23,
       "dirs": {
@@ -142,23 +160,25 @@
       ]
     },
     {
-      "id": 8,
-      "label": "tsconfig.json",
+      "id": 9,
+      "label": "modules",
       "size": 20,
       "dirs": {
-        "tsconfig.json": 20
+        "modules": 11,
+        "components": 6,
+        "app": 3
       },
       "samples": [
-        "compilerOptions",
-        "tsconfig.json",
-        "paths",
-        "target",
-        "lib",
-        "allowJs"
+        "button.tsx",
+        "Button",
+        "simulation-card.tsx",
+        "simulation-form.tsx",
+        "page.tsx",
+        "textarea.tsx"
       ]
     },
     {
-      "id": 9,
+      "id": 10,
       "label": "components",
       "size": 19,
       "dirs": {
@@ -175,7 +195,7 @@
       ]
     },
     {
-      "id": 10,
+      "id": 11,
       "label": "components.json",
       "size": 18,
       "dirs": {
@@ -191,23 +211,7 @@
       ]
     },
     {
-      "id": 11,
-      "label": "modules",
-      "size": 18,
-      "dirs": {
-        "modules": 18
-      },
-      "samples": [
-        "transfers-service.ts",
-        "TransfersRepository",
-        "TransfersService",
-        "transfers-controller.ts",
-        "transfers.dto.ts",
-        "CreateTransferDto"
-      ]
-    },
-    {
-      "id": 12,
+      "id": 13,
       "label": "modules",
       "size": 17,
       "dirs": {
@@ -223,36 +227,35 @@
       ]
     },
     {
-      "id": 13,
-      "label": "server",
-      "size": 16,
+      "id": 14,
+      "label": "modules",
+      "size": 17,
       "dirs": {
-        "server": 10,
-        "modules": 6
+        "modules": 17
       },
       "samples": [
-        "finance.ts",
-        "dashboard-controller.ts",
-        "DashboardService",
-        "DashboardController",
-        ".constructor()",
-        ".constructor()"
+        "categories-service.ts",
+        "CategoriesService",
+        "categories-controller.ts",
+        "CategoriesController",
+        "categories.dto.ts",
+        "CreateCategoryDto"
       ]
     },
     {
-      "id": 14,
+      "id": 12,
       "label": "modules",
-      "size": 16,
+      "size": 17,
       "dirs": {
-        "modules": 16
+        "modules": 17
       },
       "samples": [
-        "dashboard-service.ts",
-        "resolvePeriods()",
-        "previousPeriodFor()",
-        "dashboard.dto.ts",
-        "DashboardSummaryDto",
-        ".getSummary()"
+        "asset-form.tsx",
+        "asset-card.tsx",
+        "asset.ts",
+        "Asset",
+        "asset-icon.tsx",
+        "Operation"
       ]
     }
   ],

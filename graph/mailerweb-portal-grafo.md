@@ -7,7 +7,7 @@ audience: ai
 source: graphify
 status: active
 confidence: high
-last_verified: 2026-06-19
+last_verified: 2026-07-30
 token_policy: summary-first
 tags: [graph, code, mailerweb-portal]
 aliases: [mailerweb-portal-graph]

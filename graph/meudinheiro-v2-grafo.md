@@ -7,7 +7,7 @@ audience: ai
 source: graphify
 status: active
 confidence: high
-last_verified: 2026-06-19
+last_verified: 2026-07-30
 token_policy: summary-first
 tags: [graph, code, meudinheiro-v2]
 aliases: [meudinheiro-v2-graph]
@@ -15,28 +15,28 @@ aliases: [meudinheiro-v2-graph]
 
 # meudinheiro-v2 — grafo de código
 
-> Estrutura real do código (graphify, AST). **622 nós · 1301 arestas · 35 módulos**.
+> Estrutura real do código (graphify, AST). **653 nós · 1348 arestas · 43 módulos**.
 > Mapa do projeto: [[meudinheiro-v2]] · relatório bruto: `graph/meudinheiro-v2/GRAPH_REPORT.md` · grafo: `graph/meudinheiro-v2/graph.json`.
 
 ## Módulos (comunidades, nomeadas pela pasta dominante)
 
 | Módulo | Nós | Pastas | Exemplos |
 |--------|-----|--------|----------|
-| **modules** | 121 | modules (52), components (42), app (22) | `page.tsx`, `page.tsx`, `page.tsx`, `page.tsx` |
-| **app** | 73 | app (57), lib (9), server (7) | `executeRoute()`, `auth.ts`, `http.ts`, `getCurrentUserFromHeaders()` |
+| **app** | 76 | app (57), server (10), lib (9) | `executeRoute()`, `auth.ts`, `http.ts`, `getCurrentUserFromHeaders()` |
 | **modules** | 50 | modules (50) | `InvestmentsRepository`, `InvestmentsService`, `investments-service.ts`, `InvestmentsController` |
-| **modules** | 30 | modules (27), server (3) | `simulations.ts`, `SimulationsService`, `simulations-service.ts`, `SimulationsRepository` |
+| **components** | 40 | components (20), app (12), modules (7) | `page.tsx`, `page.tsx`, `page.tsx`, `operation-form.tsx` |
+| **app** | 30 | app (13), modules (10), components (7) | `page.tsx`, `card.tsx`, `page.tsx`, `Card` |
 | **package.json** | 28 | package.json (28) | `dependencies`, `next`, `react`, `react-dom` |
-| **modules** | 25 | modules (25) | `CategoriesRepository`, `categories-service.ts`, `CategoriesService`, `categories-controller.ts` |
-| **modules** | 23 | modules (12), app (11) | `page.tsx`, `dashboard.ts`, `sankey-section.tsx`, `ExchangeRates` |
+| **modules** | 27 | modules (27) | `SimulationsService`, `simulations-service.ts`, `SimulationsRepository`, `SimulationsController` |
+| **modules** | 24 | modules (17), app (4), lib (3) | `page.tsx`, `utils.ts`, `formatCurrency()`, `account-investment-form.tsx` |
+| **modules** | 24 | modules (24) | `transfers-service.ts`, `TransfersRepository`, `TransfersService`, `transfers-controller.ts` |
 | **modules** | 23 | modules (18), server (3), lib (2) | `auth-service.ts`, `auth.ts`, `auth-controller.ts`, `AuthService` |
-| **tsconfig.json** | 20 | tsconfig.json (20) | `compilerOptions`, `tsconfig.json`, `paths`, `target` |
+| **modules** | 20 | modules (11), components (6), app (3) | `button.tsx`, `Button`, `simulation-card.tsx`, `simulation-form.tsx` |
 | **components** | 19 | components (14), app (5) | `use-toast.ts`, `layout.tsx`, `toaster.tsx`, `providers.tsx` |
 | **components.json** | 18 | components.json (18) | `components.json`, `tailwind`, `aliases`, `$schema` |
-| **modules** | 18 | modules (18) | `transfers-service.ts`, `TransfersRepository`, `TransfersService`, `transfers-controller.ts` |
 | **modules** | 17 | modules (17) | `accounts-service.ts`, `AccountsService`, `accounts-controller.ts`, `AccountsController` |
-| **server** | 16 | server (10), modules (6) | `finance.ts`, `dashboard-controller.ts`, `DashboardService`, `DashboardController` |
-| **modules** | 16 | modules (16) | `dashboard-service.ts`, `resolvePeriods()`, `previousPeriodFor()`, `dashboard.dto.ts` |
+| **modules** | 17 | modules (17) | `categories-service.ts`, `CategoriesService`, `categories-controller.ts`, `CategoriesController` |
+| **modules** | 17 | modules (17) | `asset-form.tsx`, `asset-card.tsx`, `asset.ts`, `Asset` |
 
 ## Hubs (god nodes — maior conectividade)
 

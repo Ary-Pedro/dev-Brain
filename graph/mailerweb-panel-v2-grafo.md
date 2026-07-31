@@ -7,7 +7,7 @@ audience: ai
 source: graphify
 status: active
 confidence: high
-last_verified: 2026-06-19
+last_verified: 2026-07-30
 token_policy: summary-first
 tags: [graph, code, mailerweb-panel-v2]
 aliases: [mailerweb-panel-v2-graph]
@@ -15,45 +15,45 @@ aliases: [mailerweb-panel-v2-graph]
 
 # mailerweb-panel-v2 — grafo de código
 
-> Estrutura real do código (graphify, AST). **20746 nós · 38750 arestas · 1095 módulos**.
+> Estrutura real do código (graphify, AST). **32490 nós · 53748 arestas · 2031 módulos**.
 > Mapa do projeto: [[mailerweb-panel-v2]] · relatório bruto: `graph/mailerweb-panel-v2/GRAPH_REPORT.md` · grafo: `graph/mailerweb-panel-v2/graph.json`.
 
 ## Módulos (comunidades, nomeadas pela pasta dominante)
 
 | Módulo | Nós | Pastas | Exemplos |
 |--------|-----|--------|----------|
-| **apps/campaigns** | 380 | apps/campaigns (196), apps/metrics (38), apps/message_queue (31) | `TenantFactory()`, `AdminUserFactory()`, `Campaign`, `CampaignContact` |
-| **apps/contacts** | 354 | apps/contacts (69), apps/chat (53), apps/tenants (32) | `Tenant`, `Contact`, `User`, `Instance` |
-| **frontend** | 307 | frontend (307) | `useToast()`, `ToastProvider.jsx`, `useConfirm()`, `ConfirmDialog.jsx` |
-| **apps/billing** | 301 | apps/billing (159), apps/core (49), apps/webhooks (47) | `TenantsClient`, `IsPlatformAdmin`, `MessagingClient`, `AsaasAdapter` |
-| **apps/affiliates** | 242 | apps/affiliates (242) | `Affiliate`, `AffiliateProgram`, `Referral`, `Commission` |
-| **apps/contacts** | 224 | apps/contacts (117), apps/igaming (22), apps/tenants (13) | `APITestCase`, `ContactViewSetMixin`, `ImportExecuteActionTest`, `TestCampaignReport` |
-| **frontend** | 218 | frontend (218) | `api`, `client.js`, `CampaignWizard.jsx`, `campaigns.js` |
-| **apps/metrics** | 206 | apps/metrics (95), apps/accounts (70), apps/community (15) | `urls.py`, `APIView`, `views.py`, `UnsubscribeService` |
-| **apps/accounts** | 186 | apps/accounts (41), apps/core (38), apps/message_queue (30) | `UserFactory()`, `TestUserAPI`, `test_billing_settings_api.py`, `TestTransactionAPI` |
-| **apps/resellers** | 177 | apps/resellers (171), apps/billing (2), apps/core (2) | `Reseller`, `__init__.py`, `tenant_management_service.py`, `config_gateway_service.py` |
-| **apps/billing** | 174 | apps/billing (132), apps/metrics (11), apps/contacts (8) | `Plan`, `Subscription`, `models.py`, `serializers.py` |
-| **frontend** | 151 | frontend (151) | `index.js`, `admin.js`, `adminApi`, `instancesApi` |
-| **apps/core** | 149 | apps/core (43), apps/messaging (34), apps/contacts (17) | `EventBus`, `models.py`, `events.py`, `InstanceViewSetTestCase` |
-| **apps/core** | 147 | apps/core (45), apps/automations (35), apps/chat (29) | `BaseModel`, `admin.py`, `sanitize_json_metadata()`, `models.py` |
-| **frontend** | 137 | frontend (137) | `useAuth()`, `AuthContext.jsx`, `SessionsPage.jsx`, `AutomationBuilderPage.jsx` |
+| **apps/integrations** | 440 | apps/integrations (127), apps/ai_engine (112), apps/metrics (59) | `TenantsClient`, `IsTenantUser`, `APIView`, `IsTenantAdmin` |
+| **frontend** | 382 | frontend (382) | `useToast()`, `useConfirm()`, `useAuth()`, `ConfirmDialog.jsx` |
+| **apps/webhooks** | 370 | apps/webhooks (95), apps/billing (93), apps/core (69) | `ContactsClient`, `MessagingClient`, `ChatClient`, `AccountsClient` |
+| **apps/automations** | 365 | apps/automations (61), apps/crm (39), apps/accounts (36) | `.reverse()`, `TestCRMViews`, `test_admin_contacts_views.py`, `ManualTaskViewSetTests` |
+| **apps/messaging** | 340 | apps/messaging (108), apps/contacts (72), apps/webhooks (39) | `EventBus`, `BillingClient`, `TenantBaseModel`, `AIClient` |
+| **frontend** | 325 | frontend (325) | `campaigns.js`, `WaTemplateFormModal.jsx`, `ABTestBuilder.jsx`, `CampaignReport.jsx` |
+| **apps/igaming** | 270 | apps/igaming (63), apps/ai_engine (32), apps/integrations (29) | `TenantFactory()`, `ContactFactory()`, `ResellerFactory()`, `InstanceFactory()` |
+| **frontend** | 239 | frontend (239) | `index.js`, `Modal.jsx`, `Modal()`, `LoadingState.jsx` |
+| **apps/accounts** | 171 | apps/accounts (111), apps/messaging (13), apps/community (11) | `UserFactory()`, `AdminUserFactory()`, `TestUserAPI`, `initialize_default_roles()` |
+| **apps/contacts** | 168 | apps/contacts (81), apps/chat (26), apps/crm (26) | `APITestCase`, `ContactViewSetMixin`, `test_contact_actions.py`, `PipelineActionTest` |
+| **apps/automations** | 166 | apps/automations (30), apps/campaigns (27), apps/contacts (25) | `TestCase`, `TestTenantIsolationClients`, `ABTestingServiceTests`, `ABQuotaValidationTests` |
+| **frontend** | 164 | frontend (164) | `ContactDetailModal.jsx`, `AdminClientsPage.jsx`, `ContactsTab.jsx`, `index.js` |
+| **frontend** | 163 | frontend (163) | `client.js`, `admin.js`, `adminApi`, `AdminHelpdeskPage.jsx` |
+| **frontend** | 159 | frontend (159) | `api`, `media.js`, `NodePropertiesPanel.jsx`, `mediaApi` |
+| **apps/affiliates** | 155 | apps/affiliates (152), apps/accounts (3) | `Affiliate`, `AffiliateProgram`, `Referral`, `Commission` |
 
 ## Hubs (god nodes — maior conectividade)
 
 | Símbolo | Grau | Arquivo |
 |---------|------|---------|
-| `TestCase` | 540 | `` |
-| `TenantFactory()` | 418 | `apps/core/tests/factories.py` |
-| `index.js` | 361 | `frontend/src/services/api/index.js` |
-| `EventBus` | 330 | `apps/core/event_bus.py` |
-| `Tenant` | 270 | `apps/tenants/models.py` |
-| `AutomationEngine` | 197 | `apps/automations/engine.py` |
-| `Contact` | 194 | `apps/contacts/models.py` |
-| `useToast()` | 188 | `frontend/src/components/ui/ToastProvider.jsx` |
-| `UserFactory()` | 167 | `apps/core/tests/factories.py` |
-| `TenantsClient` | 151 | `apps/webhooks/clients/tenants.py` |
-| `User` | 143 | `apps/accounts/models/user.py` |
-| `TenantBaseModel` | 141 | `apps/core/models.py` |
+| `TestCase` | 856 | `` |
+| `TenantFactory()` | 526 | `apps/core/tests/factories.py` |
+| `index.js` | 455 | `frontend/src/services/api/index.js` |
+| `useToast()` | 362 | `frontend/src/components/ui/ToastProvider.jsx` |
+| `.reverse()` | 360 | `apps/campaigns/migrations/0043_populate_strategy.py` |
+| `EventBus` | 334 | `apps/core/event_bus.py` |
+| `TenantsClient` | 268 | `apps/webhooks/clients/tenants.py` |
+| `BillingClient` | 238 | `apps/webhooks/clients/billing.py` |
+| `AutomationEngine` | 231 | `apps/automations/engine.py` |
+| `UserFactory()` | 222 | `apps/core/tests/factories.py` |
+| `ToastProvider.jsx` | 213 | `frontend/src/components/ui/ToastProvider.jsx` |
+| `ContactsClient` | 200 | `apps/webhooks/clients/contacts.py` |
 
 > Hub com grau muito alto + nome genérico = candidato a quebrar em peças menores (ver [[_strategy]]).
 

@@ -20,6 +20,9 @@ graph/*/graph.json
 graph/devspace-merged.json
 graph/*.html
 graph/*/*.html
+# Scratch do build-all.sh — todo repo é construído aqui (fora do repo de código);
+# guarda o cache incremental do graphify. Volátil, não versiona.
+graph/.build-tmp/
 
 # Runtime do sync (snapshot é estado; changelog fica versionado p/ histórico)
 .sync/snapshot.json

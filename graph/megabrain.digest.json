@@ -1,0 +1,353 @@
+{
+  "slug": "megabrain",
+  "n_nodes": 1929,
+  "n_edges": 4353,
+  "n_comms": 146,
+  "top_comms": [
+    {
+      "id": 0,
+      "label": "workers",
+      "size": 106,
+      "dirs": {
+        "workers": 105,
+        "(raiz)": 1
+      },
+      "samples": [
+        "ContentProfileTests",
+        "profiles.py",
+        "Any",
+        "ValueError",
+        "validate_profile_payload()",
+        "legacy_config()"
+      ]
+    },
+    {
+      "id": 1,
+      "label": "workers",
+      "size": 105,
+      "dirs": {
+        "workers": 105
+      },
+      "samples": [
+        "api.py",
+        "Any",
+        "_jsonable()",
+        "_script()",
+        "_dump_model()",
+        "_rows()"
+      ]
+    },
+    {
+      "id": 2,
+      "label": "workers",
+      "size": 78,
+      "dirs": {
+        "workers": 78
+      },
+      "samples": [
+        "script_gen.py",
+        "_call_llm()",
+        "write_episode()",
+        "run()",
+        "_repair_variant_contract()",
+        "_variant_contract_errors()"
+      ]
+    },
+    {
+      "id": 3,
+      "label": "workers",
+      "size": 60,
+      "dirs": {
+        "workers": 49,
+        "workflows": 10,
+        "(raiz)": 1
+      },
+      "samples": [
+        "LLMIndisponivel",
+        "CharacterValidationError",
+        "CreateCharacterWorkflow",
+        "CharacterAlreadyExistsError",
+        "CreateContentWorkflow",
+        "CharacterInput"
+      ]
+    },
+    {
+      "id": 4,
+      "label": "workers",
+      "size": 59,
+      "dirs": {
+        "workers": 59
+      },
+      "samples": [
+        "cli.py",
+        "set_concept_status()",
+        "_category_requires_image()",
+        "publicar()",
+        "scenes_review()",
+        "dispatch()"
+      ]
+    },
+    {
+      "id": 5,
+      "label": "apps/studio",
+      "size": 49,
+      "dirs": {
+        "apps/studio": 49
+      },
+      "samples": [
+        "page.tsx",
+        "ActorTab()",
+        "exactError()",
+        "voices.ts",
+        "NewActorForm",
+        "PersonasTab()"
+      ]
+    },
+    {
+      "id": 6,
+      "label": "tools",
+      "size": 47,
+      "dirs": {
+        "tools": 47
+      },
+      "samples": [
+        "build_studio.py",
+        "Appsmith",
+        "main()",
+        "review_page_widgets()",
+        "text_widget()",
+        "table_widget()"
+      ]
+    },
+    {
+      "id": 7,
+      "label": "apps/studio",
+      "size": 44,
+      "dirs": {
+        "apps/studio": 44
+      },
+      "samples": [
+        "SceneReviewBoard.tsx",
+        "api.ts",
+        "api()",
+        "pt()",
+        "page.tsx",
+        "fileUrl()"
+      ]
+    },
+    {
+      "id": 8,
+      "label": "workers",
+      "size": 34,
+      "dirs": {
+        "workers": 34
+      },
+      "samples": [
+        "VideoGenTests",
+        "animate_scene()",
+        "videogen.py",
+        "VideoGenerationError",
+        "_probe_video()",
+        "_generate_once()"
+      ]
+    },
+    {
+      "id": 9,
+      "label": "workers",
+      "size": 34,
+      "dirs": {
+        "workers": 34
+      },
+      "samples": [
+        "characters.py",
+        "Path",
+        "migrate_legacy_layout()",
+        "capture_cast_versions()",
+        "approval_integrity_errors()",
+        "_identity_sha256()"
+      ]
+    },
+    {
+      "id": 10,
+      "label": "workers",
+      "size": 33,
+      "dirs": {
+        "workers": 33
+      },
+      "samples": [
+        "Path",
+        "script_scenes()",
+        "_script_workdir()",
+        "upload_music()",
+        "_read_json_file()",
+        "_commit_scene_review()"
+      ]
+    },
+    {
+      "id": 11,
+      "label": "apps/studio",
+      "size": 32,
+      "dirs": {
+        "apps/studio": 32
+      },
+      "samples": [
+        "page.tsx",
+        "CriarFlow()",
+        "noticeClass()",
+        "exactError()",
+        "humanize()",
+        "duration()"
+      ]
+    },
+    {
+      "id": 12,
+      "label": "apps/studio",
+      "size": 32,
+      "dirs": {
+        "apps/studio": 32
+      },
+      "samples": [
+        "dependencies",
+        "devDependencies",
+        "package.json",
+        "scripts",
+        "overrides",
+        "name"
+      ]
+    },
+    {
+      "id": 13,
+      "label": "apps/studio",
+      "size": 28,
+      "dirs": {
+        "apps/studio": 28
+      },
+      "samples": [
+        "cn()",
+        "index.ts",
+        "cn.ts",
+        "Input.tsx",
+        "Textarea.tsx",
+        "BlockAssist.tsx"
+      ]
+    },
+    {
+      "id": 14,
+      "label": "workers",
+      "size": 27,
+      "dirs": {
+        "workers": 27
+      },
+      "samples": [
+        "run()",
+        "quality_gate.py",
+        "_unfinished()",
+        "_visual_direction_ok()",
+        "_soap_dialogue_contract_ok()",
+        "_no_causal_self_betrayal()"
+      ]
+    }
+  ],
+  "gods": [
+    {
+      "label": "api.py",
+      "degree": 160,
+      "file": "workers/megabrain/api.py"
+    },
+    {
+      "label": "Any",
+      "degree": 112,
+      "file": "workers/megabrain/api.py"
+    },
+    {
+      "label": "page.tsx",
+      "degree": 59,
+      "file": "apps/studio/app/personagens/page.tsx"
+    },
+    {
+      "label": "LLMIndisponivel",
+      "degree": 57,
+      "file": "workers/megabrain/story/script_gen.py"
+    },
+    {
+      "label": "CharacterValidationError",
+      "degree": 56,
+      "file": "workers/megabrain/story/characters.py"
+    },
+    {
+      "label": "_run_locked()",
+      "degree": 54,
+      "file": "workers/megabrain/media/render.py"
+    },
+    {
+      "label": "CreateCharacterWorkflow",
+      "degree": 53,
+      "file": "workflows/temporal/create_character.py"
+    },
+    {
+      "label": "characters.py",
+      "degree": 53,
+      "file": "workers/megabrain/story/characters.py"
+    },
+    {
+      "label": "render.py",
+      "degree": 53,
+      "file": "workers/megabrain/media/render.py"
+    },
+    {
+      "label": "CharacterAlreadyExistsError",
+      "degree": 52,
+      "file": "workers/megabrain/story/characters.py"
+    },
+    {
+      "label": "CreateContentWorkflow",
+      "degree": 51,
+      "file": "workflows/temporal/create_content.py"
+    },
+    {
+      "label": "CharacterInput",
+      "degree": 50,
+      "file": "workflows/temporal/create_character.py"
+    },
+    {
+      "label": "Settings",
+      "degree": 49,
+      "file": "workers/megabrain/config.py"
+    },
+    {
+      "label": "ContentInput",
+      "degree": 48,
+      "file": "workflows/temporal/create_content.py"
+    },
+    {
+      "label": "_jsonable()",
+      "degree": 45,
+      "file": "workers/megabrain/api.py"
+    },
+    {
+      "label": "script_gen.py",
+      "degree": 45,
+      "file": "workers/megabrain/story/script_gen.py"
+    },
+    {
+      "label": "TTSAdapter",
+      "degree": 45,
+      "file": "workers/megabrain/voice/base.py"
+    },
+    {
+      "label": "cli.py",
+      "degree": 44,
+      "file": "workers/megabrain/cli.py"
+    },
+    {
+      "label": "BaseModel",
+      "degree": 42,
+      "file": ""
+    },
+    {
+      "label": "ContentProfileTests",
+      "degree": 41,
+      "file": "workers/tests/test_profiles.py"
+    }
+  ]
+}

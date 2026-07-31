@@ -8,7 +8,13 @@ Uso:   ~/.local/share/graphify-venv/bin/python summarize.py
 import json, collections, pathlib, re, datetime
 
 GRAPH = pathlib.Path(__file__).parent
-REPOS = ["prontuario", "faculdade-alessandro", "meudinheiro-v2", "mailerweb-portal", "mailerweb-panel-v2"]
+# Fonte da verdade dos repos ativos = build-all.sh. Mantenha em sincronia (ver [[00-graph-index]]).
+# mailerweb-brain NÃO entra: é vault de markdown, build AST-only só extrai ruído
+# (mapeado pela via semântica/LLM + agent mailerweb-bridge — ver map/mailerweb-brain.md).
+REPOS = ["mailerweb-panel-v2", "mailerweb-portal", "meudinheiro-v2", "megabrain"]
+# Grafos que ainda existem no disco mas NÃO são mais reconstruídos (fora do build-all.sh).
+# Ficam listados numa seção "arquivados" do índice, sem serem regenerados.
+ORFAOS = ["prontuario", "faculdade-alessandro"]
 MAILERWEB = {"mailerweb-portal", "mailerweb-panel-v2"}
 TODAY = datetime.date.today().isoformat()
 
@@ -122,18 +128,53 @@ def write_note(d):
     out += user_block + "\n\nVer [[00-graph-index]] · padrões em [[routing]]."
     dest.write_text(out)
 
+def merged_composition():
+    """Composição REAL do devspace-merged.json (por prefixo repo::), lida do artefato."""
+    p = GRAPH / "devspace-merged.json"
+    if not p.exists():
+        return None
+    g = json.loads(p.read_text())
+    nodes = g.get("nodes", [])
+    edges = g.get("links") or g.get("edges") or []
+    per_repo = collections.Counter(
+        n["id"].split("::", 1)[0] for n in nodes if "::" in str(n.get("id", ""))
+    )
+    return {"n_nodes": len(nodes), "n_edges": len(edges), "per_repo": per_repo}
+
 def write_index(digests):
     lines = ["---",
              "type: moc", "scope: global", "brain_policy: dev-brain", "write_policy: dev-brain-only",
              "audience: both", "source: graphify", "status: active",
              f"last_verified: {TODAY}", "token_policy: summary-first", "tags: [meta, graph, moc]",
              "---", "", "# 00-graph-index — grafos de código",
-             "", "> Visão-texto dos grafos graphify. Um nó-resumo por repo + o grafo global.", "",
+             "", "> Visão-texto dos grafos graphify (AST). Um nó-resumo por repo + o grafo global cross-repo.",
+             "> Fonte: `graph/<slug>/graph.json` reconstruído por `build-all.sh`. Repos ativos = array `REPOS` deste diretório.", "",
              "| Repo | Nós | Arestas | Módulos | Nota |", "|------|-----|---------|---------|------|"]
     for d in digests:
         lines.append(f"| {d['slug']} | {d['n_nodes']} | {d['n_edges']} | {d['n_comms']} | [[{d['slug']}-grafo\\|{d['slug']}]] |")
-    lines += ["", "**Grafo global cross-repo:** `graph/devspace-merged.json` (merge dos 5).",
-              "", "Rebuild grafos: `bash graph/build-all.sh` · resumos: `python graph/summarize.py`.",
+
+    comp = merged_composition()
+    if comp:
+        parts = " + ".join(f"{r} ({c})" for r, c in comp["per_repo"].most_common())
+        lines += ["",
+                  f"**Grafo global cross-repo:** `graph/devspace-merged.json` — "
+                  f"**{comp['n_nodes']} nós · {comp['n_edges']} arestas** (merge de {len(comp['per_repo'])} repos).",
+                  "", f"> Composição por repo: {parts}.",
+                  "> Node-ids namespaced por `repo::` (sem colisão entre repos — ver `build-all.sh`)."]
+    else:
+        lines += ["", "**Grafo global cross-repo:** `graph/devspace-merged.json` (gerado por `build-all.sh`)."]
+
+    # Grafos órfãos: existem no disco mas não são mais reconstruídos.
+    orfaos_presentes = [s for s in ORFAOS if (GRAPH / s / "graph.json").exists()]
+    if orfaos_presentes:
+        lines += ["", "## Arquivados (grafos órfãos — não reconstruídos por `build-all.sh`)", "",
+                  "> Repos fora do escopo atual. Contagens congeladas na última build; **não confiar como estado atual**.",
+                  "", "| Repo | Nota |", "|------|------|"]
+        for s in orfaos_presentes:
+            note = f"[[{s}-grafo\\|{s}]]" if (GRAPH / f"{s}-grafo.md").exists() else s
+            lines.append(f"| {s} | {note} |")
+
+    lines += ["", "Rebuild grafos: `bash graph/build-all.sh` · resumos: `python graph/summarize.py`.",
               "", "Camada semântica (embeddings): ver [[hybrid-views]]. Estratégia: [[_strategy]]."]
     (GRAPH / "00-graph-index.md").write_text("\n".join(lines))
 
