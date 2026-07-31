@@ -38,3 +38,5 @@ graphify-out/
 .env
 .env.local
 .env.*
+# ...exceto o template versionado (sem valores reais)
+!.env.example

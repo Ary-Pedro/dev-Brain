@@ -41,7 +41,7 @@ aliases: [lessons]
 | [[django-unique-soft-delete-base-manager\|Campo unique reusado após soft-delete (base_manager)]] | django, unique, soft-delete, duplicate-entry, 1062, sequence, base_manager |
 | [[django-uuid-pk-vs-integerfield\|UUID PK + serializer IntegerField + Number() = links zerados]] | django, uuid, drf, serializer, IntegerField, UUIDField, NaN |
 | [[meta-cloud-api-accepted-not-delivered\|Meta Cloud API: aceita (wamid) mas não entrega]] | meta, whatsapp, cloud-api, wamid, payment, allowlist, 24h-window, template |
-| [[meta-webhook-setup-gotchas\|Meta WABA webhook + Embedded Signup: gotchas]] | meta, webhook, callback-url, append-slash, subscribed_apps, app-domains, config_id, js-sdk |
+| [[meta-webhook-setup-gotchas\|Meta WABA webhook + Embedded Signup: gotchas]] | meta, webhook, callback-url, append-slash, subscribed_apps, override_callback_uri, per-waba, app-domains, config_id, js-sdk, vite-allowedhosts |
 | [[phone-normalize-duplicate-contacts\|Telefone sem código de país duplica contato/sessão]] | telefone, normalize, e164, wa_id, country-code, find_or_create, phonenumbers |
 | [[waba-number-platform-type-cloud-api\|WABA: número não envia (ON_PREMISE / SMB)]] | waba, whatsapp, cloud-api, on-premise, platform_type, 133010, coexistence, register |
 
@@ -49,5 +49,14 @@ aliases: [lessons]
 | [[route-antes-de-editar-componente\|Modal/tela errada: trace rota antes de editar componente]] | rota, componente errado, modal, URL, route, debugging, App.jsx |
 | [[pre-prod-staging-nao-e-main\|"Pre-prod" no MailerWeb = staging com branch deployado, não main]] | pre-prod, staging, main, branch, referência, comparação |
 | [[committed-vs-working-tree\|Distinguir estado commitado vs working tree antes de diagnosticar]] | git diff, working tree, HEAD, imports quebrados, undefined |
+| [[llm-quantitative-constraint-prompting\|LLM ignora restrição quantitativa vaga em prompt]] | prompt, word-count, budget, dialogue, groq, faixa-vaga |
+| [[remotion-docker-tsconfig-noreact\|Remotion em Docker: tsconfig.json + remotion/no-react]] | remotion, docker, tsconfig, no-react, zod, browser-ensure |
+| [[docker-compose-new-package-volume-missing\|Docker Compose: ModuleNotFoundError por pacote novo sem volume]] | docker-compose, volumes, modulenotfounderror, bind-mount |
+| [[clickhouse-docker-healthcheck-cluster-s3\|Langfuse self-host: trio de erros ClickHouse/S3]] | clickhouse, healthcheck, replicatedmergetree, cluster, langfuse, s3 |
+| [[claude-bash-background-cwd-drift\|Claude Code: bash em background com CWD fantasma]] | cwd, background, bash, claude-code, wrong-directory |
+| [[nextjs-standalone-docker-rebuild-required\|Next.js standalone em Docker: editar não muda o que roda]] | nextjs, standalone, docker, rebuild, stale-build |
+| [[frontend-validator-vs-input-mask\|Máscara aceita formato que o validador rejeita (falso "inválido")]] | validador, mascara, input-mask, isValidPhone, +55, country-code, false-rejection, formulario |
+| [[quota-guard-todos-entry-points\|Regra de limite/quota driblada por entry-point alternativo]] | quota, limite, bypass, entry-point, callback, embedded-signup, service-layer, guard |
+| [[graphify-readonly-repo-scratch-pattern\|graphify sempre cria graphify-out/ no path escaneado — perigoso em repo read-only]] | graphify, read-only, repo empresa, graphify-out, scratch-dir, vendor-exclude, multi-repo, build-all |
 
 Ver [[routing]] · [[_strategy]] · daily em `daily/`.

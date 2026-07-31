@@ -17,7 +17,7 @@ tags: [meta, toolbox]
 >
 > dev-Brain usa esta lista para **sugerir** skill/plugin/agent certo por tarefa. Ver [[routing]].
 
-Última sync: 2026-07-08T17:47:02.295Z
+Última sync: 2026-07-30T23:20:05.186Z
 
 ## Skills (29)
 

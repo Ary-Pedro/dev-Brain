@@ -38,5 +38,6 @@ Frontmatter: `tags: [know, corrections, <escopo>]`. Corpo:
 ## Abertas
 
 - [[mailerweb-docstrings]] — padrão de docstring/comentário do MailerWeb (refina [[docstrings]]/[[comments]]): `Note:` obrigatório p/ except capturado, corpo p/ lógica não-trivial, linha **120** (não 79), comentário inline curto. Vício recorrente da IA.
+- [[mailerweb-gitflow-workflow]] — GitFlow (main/pre-prod/staging), TDD obrigatório, e a armadilha de tratar "zera conflito de MR" e "não traz histórico da branch alvo" como exigências compatíveis sem checar `target_branch`/`has_conflicts` reais primeiro.
 
 Ver [[routing]] · [[mailerweb-bridge]].
