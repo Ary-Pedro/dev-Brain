@@ -7,7 +7,7 @@ audience: both
 source: ai
 status: active
 confidence: high
-last_verified: 2026-08-02
+last_verified: 2026-08-03
 token_policy: full
 tags: [lesson, celery, temporal, worker, testing]
 keywords: [CELERY_BEAT_SCHEDULE, PeriodicTask, fan-out, arg-free, workflows registrados, test_beat_schedule, worker registry]
@@ -37,6 +37,8 @@ verde — não confiar em revisão manual do registro.
 
 **Visto em:** MailerWeb — `apps/community.md:43` (task inagendável por exigir args), `patterns.md:20-23`,
 `debitos-tecnicos.md:11` (`generate_nightly_campaign_insights` ficou fora do beat estático = nunca rodou).
-MegaBrain — `workflows/temporal/worker.py:50-84` registra corretamente os 4 workflows atuais, mas **sem
-teste de guarda**; pendência: `test_worker_registry.py` que varre `workflows/temporal/*.py` por
-`class *Workflow` e assere presença em `worker.py`.
+MegaBrain — `workflows/temporal/worker.py:50-84` registra corretamente os 4 workflows atuais; **aplicado**
+2026-08-03 (commit `ac74251`, `workers/tests/test_worker_registry.py`) — teste AST estático compara todo
+`@workflow.defn`/`@activity.defn` de `workflows/temporal/{create_character,create_content,render_script}.py`
+contra os literais `workflows=`/`activities=` dos 4 `Worker(...)` em `worker.py`; falha nomeando o item
+órfão se algum novo decorator ficar de fora do registro.

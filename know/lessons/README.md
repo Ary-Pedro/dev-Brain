@@ -59,5 +59,13 @@ aliases: [lessons]
 | [[quota-guard-todos-entry-points\|Regra de limite/quota driblada por entry-point alternativo]] | quota, limite, bypass, entry-point, callback, embedded-signup, service-layer, guard |
 | [[graphify-readonly-repo-scratch-pattern\|graphify sempre cria graphify-out/ no path escaneado — perigoso em repo read-only]] | graphify, read-only, repo empresa, graphify-out, scratch-dir, vendor-exclude, multi-repo, build-all |
 | [[git-push-protection-secret-in-note\|Push bloqueado por secret vazado numa nota (GitHub push protection)]] | push-protection, GH013, secret-scanning, token-leak, hf_, dotenv, env-var, gitignore, git-amend, breadcrumb |
+| [[django-update-fields-nao-sobrescreve-outras-colunas\|save(update_fields=...) não sobrescreve colunas fora da lista]] | update_fields, save, stale object, partial save, django orm |
+| [[django-atomic-block-mutacao-pos-with-inalcancavel-em-excecao\|Código depois de with transaction.atomic() é inalcançável se o bloco lançou exceção]] | transaction.atomic, with block, exception propagation, rollback |
+| [[git-squash-reorder-nao-interativo\|Redistribuir/reordenar/squashar commits sem editor interativo]] | git rebase interactive, squash, reorder commits, GIT_SEQUENCE_EDITOR, GIT_EDITOR |
+| [[docker-compose-service-rename-quebra-script-hardcoded\|Serviço renomeado no docker-compose.yml quebra script com lista hardcoded]] | docker compose, service rename, smtp-proxy, exim, hardcoded service list |
+
+| [[django-migration-numero-duplicado-branches-paralelas\|Duas migrations com mesmo número em branches paralelas quebram deploy]] | django migration, numero duplicado, conflito de migrations, deploy_preview, makemigrations --merge |
+| [[fork-agent-ignora-instrucao-readonly\|Fork instruído "só audite" pode editar mesmo assim]] | fork, subagent, read-only, edita fora do escopo, nested agent, token burn |
+| [[celery-redis-ssl-forcado-scheme-mismatch\|Celery quebra com redis:// quando settings força SSL incondicionalmente]] | rediss, ssl, celery, redis, ValueError, scheme-mismatch, production-settings-local |
 
 Ver [[routing]] · [[_strategy]] · daily em `daily/`.

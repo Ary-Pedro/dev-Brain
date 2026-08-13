@@ -32,6 +32,9 @@ sanitizar contra os padrões de injection conhecidos + **limite de tamanho rígi
 wrap+sanitize+limite **antes** do primeiro deploy, não depois de um incidente.
 
 **Visto em:** MailerWeb — `apps/ai_engine.md:26` (L3 do AI Shield: `wrap_user_input`, sanitize 8k, 9 regex de
-injection, seguido de guardrail — LLM-judge fail-open). MegaBrain — `instruction` (limitado a 1000 chars) e
-valores de campo entram no prompt de `suggest_text`/`suggest_block` sem delimitador nem sanitização;
-pendência aberta, é o item mais barato desta lista para fechar.
+injection, seguido de guardrail — LLM-judge fail-open). MegaBrain — **aplicado em 2026-08-03**
+(`workers/megabrain/api.py:9de8b82`): `_wrap_user_input()` delimita `instruction`/`current_value`/
+`context_data` com marcador `<<<INICIO_...>>>`/`<<<FIM_...>>>` + instrução explícita de tratar como dado,
+nos 4 endpoints de assist (`suggest_text`, `suggest_block`, `genres/suggest`); limite de tamanho (1000
+chars) já existia via `Field(max_length=1000)`. Sem regex de sanitização adicional (nível abaixo do
+PromptGuard do MailerWeb) — suficiente pro escopo atual (operador único, sem multi-tenant).

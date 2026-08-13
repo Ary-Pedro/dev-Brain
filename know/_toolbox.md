@@ -17,9 +17,64 @@ tags: [meta, toolbox]
 >
 > dev-Brain usa esta lista para **sugerir** skill/plugin/agent certo por tarefa. Ver [[routing]].
 
-Última sync: 2026-07-30T23:20:05.186Z
+Última sync: 2026-08-13T12:09:28.448Z
 
-## Skills (29)
+## Índice de gatilhos (por fase)
+
+### descobrir
+
+- `process-modeling` — requisito ambíguo, "qual o fluxo"
+- `graphify` — pergunta sobre arquitetura/relação de arquivo
+- `context-economist (agent)` — decidir menor conjunto de contexto a carregar
+- `cavecrew-investigator (agent)` — onde está X, o que chama Y
+- `mailerweb-bridge (agent)` — domínio MailerWeb sem varrer o monolito
+
+### desenhar
+
+- `architecture-modeling` — estruturar sistema/módulo, decisão de design
+- `db-design` — modelar tabela/relação, planejar migration
+- `api-design` — desenhar/revisar endpoint ou contrato HTTP
+- `design-patterns` — refatorar if/switch crescente, aplicar padrão
+- `backend-layering` — de quem é essa responsabilidade (camadas)
+- `solid` — projetar classe/módulo, revisar acoplamento
+- `poo` — modelar domínio, herança vs composição
+- `architect (agent)` — arquitetura de feature complexa, tradeoff
+- `impeccable:shape` — planejar UX/UI antes de código, brief de design
+
+### implementar
+
+- `python-clean` — codar/refatorar serviço Python/Django
+- `frontend-ui` — construir/revisar tela ou componente
+- `a11y` — acessibilidade, teclado, leitor de tela
+- `fullstack-feature` — feature ponta a ponta, do front ao banco
+- `cavecrew-builder (agent)` — edição cirúrgica, 1-2 arquivos, escopo óbvio
+- `dev-django / dev-next / dev-spring (agent)` — codar na stack específica
+- `dev-dba (agent)` — query, migration, índice, N+1
+- `impeccable` — craft de UI/front — polish, critique, audit, layout
+
+### validar
+
+- `code-audit` — auditar diff/branch antes do merge
+- `qa-review` — gate ISO-25010, critério de aceite
+- `release-readiness` — pronto pra release, go/no-go
+- `refactor` — melhorar código sem mudar comportamento
+- `cavecrew-reviewer (agent)` — revisar diff/branch/arquivo por bug
+- `qa-engineer (agent)` — validar prontidão antes de merge
+- `infra-security` — webhook, auth, exposição de serviço
+
+### documentar
+
+- `journal` — fim de sessão, registrar o que foi feito
+- `prompt-library` — preparar tarefa pra IA, padronizar entrada
+- `brain-architect (agent)` — saúde do dev-Brain, frontmatter, missing-links
+
+### contínuo
+
+- `task-observer` — observar sessão, capturar correção/padrão
+- `agent-workbench` — gerar routing card (skill+agent+MCP)
+- `caveman` — comunicação comprimida, economizar token
+
+## Skills (30)
 
 | Skill | Descrição | Origem |
 |-------|-----------|--------|
@@ -50,18 +105,22 @@ tags: [meta, toolbox]
 | `refactor` | Workflow de refatoração SEGURA — rede de testes de caracterização, passos pequenos reversíveis, verd | user |
 | `release-readiness` | Avalia se uma mudança está REALMENTE pronta p/ merge/release/deploy — cobertura de escopo, evidência | user |
 | `solid` | Aplica e audita os 5 princípios SOLID em código OO (Python/Java/TypeScript). Use ao projetar uma cla | user |
+| `task-observer` | Monitors task execution for skill improvement opportunities. Use this skill | user |
 | `uiux-basic` | Análise de UX/UI sem ferramenta externa — qualidade de fluxo, avaliação heurística, carga cognitiva, | user |
 | `uiux-figma` | Extrai guia de UX/UI do Figma via MCP quando o arquivo de design é a fonte de verdade — tokens, layo | user |
 
-## Agents (17)
+## Agents (24)
 
 | Agent | Descrição | Origem |
 |-------|-----------|--------|
+| `agent-sdk-verifier-py` | Use this agent to verify that a Python Agent SDK application is properly configured, follows SDK bes | plugin |
+| `agent-sdk-verifier-ts` | Use this agent to verify that a TypeScript Agent SDK application is properly configured, follows SDK | plugin |
 | `architect` | Arquiteto de software. Use ao desenhar sistema/módulo/feature complexa, decidir estrutura, avaliar t | user |
 | `brain-architect` | Mantém a saúde do dev-Brain: frontmatter padrão ([[_frontmatter]]), links/MOCs, triagem de missing-l | user |
 | `cavecrew-builder` | Surgical 1-2 file edit. Typo fixes, single-function rewrites, mechanical | plugin |
 | `cavecrew-investigator` | Read-only code locator. Returns file:line table for "where is X defined", | plugin |
 | `cavecrew-reviewer` | Diff/branch/file reviewer. One line per finding, severity-tagged, no praise, | plugin |
+| `code-simplifier` | Simplifies and refines code for clarity, consistency, and maintainability while preserving all funct | plugin |
 | `context-economist` | <Decide o MENOR conjunto de fontes p/ responder uma tarefa no devSpace, minimizando tokens. Use ANTE | user |
 | `data-analyst` | Analista de dados. Use ao definir/validar métrica ou KPI, montar relatório/dashboard de dados, inter | user |
 | `dev-dba` | DBA / engenheiro de dados sênior. Use quando a tarefa for modelar schema, escrever/otimizar query, c | user |
@@ -70,14 +129,25 @@ tags: [meta, toolbox]
 | `dev-next` | Dev sênior TypeScript/Next.js. Use quando a tarefa for codar, revisar ou refatorar TypeScript/Next.j | user |
 | `dev-spring` | Dev sênior Java/Spring Boot. Use quando a tarefa for codar, revisar ou refatorar Java/Spring Boot —  | user |
 | `dev-uiux` | Dev de UI/UX & front craft sênior. Use quando a tarefa tocar interface, acessibilidade (WCAG/a11y),  | user |
+| `impeccable-asset-producer` | Produces clean reusable raster assets from approved Impeccable mock references without redesigning t | plugin |
+| `impeccable-documenter` | Records DESIGN.md and its sidecar from a finished Impeccable build, deriving the design system from  | plugin |
+| `impeccable-finish-reviewer` | Reviews a finished Impeccable build against its direction contract, the approved comp, and the chose | plugin |
+| `impeccable-manual-edit-applier` | Applies leased Impeccable live manual copy-edit batches to source and returns canonical Apply result | plugin |
 | `mailerweb-bridge` | Ponte read-only para o domínio MailerWeb. Responde "onde está X", "o que é o fluxo Y", "qual a regra | user |
 | `process-analyst` | Analista de processo/requisitos (BPM + engenharia de requisitos). Use ANTES de codar feature nova/am | user |
 | `project-watcher` | Observador de projetos ativos (monitor) do devSpace. Use para gerar um panorama do que está acontece | user |
 | `qa-engineer` | Engenheiro de QA / gate de qualidade. Use para validar prontidão de uma entrega antes de merge/relea | user |
 
-## Plugins (1)
+## Plugins (8)
 
 - `caveman@caveman`
+- `impeccable@impeccable`
+- `obsidian@obsidian-skills`
+- `superpowers@claude-plugins-official`
+- `claude-mem@thedotmack`
+- `code-simplifier@claude-plugins-official`
+- `claude-md-management@claude-plugins-official`
+- `agent-sdk-dev@claude-plugins-official`
 
 ## Commands (0)
 

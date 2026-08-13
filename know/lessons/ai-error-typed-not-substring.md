@@ -33,6 +33,8 @@ e o chamador faz `except TipoEspecifico` — sem parsing de string.
 já está em mais de um lugar, é sinal de que falta granularidade.
 
 **Visto em:** MailerWeb — `apps/ai_engine.md:58-59` (migração de `ValueError` genérico para exceção tipada).
-MegaBrain — `workers/megabrain/api.py` (`suggest_text`/`suggest_block`) ainda faz
-`except (LLMIndisponivel, RuntimeError): raise HTTPException(503, ...)` genérico; pendência aberta a tipar
-antes de crescer mais chamadas de assist.
+MegaBrain — **aplicado em 2026-08-03** (`workers/megabrain/api.py:9de8b82`): os 4 `except (LLMIndisponivel,
+RuntimeError): raise HTTPException(503, ...)` de `suggest_text`/`suggest_block`/`genres/suggest` viraram
+`except LLMIndisponivel: 503` + `except RuntimeError: 500` — `LLMIndisponivel` já é subclasse de
+`RuntimeError`, então o catch-all colapsava bug real (config ausente, dado inconsistente) na mesma resposta
+"assistente indisponível". Testes em `workers/tests/test_ai_assist.py`.

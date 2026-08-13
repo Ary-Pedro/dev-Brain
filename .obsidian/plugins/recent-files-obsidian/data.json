@@ -1,6 +1,38 @@
 {
   "recentFiles": [
     {
+      "basename": "00-index",
+      "path": "00-index.md"
+    },
+    {
+      "basename": "mailerweb-panel-v2",
+      "path": "map/mailerweb-panel-v2.md"
+    },
+    {
+      "basename": "mailerweb-portal",
+      "path": "map/mailerweb-portal.md"
+    },
+    {
+      "basename": "mailerweb-brain",
+      "path": "map/mailerweb-brain.md"
+    },
+    {
+      "basename": "dev-django",
+      "path": "agents/dev-django.md"
+    },
+    {
+      "basename": "dev-next",
+      "path": "agents/dev-next.md"
+    },
+    {
+      "basename": "megabrain",
+      "path": "map/megabrain.md"
+    },
+    {
+      "basename": "brain-architect",
+      "path": "agents/brain-architect.md"
+    },
+    {
       "basename": "2026-06-19",
       "path": "2026-06-19.md"
     }
