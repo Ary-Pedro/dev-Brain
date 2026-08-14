@@ -21,6 +21,8 @@ tags: [project, faculdade, typescript-next]
 
 # faculdade-atvdd — card vivo
 
+> Camada operacional para o agente decidir contexto antes de agir. Mapa estático em [[faculdade-atvdd]] · Roteamento em [[routing]].
+
 > Camada operacional p/ o agente decidir contexto. Estrutura (inferida) no mapa [[faculdade-atvdd]].
 
 <!-- @generated:start -->

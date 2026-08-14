@@ -1,4 +1,5 @@
 ---
+token_policy: summary-first
 type: moc
 scope: global
 brain_policy: dev-brain
@@ -8,7 +9,6 @@ source: human
 status: stable
 tags: [meta, daily]
 ---
-
 # daily — diário de sessões
 
 > Uma nota `YYYY-MM-DD.md` por dia. Cada sessão vira um bloco.

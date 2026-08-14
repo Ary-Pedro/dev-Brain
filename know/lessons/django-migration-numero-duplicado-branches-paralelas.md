@@ -1,9 +1,16 @@
 ---
+token_policy: summary-first
+type: lesson
+scope: cross-repo
+brain_policy: dev-brain
+write_policy: dev-brain-only
+audience: both
+source: ai
+status: active
 tags: [lesson, python-django, git]
 keywords: [django migration, numero duplicado, 0013, conflito de migrations, deploy_preview, makemigrations --merge, branches paralelas]
 aliases: [django-migration-numero-duplicado-branches-paralelas]
 ---
-
 # Duas migrations com o mesmo número em branches paralelas quebram o deploy
 
 **Contexto:** duas branches diferentes do mesmo app Django (`message_queue`) criaram migration com o mesmo número sequencial (`0013_...`) a partir do mesmo ponto da árvore — uma foi mergeada em staging antes da outra.

@@ -21,6 +21,8 @@ tags: [project, mailerweb, docs]
 
 # wiks — card vivo
 
+> Camada operacional para o agente decidir contexto antes de agir. Mapa estático em [[wiks]] · Roteamento em [[routing]].
+
 > Camada operacional p/ o agente decidir contexto antes de ler. Estrutura/índice detalhado no mapa [[wiks]].
 
 <!-- @generated:start -->

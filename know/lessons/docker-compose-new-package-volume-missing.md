@@ -1,9 +1,16 @@
 ---
+token_policy: summary-first
+type: lesson
+scope: cross-repo
+brain_policy: dev-brain
+write_policy: dev-brain-only
+audience: both
+source: ai
+status: active
 tags: [lesson, docker, docker-compose]
 keywords: [docker-compose, volumes, modulenotfounderror, bind-mount, novo-pacote]
 aliases: [docker-compose-new-package-volume-missing]
 ---
-
 # Docker Compose: `ModuleNotFoundError` ao adicionar pacote Python novo que outro serviço deveria importar
 
 **Contexto:** repo com múltiplos serviços em `docker-compose.yml` (ex.: `api`, `worker`) que compartilham código via bind mount (não via rebuild de imagem). Adiciona-se um diretório novo no repo (ex.: `workflows/`) pensando que outro serviço já vai enxergá-lo.

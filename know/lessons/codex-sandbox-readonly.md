@@ -1,9 +1,16 @@
 ---
+token_policy: summary-first
+type: lesson
+scope: cross-repo
+brain_policy: dev-brain
+write_policy: dev-brain-only
+audience: both
+source: ai
+status: active
 tags: [lesson, codex, sandbox, antigravity]
 keywords: [codex, sandbox, read-only, mount, ro, escritura]
 aliases: [codex-sandbox-readonly]
 ---
-
 # .codex é read-only dentro do sandbox Codex
 
 **Contexto:** Ao rodar no ambiente sandbox do Antigravity/Codex

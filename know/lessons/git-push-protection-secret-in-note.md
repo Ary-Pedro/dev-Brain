@@ -1,9 +1,16 @@
 ---
+token_policy: summary-first
+type: lesson
+scope: cross-repo
+brain_policy: dev-brain
+write_policy: dev-brain-only
+audience: both
+source: ai
+status: active
 tags: [lesson, git, security]
 keywords: [push-protection, GH013, secret-scanning, token-leak, hf_, dotenv, env-var, gitignore, git-amend, breadcrumb, huggingface, github]
 aliases: [git-push-protection-secret-in-note]
 ---
-
 # Push bloqueado por secret vazado numa nota (GitHub push protection)
 
 **Contexto:** commitar backlog de notas/markdown num repo GitHub e o push é rejeitado. Comum quando uma nota registra literalmente um prompt/log que continha um token colado (ex.: auto-breadcrumb do dev-Brain, transcript de sessão, `.md` de debug).

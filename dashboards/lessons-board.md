@@ -1,4 +1,5 @@
 ---
+token_policy: summary-first
 type: moc
 scope: global
 brain_policy: dev-brain

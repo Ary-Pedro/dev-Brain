@@ -1,3 +1,13 @@
+---
+token_policy: summary-first
+type: note
+scope: global
+brain_policy: dev-brain
+write_policy: dev-brain-only
+audience: ai
+source: human
+status: active
+---
 # Antigravity <-> Claude Parity Manifest
 Data: 2026-08-10
 Mapeamento realizado para espelhar as rotinas do Claude CLI no Antigravity.

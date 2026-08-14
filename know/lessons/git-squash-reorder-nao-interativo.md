@@ -1,9 +1,16 @@
 ---
+token_policy: summary-first
+type: lesson
+scope: cross-repo
+brain_policy: dev-brain
+write_policy: dev-brain-only
+audience: both
+source: ai
+status: active
 tags: [lesson, git]
 keywords: [git rebase interactive, squash, reorder commits, GIT_SEQUENCE_EDITOR, GIT_EDITOR, non-interactive rebase]
 aliases: [git-squash-reorder-nao-interativo]
 ---
-
 # Redistribuir um diff grande em commits temáticos, ou reordenar/squashar sem editor interativo
 
 **Contexto:** branch com muitos commits (ex.: 15) misturados — pares de título duplicado, commit no lugar errado, fixup solto — precisando virar um histórico limpo antes de review, sem um agente/CLI conseguir abrir um editor interativo.

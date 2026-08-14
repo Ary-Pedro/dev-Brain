@@ -21,6 +21,8 @@ tags: [project, mailerweb, python-django]
 
 # theds-panel — card vivo
 
+> Camada operacional para o agente decidir contexto antes de agir. Mapa estático em [[theds-panel]] · Roteamento em [[routing]].
+
 > Camada operacional p/ o agente decidir contexto antes de codar. Não é doc humana — é onde a IA descobre o que abrir e como rotear. Estrutura detalhada no mapa [[theds-panel]]; grafo de código → use o de [[mailerweb-panel-v2-grafo]] (mesma base v2).
 
 <!-- @generated:start -->

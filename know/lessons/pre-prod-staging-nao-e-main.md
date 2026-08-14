@@ -1,9 +1,16 @@
 ---
+token_policy: summary-first
+type: lesson
+scope: cross-repo
+brain_policy: dev-brain
+write_policy: dev-brain-only
+audience: both
+source: ai
+status: active
 tags: [lesson, git, workflow]
 keywords: [pre-prod, staging, main, branch, referência, comparação]
 aliases: [pre-prod-staging-nao-e-main]
 ---
-
 # "Pre-prod" no contexto MailerWeb = staging com branch deployado, não main
 
 **Contexto:** User pede para "manter igual ao pre-prod" e mostra screenshot de `staging.app.mailerweb.com.br`.

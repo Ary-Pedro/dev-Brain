@@ -1,9 +1,16 @@
 ---
+token_policy: summary-first
+type: lesson
+scope: cross-repo
+brain_policy: dev-brain
+write_policy: dev-brain-only
+audience: both
+source: ai
+status: active
 tags: [lesson, docker, ci]
 keywords: [docker compose, service rename, smtp-proxy, exim, hardcoded service list, run_full_tests.sh]
 aliases: [docker-compose-service-rename-quebra-script-hardcoded]
 ---
-
 # Serviço renomeado no docker-compose.yml quebra script com lista hardcoded do nome antigo
 
 **Contexto:** `mailerweb.panel.v2/scripts/run_full_tests.sh` tem um array `HEAVY_SERVICES=(web celery celery-beat frontend db redis smtp-proxy)` usado para detectar/parar a stack dev antes de rodar a suíte isolada.

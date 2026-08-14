@@ -1,0 +1,3 @@
+# Pasta de notas soltas.
+# Ctrl+N cai aqui (app.json -> newFileFolderPath) e o Templater aplica templates/nota.md.
+# Sentinela: o git nao versiona pasta vazia, e o Obsidian precisa que ela exista.

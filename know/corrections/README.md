@@ -1,4 +1,5 @@
 ---
+token_policy: summary-first
 type: moc
 scope: global
 brain_policy: dev-brain
@@ -9,7 +10,6 @@ status: active
 tags: [know, corrections]
 aliases: [corrections]
 ---
-
 # corrections — vícios detectados, correções a aplicar
 
 > Registro de anti-padrões achados no código/brain do devSpace que violam o `know/`.

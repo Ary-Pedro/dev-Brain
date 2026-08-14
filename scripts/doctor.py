@@ -27,6 +27,10 @@ def is_exception(rel):
     name = parts[-1]
     if parts[0] in (".obsidian", ".sync", "templates"):
         return "runtime/modelo"
+    # Espelho do Codex/Antigravity: cópia de SKILL.md de terceiros, regenerada.
+    # Não é nota curada do vault — impor o schema aqui só produziria drift no espelho.
+    if parts[0] == "codex-mirror":
+        return "espelho gerado (codex-mirror)"
     if name == "GRAPH_REPORT.md":
         return "artefato bruto graphify"
     return None

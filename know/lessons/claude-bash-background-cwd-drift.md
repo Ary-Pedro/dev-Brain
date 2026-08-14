@@ -1,9 +1,16 @@
 ---
+token_policy: summary-first
+type: lesson
+scope: cross-repo
+brain_policy: dev-brain
+write_policy: dev-brain-only
+audience: both
+source: ai
+status: active
 tags: [lesson, claude-code, bash]
 keywords: [cwd, background, bash, claude-code, wrong-directory, cd, working-directory]
 aliases: [claude-bash-background-cwd-drift]
 ---
-
 # Claude Code: comandos bash em background silenciosamente rodam fora do CWD esperado
 
 **Contexto:** sessão longa com múltiplos comandos Bash em background (`run_in_background`), alguns envolvendo `cd` pra subdiretório (ex.: `cd apps/studio && npm ...`).

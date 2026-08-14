@@ -1,9 +1,16 @@
 ---
+token_policy: summary-first
+type: lesson
+scope: cross-repo
+brain_policy: dev-brain
+write_policy: dev-brain-only
+audience: both
+source: ai
+status: active
 tags: [lesson, docker, clickhouse, langfuse]
 keywords: [clickhouse, docker-compose, healthcheck, wget, replicatedmergetree, cluster, langfuse, s3, region-missing]
 aliases: [clickhouse-docker-healthcheck-cluster-s3]
 ---
-
 # Langfuse v3 self-host (Docker Compose): trio de erros ClickHouse/S3 na primeira subida
 
 **Contexto:** subir Langfuse v3 self-hosted via Docker Compose, que depende de ClickHouse (analytics store) além de Postgres/Redis/S3-compatível (MinIO).

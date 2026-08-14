@@ -1,4 +1,5 @@
 ---
+token_policy: summary-first
 type: moc
 scope: global
 brain_policy: dev-brain
@@ -9,7 +10,6 @@ status: active
 tags: [know, lessons, moc]
 aliases: [lessons]
 ---
-
 # lessons — memória reutilizável (o "dev treinado")
 
 > Problema → solução keyworded, extraído de sessões reais via `/journal`.

@@ -2,7 +2,7 @@
 type: note
 scope: mailerweb
 repo_path: ~/devSpace/mailerWeb/mailerweb-brain
-brain_policy: mailerweb-brain
+brain_policy: mailerweb-brain-ref
 write_policy: read-only
 audience: ai
 source: human

@@ -19,6 +19,8 @@ tags: [project]
 
 # meudinheiro-v2 — card vivo
 
+> Camada operacional para o agente decidir contexto antes de agir. Mapa estático em [[meudinheiro-v2]] · Grafo em [[meudinheiro-v2-grafo]] · Roteamento em [[routing]].
+
 > Camada operacional p/ o agente decidir contexto antes de codar. Não é doc humana — é onde a IA descobre o que abrir e como rotear. Detalhe estrutural fica no mapa [[meudinheiro-v2]] e no grafo [[meudinheiro-v2-grafo]].
 
 <!-- @generated:start -->

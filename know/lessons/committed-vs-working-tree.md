@@ -1,9 +1,16 @@
 ---
+token_policy: summary-first
+type: lesson
+scope: cross-repo
+brain_policy: dev-brain
+write_policy: dev-brain-only
+audience: both
+source: ai
+status: active
 tags: [lesson, git, debugging]
 keywords: [git diff, working tree, HEAD, commits, imports quebrados, undefined]
 aliases: [committed-vs-working-tree]
 ---
-
 # Distinguir estado commitado vs working tree antes de diagnosticar
 
 **Contexto:** Arquivo tem bugs (imports quebrados, variáveis undefined). Difícil saber se bug está no commit ou foi introduzido na sessão atual.

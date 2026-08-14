@@ -1,4 +1,5 @@
 ---
+token_policy: summary-first
 type: moc
 scope: global
 brain_policy: dev-brain
@@ -8,10 +9,9 @@ source: human
 status: active
 tags: [meta, moc]
 ---
-
 # 00-index — Mapa do dev-Brain
 
-> Map of Content. Ponto de entrada do vault. Comece por [[routing]].
+> Map of Content — **inventário** do vault. Para navegar por intenção, use [[Home]]; para decidir qual cérebro consultar, [[routing]]; para a ordem do trabalho, [[_esteira]].
 
 ## 🧭 Como o Claude usa
 

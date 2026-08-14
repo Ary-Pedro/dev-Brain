@@ -19,6 +19,8 @@ tags: [project, mailerweb]
 
 # mailerweb-portal (card vivo)
 
+> Camada operacional para o agente decidir contexto antes de agir. Mapa estático em [[mailerweb-portal]] · Grafo em [[mailerweb-portal-grafo]] · Roteamento em [[routing]].
+
 <!-- @generated:start -->
 ## Objetivo
 

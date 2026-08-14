@@ -1,9 +1,16 @@
 ---
+token_policy: summary-first
+type: lesson
+scope: cross-repo
+brain_policy: dev-brain
+write_policy: dev-brain-only
+audience: both
+source: ai
+status: active
 tags: [lesson, llm, prompting]
 keywords: [prompt, word-count, budget, dialogue, groq, faixa-vaga, geracao-curta]
 aliases: [llm-quantitative-constraint-prompting]
 ---
-
 # LLM ignora restrição quantitativa vaga em prompt ("60-120 palavras")
 
 **Contexto:** gerar conteúdo estruturado (diálogo, roteiro, lista) com LLM (Groq/etc) onde um gate determinístico depois valida contagem/estrutura exata.

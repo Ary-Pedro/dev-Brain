@@ -1,9 +1,16 @@
 ---
+token_policy: summary-first
+type: lesson
+scope: cross-repo
+brain_policy: dev-brain
+write_policy: dev-brain-only
+audience: both
+source: ai
+status: active
 tags: [lesson, remotion, docker, nextjs]
 keywords: [remotion, docker, tsconfig, no-react, zod, browser-ensure, render]
 aliases: [remotion-docker-tsconfig-noreact]
 ---
-
 # Remotion em Docker: build falha sem tsconfig.json, runtime quebra com `remotion/no-react`
 
 **Contexto:** empacotar um projeto Remotion (composição React p/ vídeo) num container Docker próprio para renderizar server-side (`npx remotion render`/`browser ensure`).

@@ -19,6 +19,8 @@ tags: [project, mailerweb]
 
 # mailerweb-panel-v2 — CARD VIVO
 
+> Camada operacional para o agente decidir contexto antes de agir. Mapa estático em [[mailerweb-panel-v2]] · Grafo em [[mailerweb-panel-v2-grafo]] · Roteamento em [[routing]].
+
 > Camada operacional para o agente decidir **qual contexto abrir** antes de tocar o repo. Não é doc de arquitetura — para estrutura ver [[mailerweb-panel-v2]] (mapa) e [[mailerweb-panel-v2-grafo]].
 
 <!-- @generated:start -->

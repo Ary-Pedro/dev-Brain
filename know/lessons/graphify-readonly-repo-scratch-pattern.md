@@ -1,9 +1,16 @@
 ---
+token_policy: summary-first
+type: lesson
+scope: cross-repo
+brain_policy: dev-brain
+write_policy: dev-brain-only
+audience: both
+source: ai
+status: active
 tags: [lesson, graphify, devops]
 keywords: [graphify, read-only, repo empresa, graphify-out, scratch-dir, vendor-exclude, multi-repo, build-all]
 aliases: [graphify-readonly-repo-scratch-pattern]
 ---
-
 # graphify sempre cria `graphify-out/` dentro do path escaneado — perigoso em repo read-only
 
 **Contexto:** rodando `/graphify` ou pipeline próprio (`detect()`/`extract()`/`to_json()`) sobre um repo que é regra dura "nunca criar/editar/commitar nada" (ex: vault de domínio da empresa, mailerweb-brain).

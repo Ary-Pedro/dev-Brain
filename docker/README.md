@@ -1,4 +1,5 @@
 ---
+token_policy: summary-first
 type: moc
 scope: global
 brain_policy: dev-brain
@@ -8,7 +9,6 @@ source: human
 status: active
 tags: [meta, docker, readme]
 ---
-
 # dev-Brain · Obsidian no Docker
 
 Roda o Obsidian (desktop) dentro de container, acessível pelo **browser** (KasmVNC). Pra visualizar o vault `dev-Brain` — graph view, links, tags.

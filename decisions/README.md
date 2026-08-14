@@ -1,4 +1,5 @@
 ---
+token_policy: summary-first
 type: moc
 scope: global
 brain_policy: dev-brain
@@ -9,7 +10,6 @@ status: active
 tags: [meta, decisions, adr, moc]
 aliases: [decisions, adr]
 ---
-
 # decisions — ADRs (Architecture Decision Records)
 
 > Decisões arquiteturais **datadas e imutáveis**. Diferente de [[lessons]] (problema→solução técnica reaproveitável) e de [[corrections]] (vício de domínio a corrigir): aqui registra-se **POR QUÊ** uma escolha estrutural foi feita, com alternativas descartadas.

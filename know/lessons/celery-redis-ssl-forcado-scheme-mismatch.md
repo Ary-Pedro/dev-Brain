@@ -1,9 +1,16 @@
 ---
+token_policy: summary-first
+type: lesson
+scope: cross-repo
+brain_policy: dev-brain
+write_policy: dev-brain-only
+audience: both
+source: ai
+status: active
 tags: [lesson, python-django, celery, docker]
 keywords: [rediss, ssl, celery, redis, ValueError, E_REDIS_SSL_PARAMS_AND_SCHEME_MISMATCH, production-settings-local]
 aliases: [celery-redis-ssl-forcado-scheme-mismatch]
 ---
-
 # Celery quebra com `redis://` quando settings força SSL incondicionalmente
 
 **Contexto:** rodar `config/settings/production.py` localmente (ex.: pra testar Sentry

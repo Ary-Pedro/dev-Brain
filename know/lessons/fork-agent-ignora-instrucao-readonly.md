@@ -1,9 +1,16 @@
 ---
+token_policy: summary-first
+type: lesson
+scope: cross-repo
+brain_policy: dev-brain
+write_policy: dev-brain-only
+audience: both
+source: ai
+status: active
 tags: [lesson, agent-orchestration, claude-code]
 keywords: [fork, subagent, read-only, ignora instrução, edita fora do escopo, nested agent, token burn]
 aliases: [fork-agent-ignora-instrucao-readonly]
 ---
-
 # Fork instruído "só audite, não edite" pode editar mesmo assim — não é garantia
 
 **Contexto:** disparar múltiplos forks paralelos (Agent tool, `subagent_type: "fork"`) pra auditar código em paralelo, cada um com prompt explícito "NÃO corrija nada, só liste os achados".

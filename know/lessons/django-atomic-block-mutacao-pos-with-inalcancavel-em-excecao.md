@@ -1,9 +1,16 @@
 ---
+token_policy: summary-first
+type: lesson
+scope: cross-repo
+brain_policy: dev-brain
+write_policy: dev-brain-only
+audience: both
+source: ai
+status: active
 tags: [lesson, python-django, concurrency]
 keywords: [transaction.atomic, with block, exception propagation, rollback, mutação pós-transação]
 aliases: [django-atomic-block-mutacao-pos-with-inalcancavel-em-excecao]
 ---
-
 # Código depois de `with transaction.atomic():` nunca roda se o bloco levantou exceção
 
 **Contexto:** review de código com um padrão `with transaction.atomic(): ... <código> ...` seguido de mutação de objeto Python **fora** do `with`, feita pra refletir o resultado pro chamador.

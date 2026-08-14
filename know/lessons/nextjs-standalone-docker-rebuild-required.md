@@ -1,9 +1,16 @@
 ---
+token_policy: summary-first
+type: lesson
+scope: cross-repo
+brain_policy: dev-brain
+write_policy: dev-brain-only
+audience: both
+source: ai
+status: active
 tags: [lesson, nextjs, docker]
 keywords: [nextjs, standalone, docker, rebuild, stale-build, hot-reload, output-standalone]
 aliases: [nextjs-standalone-docker-rebuild-required]
 ---
-
 # Next.js `output: standalone` em Docker: editar código não muda o que está rodando
 
 **Contexto:** app Next.js com `output: "standalone"` no `next.config`, empacotado em container Docker via multi-stage build (build stage roda `next build`, stage final só copia `.next/standalone` + `.next/static`).

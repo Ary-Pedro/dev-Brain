@@ -19,6 +19,8 @@ tags: [project]
 
 # faculdade-alessandro — CARD
 
+> Camada operacional para o agente decidir contexto antes de agir. Mapa estático em [[faculdade-alessandro]] · Grafo em [[faculdade-alessandro-grafo]] · Roteamento em [[routing]].
+
 <!-- @generated:start -->
 ## Objetivo
 

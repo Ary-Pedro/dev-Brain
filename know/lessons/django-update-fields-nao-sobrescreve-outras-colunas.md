@@ -1,9 +1,16 @@
 ---
+token_policy: summary-first
+type: lesson
+scope: cross-repo
+brain_policy: dev-brain
+write_policy: dev-brain-only
+audience: both
+source: ai
+status: active
 tags: [lesson, python-django]
 keywords: [update_fields, save, stale object, partial save, django orm]
 aliases: [django-update-fields-nao-sobrescreve-outras-colunas]
 ---
-
 # `save(update_fields=[...])` não sobrescreve colunas fora da lista, mesmo com objeto stale
 
 **Contexto:** review de código apontando "objeto em memória com campo X desatualizado, e um `save(update_fields=[...])` que não inclui X vai sobrescrever X no banco com o valor stale".

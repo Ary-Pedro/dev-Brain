@@ -1,4 +1,5 @@
 ---
+token_policy: summary-first
 type: moc
 scope: global
 brain_policy: dev-brain
@@ -8,10 +9,12 @@ source: human
 status: active
 tags: [meta, moc, readme]
 ---
-
 # dev-Brain
 
 Cérebro de **engenharia** do `devSpace`. Vault Obsidian que governa **COMO** se programa neste workspace — não *onde está* o código.
+
+> [!tip] Navegando pelo vault? Comece por [[Home]]
+> Este README explica **o que é** o projeto. O [[Home]] responde **onde fica o que você quer agora**.
 
 Separação de responsabilidades:
 

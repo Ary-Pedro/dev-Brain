@@ -1,4 +1,5 @@
 ---
+token_policy: summary-first
 type: moc
 scope: global
 brain_policy: dev-brain
@@ -8,7 +9,6 @@ source: ai
 status: active
 tags: [meta, tasks, dashboard]
 ---
-
 # ✅ Tarefas abertas — vault inteiro
 
 > Requer plugin **Tasks**. Agrega todo `- [ ]` do vault. Board visual: [[tasks-board]].
