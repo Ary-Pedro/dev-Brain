@@ -1,0 +1,18 @@
+# Catálogo de plugins do vault: <id do manifest>	<owner/repo no GitHub>
+# O id TEM que ser igual ao nome da pasta em .obsidian/plugins/ — o Obsidian
+# não carrega plugin cuja pasta diverge do manifest.id.
+#
+# Não edite à mão para adicionar: use  bash scripts/add-plugin.sh owner/repo
+# (ele resolve o id sozinho a partir do manifest da release e evita erro de digitação).
+#
+# Lido por: install-plugins.sh (restaura tudo após clone) e add-plugin.sh.
+dataview	blacksmithgu/obsidian-dataview
+obsidian-linter	platers/obsidian-linter
+obsidian-icon-folder	FlorianWoelki/obsidian-iconize
+obsidian-kanban	mgmeyers/obsidian-kanban
+obsidian-tasks-plugin	obsidian-tasks-group/obsidian-tasks
+templater-obsidian	SilentVoid13/Templater
+recent-files-obsidian	tgrosinger/recent-files-obsidian
+obsidian-day-planner	ivan-lednev/obsidian-day-planner
+cmdr	phibr0/obsidian-commander
+obsidian-style-settings	mgmeyers/obsidian-style-settings

@@ -1,8 +1,96 @@
 {
   "recentFiles": [
     {
+      "basename": "2026-08-13",
+      "path": "2026-08-13.md"
+    },
+    {
+      "basename": "Sem título 3",
+      "path": "Sem título 3.canvas"
+    },
+    {
+      "basename": "Sem título 3",
+      "path": "Sem título 3.base"
+    },
+    {
+      "basename": "Sem título 2",
+      "path": "Sem título 2.base"
+    },
+    {
+      "basename": "Sem título 2",
+      "path": "Sem título 2.canvas"
+    },
+    {
+      "basename": "keyword-routing",
+      "path": "automation/keyword-routing.md"
+    },
+    {
+      "basename": "dev-spring",
+      "path": "agents/dev-spring.md"
+    },
+    {
+      "basename": "dev-django",
+      "path": "agents/dev-django.md"
+    },
+    {
+      "basename": "context-economist",
+      "path": "agents/context-economist.md"
+    },
+    {
+      "basename": "routing",
+      "path": "routing.md"
+    },
+    {
+      "basename": "Sem título 1",
+      "path": "Sem título 1.canvas"
+    },
+    {
+      "basename": "flow",
+      "path": "automation/flow.md"
+    },
+    {
       "basename": "00-index",
       "path": "00-index.md"
+    },
+    {
+      "basename": "📄_INICIO",
+      "path": "📄_INICIO.md"
+    },
+    {
+      "basename": "Sem título",
+      "path": "Sem título.base"
+    },
+    {
+      "basename": "Sem título",
+      "path": "Sem título.canvas"
+    },
+    {
+      "basename": "Sem título 1",
+      "path": "Sem título 1.base"
+    },
+    {
+      "basename": "keyword-routing",
+      "path": "codex-mirror/docs/agents/keyword-routing.md"
+    },
+    {
+      "basename": "OBSIDIAN_SETUP",
+      "path": "OBSIDIAN_SETUP.md"
+    },
+    {
+      "basename": "graphify-readonly-repo-scratch-pattern",
+      "path": "know/lessons/graphify-readonly-repo-scratch-pattern.md"
+    },
+    {
+      "basename": "decision",
+      "path": "templates/decision.md"
+    },
+    {
+      "basename": "dev-next",
+      "path": "agents/dev-next.md"
+    },
+    {
+      "basename": "mcp-obsidian",
+      "path": "docker/mcp-obsidian.md"
     },
     {
       "basename": "mailerweb-panel-v2",
@@ -11,18 +99,6 @@
     {
       "basename": "mailerweb-portal",
       "path": "map/mailerweb-portal.md"
-    },
-    {
-      "basename": "mailerweb-brain",
-      "path": "map/mailerweb-brain.md"
-    },
-    {
-      "basename": "dev-django",
-      "path": "agents/dev-django.md"
-    },
-    {
-      "basename": "dev-next",
-      "path": "agents/dev-next.md"
     },
     {
       "basename": "megabrain",

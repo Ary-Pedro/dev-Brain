@@ -1,1 +1,17 @@
-{}
+{
+  "theme": "obsidian",
+  "cssTheme": "Minimal",
+  "interfaceFontFamily": "",
+  "textFontFamily": "",
+  "baseFontSize": 16,
+  "enabledCssSnippets": [
+    "compact-spacing",
+    "hide-ribbon",
+    "better-callouts",
+    "rounded-images",
+    "focus-mode",
+    "catppuccin-mocha",
+    "commander-highlight"
+  ],
+  "accentColor": "#8b5cf6"
+}

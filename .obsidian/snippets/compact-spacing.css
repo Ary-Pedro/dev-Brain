@@ -1,0 +1,26 @@
+/* Compact Spacing - Reduz espaçamento geral para mais densidade */
+body {
+    --spacing-s: 4px;
+    --spacing-m: 8px;
+    --spacing-l: 12px;
+}
+
+.workspace-tab-header {
+    padding: 4px 8px;
+}
+
+.nav-folder-title {
+    padding: 2px 8px;
+}
+
+.nav-file-title {
+    padding: 2px 12px;
+}
+
+.markdown-preview-view {
+    padding: 20px 40px;
+}
+
+.markdown-source-view {
+    padding: 20px 40px;
+}

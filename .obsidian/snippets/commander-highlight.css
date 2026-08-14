@@ -1,0 +1,19 @@
+/* Commander Highlight - Destaca botões do Commander na toolbar */
+.cmdr-button {
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.cmdr-button:hover {
+    background: rgba(139, 92, 246, 0.2) !important;
+    transform: scale(1.05);
+}
+
+/* Destaque visual nos botões da ribbon */
+.workspace-ribbon.mod-left .cmdr-button {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

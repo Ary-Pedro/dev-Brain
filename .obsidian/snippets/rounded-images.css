@@ -1,0 +1,22 @@
+/* Rounded Images - Imagens com bordas arredondadas */
+.markdown-preview-view img,
+.markdown-preview-view video {
+    border-radius: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.markdown-preview-view img:hover,
+.markdown-preview-view video:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.cm-embed-block img {
+    border-radius: 4px;
+}
+
+/* Thumbnail style */
+img[width="25"], img[width="50"], img[width="75"] {
+    border-radius: 4px;
+    object-fit: cover;
+}

@@ -1,0 +1,23 @@
+/* Focus Mode - Destaca linha atual, escurece resto */
+.cm-active-line {
+    background: rgba(var(--bg-primary-rgb), 0.15) !important;
+    border-radius: 4px;
+}
+
+.cm-active-line-nav {
+    background: rgba(var(--bg-primary-rgb), 0.15) !important;
+}
+
+/* Limita largura do conteúdo para melhor leitura */
+.markdown-source-view.is-readable-line-length .cm-content,
+.markdown-preview-view.is-readable-line-length {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+/* Destaque sutil na linha ativa da preview */
+.markdown-preview-view p:hover,
+.markdown-preview-view li:hover {
+    background: rgba(var(--interactive-accent-rgb), 0.05);
+    border-radius: 4px;
+}

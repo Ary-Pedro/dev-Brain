@@ -27,6 +27,14 @@ graph/.build-tmp/
 # Runtime do sync (snapshot é estado; changelog fica versionado p/ histórico)
 .sync/snapshot.json
 
+# Backups de config gerados pelos scripts de plugin (fix-obsidian.sh/add-plugin.sh).
+# São cópia datada de .obsidian/*.json — o git já é o histórico.
+.obsidian-backup-*/
+
+# Workspace-local de ferramenta de IA (não é conhecimento do vault)
+.claude/
+.serena/
+
 # graphify-out gerado dentro dos repos de código (não deveria entrar aqui de qualquer forma)
 graphify-out/
 

@@ -1,0 +1,18 @@
+/* Show Sidebar - Garante que a sidebar de arquivos fique visível */
+.workspace-split.mod-left-split {
+    width: 250px !important;
+    min-width: 200px !important;
+}
+
+.workspace-leaf.mod-left-split {
+    display: flex !important;
+}
+
+.nav-file-title, .nav-folder-title {
+    padding: 4px 12px !important;
+}
+
+/* Garante que o file explorer mostre os arquivos */
+.workspace-tabs.mod-left .workspace-tab-container {
+    display: flex !important;
+}

@@ -1,0 +1,32 @@
+/* Hide Ribbon — DESATIVADO em 2026-08-13.
+ *
+ * Motivo: estas regras escondiam a faixa de ícones inteira (.side-dock-ribbon).
+ * O botão "+" de adicionar comandos do Commander vive dentro dessa faixa, então
+ * enquanto o snippet estava ativo o botão existia no DOM mas era invisível.
+ *
+ * Não dá pra ter as duas coisas: ou a ribbon fica escondida, ou o botão de
+ * adicionar aparece. Como o objetivo é usar o Commander, a ribbon volta.
+ *
+ * Para esconder a ribbon de novo: desative o Commander na ribbon esquerda e
+ * descomente o bloco abaixo (ou desligue este snippet em Aparência → Snippets).
+ */
+
+/*
+.workspace-ribbon.mod-left {
+    width: 0;
+    overflow: hidden;
+}
+
+.workspace-ribbon.mod-left .workspace-ribbon-collapse-btn {
+    display: none;
+}
+
+.side-dock-ribbon {
+    display: none;
+}
+*/
+
+/* Mantém a sidebar de arquivos visível */
+.workspace-split.mod-left-split {
+    width: 240px !important;
+}

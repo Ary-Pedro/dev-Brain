@@ -47,5 +47,5 @@
   "linkStrength": 1,
   "linkDistance": 250,
   "scale": 0.1975308641975305,
-  "close": false
+  "close": true
 }

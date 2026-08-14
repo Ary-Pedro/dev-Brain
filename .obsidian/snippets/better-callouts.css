@@ -1,0 +1,46 @@
+/* Better Callouts - Destaque visual em callouts */
+.callout {
+    border-radius: 8px;
+    border-left-width: 4px;
+    padding: 12px 16px;
+    margin: 16px 0;
+}
+
+.callout-title {
+    font-weight: 600;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.callout-icon {
+    width: 16px;
+    height: 16px;
+}
+
+.callout-content {
+    margin-top: 8px;
+}
+
+/* Cores por tipo de callout */
+.callout[data-callout="info"] {
+    border-left-color: var(--text-accent);
+    background: rgba(var(--accent-rgb), 0.1);
+}
+
+.callout[data-callout="warning"] {
+    border-left-color: #f6c341;
+    background: rgba(246, 195, 65, 0.1);
+}
+
+.callout[data-callout="danger"],
+.callout[data-callout="error"] {
+    border-left-color: #f44749;
+    background: rgba(244, 71, 73, 0.1);
+}
+
+.callout[data-callout="success"] {
+    border-left-color: #2cb67d;
+    background: rgba(44, 182, 125, 0.1);
+}

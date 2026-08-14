@@ -1,0 +1,56 @@
+/* Catppuccin Mocha Palette - Variáveis CSS para customização */
+:root {
+  /* Cores base */
+  --catppuccin-mocha-bg: #1e1e2e;
+  --catppuccin-mocha-base: #1e1e2e;
+  --catppuccin-mocha-surface0: #313244;
+  --catppuccin-mocha-surface1: #45475a;
+  --catppuccin-mocha-overlay0: #585b70;
+  
+  /* Cores de texto */
+  --catppuccin-mocha-text: #cdd6f4;
+  --catppuccin-mocha-subtext1: #bac2de;
+  --catppuccin-mocha-subtext0: #a6adc8;
+  --catppuccin-mocha-muted: #6c7086;
+  
+  /* Cores de acento */
+  --catppuccin-mocha-blue: #8b5cf6;
+  --catppuccin-mocha-sky: #94e2d5;
+  --catppuccin-mocha-teal: #94e2d5;
+  --catppuccin-mocha-green: #a6e3a1;
+  --catppuccin-mocha-yellow: #f9e2af;
+  --catppuccin-mocha-peach: #fab387;
+  --catppuccin-mocha-red: #f38ba8;
+  --catppuccin-mocha-mauve: #cba6f7;
+  --catppuccin-mocha-lavender: #b4befe;
+  --catppuccin-mocha-pink: #f5c2e7;
+}
+
+/* Aplica paleta ao Obsidian */
+.theme-dark {
+  --background-primary: var(--catppuccin-mocha-base);
+  --background-secondary: var(--catppuccin-mocha-surface0);
+  --background-secondary-alt: var(--catppuccin-mocha-surface0);
+  --background-muted: var(--catppuccin-mocha-surface0);
+  --background-modifier-hover: rgba(139, 92, 246, 0.1);
+  --background-modifier-active: rgba(139, 92, 246, 0.15);
+  --background-modifier-border: var(--catppuccin-mocha-surface1);
+  
+  --text-normal: var(--catppuccin-mocha-text);
+  --text-muted: var(--catppuccin-mocha-subtext0);
+  --text-faint: var(--catppuccin-mocha-muted);
+  --text-accent: var(--catppuccin-mocha-blue);
+  --text-accent-hover: var(--catppuccin-mocha-lavender);
+  
+  --interactive-normal: var(--catppuccin-mocha-surface1);
+  --interactive-hover: var(--catppuccin-mocha-surface0);
+  --interactive-accent: var(--catppuccin-mocha-blue);
+  --interactive-accent-hover: var(--catppuccin-mocha-lavender);
+  
+  --border-color: var(--catppuccin-mocha-surface1);
+  
+  /* Scrollbar */
+  --scrollbar-bg: transparent;
+  --scrollbar-thumb-bg: var(--catppuccin-mocha-surface1);
+  --scrollbar-active-thumb-bg: var(--catppuccin-mocha-overlay0);
+}
