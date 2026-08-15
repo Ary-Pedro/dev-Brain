@@ -152,3 +152,19 @@ tags: [meta, toolbox]
 ## Commands (0)
 
 _nenhum_
+
+### Engineering Fundamentals
+- [SOLID Principles](./engineering-fundamentals.md)
+- [Big O Complexity](./engineering-fundamentals.md)
+- [Design Patterns](./engineering-fundamentals.md)
+
+### Frontend
+- [UI Patterns](./frontend-patterns.md)
+- [Performance](./frontend-patterns.md)
+
+### Database
+- [SQL Design](./database-design.md)
+- [NoSQL](./database-design.md)
+
+### Open Source Tools
+- [Tools Catalog](./opensource-tools.md)
