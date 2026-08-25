@@ -1,8 +1,28 @@
 {
   "recentFiles": [
     {
+      "basename": "mcp-obsidian",
+      "path": "docker/mcp-obsidian.md"
+    },
+    {
+      "basename": "2026-08-12",
+      "path": "daily/2026-08-12.md"
+    },
+    {
+      "basename": "2026-08-10",
+      "path": "daily/2026-08-10.md"
+    },
+    {
       "basename": "keyword-routing",
       "path": "automation/keyword-routing.md"
+    },
+    {
+      "basename": "flow",
+      "path": "automation/flow.md"
+    },
+    {
+      "basename": "Home",
+      "path": "Home.md"
     },
     {
       "basename": "dev-spring",
@@ -19,10 +39,6 @@
     {
       "basename": "routing",
       "path": "routing.md"
-    },
-    {
-      "basename": "flow",
-      "path": "automation/flow.md"
     },
     {
       "basename": "00-index",
@@ -43,10 +59,6 @@
     {
       "basename": "dev-next",
       "path": "agents/dev-next.md"
-    },
-    {
-      "basename": "mcp-obsidian",
-      "path": "docker/mcp-obsidian.md"
     },
     {
       "basename": "mailerweb-panel-v2",
