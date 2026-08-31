@@ -42,6 +42,10 @@ aliases: [lessons]
 | [[django-uuid-pk-vs-integerfield\|UUID PK + serializer IntegerField + Number() = links zerados]] | django, uuid, drf, serializer, IntegerField, UUIDField, NaN |
 | [[meta-cloud-api-accepted-not-delivered\|Meta Cloud API: aceita (wamid) mas não entrega]] | meta, whatsapp, cloud-api, wamid, payment, allowlist, 24h-window, template |
 | [[meta-webhook-setup-gotchas\|Meta WABA webhook + Embedded Signup: gotchas]] | meta, webhook, callback-url, append-slash, subscribed_apps, override_callback_uri, per-waba, app-domains, config_id, js-sdk, vite-allowedhosts |
+| [[craft-js-playwright-manual-builder-check\|Script manual (não-framework) pra validar o builder Craft.js passo a passo]] | playwright, craft.js, builder, manual-check, screenshot-walkthrough, landing-pages, form-validation |
+| [[e2e-storagestate-limpa-i18next-locale\|Playwright: storageState origins:[] zera i18nextLng e UI renderiza em inglês]] | playwright, storageState, i18next, locale, placeholder, en-us, pt-br, timeout |
+| [[django-migration-add-add-conflito-staging-main\|MR aponta pra staging mas divergência com main — achar o conflito real antes de resolver]] | migration, add-add, conflito, merge-base, staging, main, dependencies, dangling, merge-tree |
+| [[dev-frontend-alpine-sem-chromium-playwright\|Rodar Playwright pelo container frontend (alpine) falha: chromium não existe em /usr/bin/chromium]] | playwright, chromium, executablePath, alpine, docker-compose, docker-compose.e2e.yml, ms-playwright |
 | [[phone-normalize-duplicate-contacts\|Telefone sem código de país duplica contato/sessão]] | telefone, normalize, e164, wa_id, country-code, find_or_create, phonenumbers |
 | [[waba-number-platform-type-cloud-api\|WABA: número não envia (ON_PREMISE / SMB)]] | waba, whatsapp, cloud-api, on-premise, platform_type, 133010, coexistence, register |
 
@@ -67,5 +71,10 @@ aliases: [lessons]
 | [[django-migration-numero-duplicado-branches-paralelas\|Duas migrations com mesmo número em branches paralelas quebram deploy]] | django migration, numero duplicado, conflito de migrations, deploy_preview, makemigrations --merge |
 | [[fork-agent-ignora-instrucao-readonly\|Fork instruído "só audite" pode editar mesmo assim]] | fork, subagent, read-only, edita fora do escopo, nested agent, token burn |
 | [[celery-redis-ssl-forcado-scheme-mismatch\|Celery quebra com redis:// quando settings força SSL incondicionalmente]] | rediss, ssl, celery, redis, ValueError, scheme-mismatch, production-settings-local |
+| [[docs-titulo-instrucao-precisa-verbo-acao\|Título de seção "(Mandatory)"/"(Obrigatório)" sem verbo de ação não muda comportamento]] | mandatory, obrigatório, título de seção, instrução para IA, CLAUDE.md, AGENTS.md, graphify |
+| [[gitlab-ci-curl-artifact-sem-job-token\|curl pra artifact de job em repo GitLab privado sem auth falha calado]] | gitlab, ci, curl, artifact, job-token, private-repo, 401, 403, silent-bug |
+| [[playwright-craftjs-builder-autosave-mascarada-validacao\|Teste E2E "passa" com HTTP 200 mas clique real foi bloqueado — autosave mascara (Craft.js/Playwright)]] | playwright, craftjs, connectors.create, copilot-builder-sync, autosave, waitForResponse, pieceName, pageTitle, race-condition, mailerweb-builder |
 
 Ver [[routing]] · [[_strategy]] · daily em `daily/`.
+
+| [[documentation-canonical-entrypoint|Documentação distribuída precisa de uma entrada canônica]] | documentation, single-source-of-truth, readme, roadmap, historical-docs |
