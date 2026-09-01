@@ -3,87 +3,60 @@ type: moc
 scope: global
 brain_policy: dev-brain
 write_policy: dev-brain-only
-audience: both
+audience: human
 source: human
 status: active
-last_verified: 2026-08-13
-token_policy: full
-tags: [meta, moc, home]
+last_verified: 2026-09-01
+token_policy: summary-first
+tags: [meta, home, dashboard]
+aliases: [Início, Home]
+banner: "[[assets/banners/home.svg]]"
+banner-y: 48
+cssclasses: [dashboard, wide-page]
 ---
 
-# 🏠 dev-Brain
+# dev-Brain
 
-> [!tip] Uma porta, uma decisão, um destino
-> Se você está procurando onde algo mora, comece aqui e siga a coluna da direita. Nada de abrir pasta por pasta.
+> Entrada operacional. O mapa técnico completo continua em [[00-index]].
 
-## O que você quer fazer agora?
+> [!home-card] Projetos
+> [[projects-board|Dashboard]] · [[projects.base|Base nativa]] · `projects/`
 
-| Intenção | Vá para |
-|---|---|
-| Escrever uma ideia solta | `NOTAS/` — `Ctrl+N` já cai lá, com frontmatter pronto |
-| Registrar o dia | `Ctrl+P` → *Daily note* — nasce em `daily/` |
-| Ver o que estou tocando | [[tasks-board]] — Kanban, é a **única** lista de tarefa |
-| Ver correção/débito aberto | [[pending-board]] |
-| Decidir **como** codar algo | [[routing]] → `know/` |
-| Entender um projeto | [[projects-board]] → card → mapa → grafo |
-| Achar a ferramenta certa | [[_toolbox]] · [[_esteira]] |
-| Saber o que é este vault | [[README]] · inventário em [[00-index]] |
+> [!home-card] Execução
+> comando `Project Manager: Open dashboard` · [[tasks-board|Checklists]] · [[tasks-open|Tarefas abertas]] · [[ai-triggers|Fila IA]]
 
-## Entender um projeto — sempre nesta ordem
+> [!home-card] Conhecimento
+> [[lessons-board|Lições]] · [[tags-board|Tags]] · [[routing|Roteamento]]
 
-Três arquivos por projeto, papéis diferentes. Ler fora de ordem é o que fazia tudo parecer perdido:
+> [!home-card] Captura
+> **Daily de hoje:** comando `Daily notes: Open today’s daily note` · `templates/` · [[flow|Fluxo operacional]]
 
-1. **`projects/<slug>-proj.md`** — card operacional: stack, `repo_path`, peso de contexto, tamanho do grafo. **Comece aqui.**
-2. **`map/<slug>.md`** — mapa humano: o que o projeto faz, decisões, armadilhas.
-3. **`graph/<slug>-grafo.md`** — saída do Graphify: estrutura real do código, god nodes, comunidades.
+## Projetos ativos
 
-Exemplo: `prontuario` → [[prontuario-proj]] → [[prontuario]] → [[prontuario-grafo]].
-
-## Os dois cérebros
-
-```
-dev-Brain        = COMO trabalhar (padrão, estratégia, aprendizado)   → escrita liberada
-mailerweb-brain  = O QUE existe no MailerWeb (domínio, apps, regras)  → SOMENTE LEITURA
+```dataview
+TABLE WITHOUT ID file.link AS "Projeto", status AS "Status", token_weight AS "Peso", stack AS "Stack"
+FROM "projects"
+WHERE type = "project" AND status != "deprecated"
+SORT choice(token_weight = "crítico", 0, choice(token_weight = "alto", 1, choice(token_weight = "médio", 2, 3))) ASC
 ```
 
-Regra completa em [[routing]]. O `mailerweb-brain` nunca é escrito daqui — `scripts/doctor.py` verifica a cada execução.
+Sem Dataview: [[projects-board|abrir tabela estática de projetos]].
 
-## Estrutura
+## Próximas tarefas
 
-| Pasta | O que guarda |
-|---|---|
-| `NOTAS/` | ideia solta, rascunho, captura rápida |
-| `daily/` | uma nota por dia de trabalho |
-| `know/` | padrão de engenharia — `lessons/`, `corrections/` |
-| `projects/` | card operacional por projeto |
-| `map/` | mapa humano por projeto |
-| `graph/` | saída do Graphify + digests |
-| `dashboards/` | Kanban e consultas Dataview |
-| `decisions/` | ADR — decisão com justificativa |
-| `templates/` | modelos aplicados automaticamente por pasta |
-| `agents/` · `automation/` · `scripts/` | como o assistente opera |
-
-## Atalhos
-
-| Tecla | Faz |
-|---|---|
-| `Ctrl + N` | nova nota (cai em `NOTAS/`) |
-| `Ctrl + O` | abrir nota |
-| `Ctrl + P` | paleta de comandos |
-| `Ctrl + ,` | configurações |
-| `Ctrl + E` | alternar edição/leitura |
-
-## Manutenção
-
-```bash
-cd ~/devSpace/dev-Brain
-python3 scripts/doctor.py                    # saúde do vault (frontmatter, links, cards)
-bash scripts/add-plugin.sh --list            # plugins instalados
-bash scripts/add-plugin.sh owner/repo        # instalar plugin (Obsidian FECHADO)
-bash scripts/install-plugins.sh              # restaurar binários após clone
+```tasks
+not done
+tag includes #task
+sort by priority
+sort by due
+limit 12
 ```
 
-> [!warning] Obsidian fechado para mexer em `.obsidian/*.json`
-> O Obsidian reescreve esses arquivos a partir da memória; editar com o app aberto perde a alteração sem aviso. Só `snippets/*.css` é seguro com ele aberto.
+Sem Tasks: [[tasks-board|abrir Kanban]].
 
-Tema: **Minimal**, acento `#8b5cf6`. Ajustes em Configurações → Style Settings / Minimal Theme Settings.
+## Atalhos de manutenção
+
+- Regenerar dashboards: `python3 dashboards/build-dashboards.py`
+- Saúde do vault: `python3 scripts/doctor.py`
+- Restaurar plugins: `bash scripts/install-plugins.sh`
+- Projetos operacionais: comando `Project Manager: Open dashboard`

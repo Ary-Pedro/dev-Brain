@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
+  <title id="title">dev-Brain</title>
+  <desc id="desc">Rede abstrata azul e violeta representando projetos, conhecimento e tarefas.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827"/><stop offset="0.52" stop-color="#1e3a8a"/><stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#67e8f9" stop-opacity=".8"/><stop offset="1" stop-color="#67e8f9" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="420" fill="url(#bg)"/>
+  <circle cx="1250" cy="65" r="320" fill="url(#glow)" opacity=".32"/>
+  <g stroke="#bae6fd" stroke-opacity=".35" stroke-width="2">
+    <path d="M80 320 330 145 555 285 790 105 1045 265 1320 105 1530 245" fill="none"/>
+    <path d="M190 70 330 145 555 80 790 105 930 45 1045 265 1260 340" fill="none"/>
+  </g>
+  <g fill="#e0f2fe">
+    <circle cx="80" cy="320" r="8"/><circle cx="190" cy="70" r="7"/><circle cx="330" cy="145" r="12"/>
+    <circle cx="555" cy="285" r="9"/><circle cx="555" cy="80" r="6"/><circle cx="790" cy="105" r="13"/>
+    <circle cx="930" cy="45" r="6"/><circle cx="1045" cy="265" r="12"/><circle cx="1260" cy="340" r="7"/>
+    <circle cx="1320" cy="105" r="10"/><circle cx="1530" cy="245" r="8"/>
+  </g>
+  <text x="88" y="235" fill="#fff" font-family="Inter,Segoe UI,sans-serif" font-size="78" font-weight="700">dev-Brain</text>
+  <text x="92" y="286" fill="#bae6fd" font-family="Inter,Segoe UI,sans-serif" font-size="27">projetos · conhecimento · execução</text>
+</svg>

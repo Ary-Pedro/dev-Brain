@@ -6,7 +6,7 @@ write_policy: dev-brain-only
 audience: both
 source: human
 status: active
-last_verified: 2026-06-19
+last_verified: 2026-09-01
 token_policy: full
 tags: [meta, automation, flow]
 ---
@@ -18,19 +18,35 @@ tags: [meta, automation, flow]
 ## O ciclo
 
 ```text
-capturar → planejar → criar → decidir → registrar → versionar grafo
+capturar → priorizar → executar → revisar → registrar → versionar grafo
 ```
 
 | Passo | Ferramenta | Quem | O quê |
 |-------|-----------|------|-------|
 | **Capturar** | `daily/` + Day Planner | IA/humano | sessão do dia; blocos de tempo no daily |
-| **Planejar** | Tasks + Kanban ([[tasks-board]]) | ambos | tarefa = `- [ ]`; visualiza/move card no board |
-| **Listar** | Tasks query ([[tasks-open]]) | IA | checklist viva de tudo aberto |
+| **Priorizar** | Project Manager + Bases Kanban | ambos | projeto, tarefa, prazo, dependência, prioridade e fila da IA |
+| **Executar** | `work/projects/` + [[ai-triggers]] | ambos | tarefa Markdown ligada ao card canônico por `project_ref` |
+| **Listar** | Tasks query ([[tasks-open]]) | IA | checklists simples fora do Project Manager |
 | **Criar nota** | Templater (`templates/`) | ambos | `project-card` · `lesson` · `session` · `decision` |
 | **Decidir** | `decisions/` (ADR) | humano | escolha estrutural, datada, **imutável** |
 | **Registrar** | `/journal` (SessionEnd hook) | IA | destila daily → [[lessons]] / [[corrections]] |
 | **Grafo** | `build-all.sh` → `summarize.py` → `vector-map.py` → `build-dashboards.py` | script | estrutura + semântica + dashboards regenerados |
 | **Navegar** | Recent Files · Iconize · Graph view | humano | últimos tópicos; ícones por categoria |
+
+
+## Duas camadas de projeto
+
+```text
+projects/*.md                         = contexto/routing canônico da IA
+work/projects/<nome>/<nome>.md        = projeto operacional
+work/projects/<nome>/_tasks/*.md      = tarefas, dependências e tempo
+```
+
+Não marcar cards canônicos com `pm-project: true`; Project Manager pode regravar/mover notas sob seu controle. Ligação: `customFields.project_ref`. Decisão: [[0005-operacao-de-projetos-e-triggers-ia-2026-09]].
+
+## Trigger da IA
+
+`ai_trigger: ready` + `ai_action` tornam tarefa selecionável pela IA. Não significam execução autônoma. Pedido/comando explícito continua obrigatório. Contrato completo: [[ai-triggers]].
 
 ## Convenção de tarefa (Tasks)
 

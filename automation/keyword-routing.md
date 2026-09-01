@@ -108,6 +108,8 @@ Ver também: [[typescript-next]] · [[code-style]] · [[performance]] · [[testi
 ## Por intenção
 | Gatilho (pt/en) | Skill | Agent |
 |---|---|---|
+| projeto, prazo, prioridade, tempo, kanban, gantt | `/process-modeling` `/architecture-modeling` | architect |
+| fila IA, trigger, ai_trigger, ai_action | `/infra-security` `/process-modeling` | architect · security-auditor |
 | requisito, fluxo, regra de negócio, caso de uso, levantar | `/process-modeling` | process-analyst |
 | arquitetura, como estruturar, design, tradeoff | `/architecture-modeling` `/design-patterns` | architect |
 | feature completa, do front ao banco, end-to-end | `/fullstack-feature` | architect → devs |

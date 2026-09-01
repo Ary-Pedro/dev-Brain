@@ -1,10 +1,10 @@
 ---
 tags: [tech, architecture, agents, tools, knowledge]
-type: knowledge
+type: note
 scope: global
 brain_policy: dev-brain
 write_policy: dev-brain-only
-audience: ai|human
+audience: both
 source: human
 status: active
 confidence: high

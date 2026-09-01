@@ -40,7 +40,8 @@ dev-Brain/
 ├── routing.md       ← quando consultar cada brain
 ├── know/            ← BOAS PRÁTICAS (o COMO) — governança · lessons/ · corrections/
 ├── map/             ← mapa de alto nível do devSpace (o ONDE, resumido)
-├── projects/        ← cards vivos por projeto (token_weight, brain_policy, próxima ação)
+├── projects/        ← contexto/routing canônico da IA por projeto
+├── work/projects/   ← execução: tarefas, prazos, dependências e tempo
 ├── agents/          ← specs dos sub-agents especializados (stack + meta)
 ├── graph/           ← saída do graphify (graph.json, GRAPH_REPORT.md) + vector maps + missing-links
 ├── decisions/       ← ADRs — decisões arquiteturais datadas e imutáveis
@@ -51,14 +52,15 @@ dev-Brain/
 └── docker/          ← infra do vault (compose, MCP Obsidian)
 ```
 
-Padrão de metadata em [[_frontmatter]]; loop operacional em [[flow]].
+Padrão de metadata em [[_frontmatter]]; loop operacional em [[flow]]; triggers em [[ai-triggers]].
 
 ## Uso com Claude Code
 
 1. Antes de codar, Claude lê [[routing]] → decide quais notas de `know/` aplicar.
 2. `know/` define docstring, naming, estilo, testes, segurança — **por stack**.
 3. `map/` localiza o projeto e aponta para o brain de domínio (ex.: mailerweb-brain).
-4. `graph/` dá a visão grafo do código (gerado por [graphify](https://github.com/safishamsi/graphify)).
+4. `graph/` dá a visão grafo do código (gerado por graphify).
+5. Project Manager registra execução em `work/`; MCP acessa estado vivo do Obsidian.
 
 ## Abrir no Obsidian
 

@@ -48,3 +48,9 @@ graphify-out/
 .env.*
 # ...exceto o template versionado (sem valores reais)
 !.env.example
+# Python — bytecode/cache local
+__pycache__/
+*.py[cod]
+
+# Credenciais/certificados gerados pelo Local REST API + MCP
+.obsidian/plugins/obsidian-local-rest-api/data.json

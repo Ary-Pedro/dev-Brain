@@ -36,7 +36,7 @@ tags: [meta, moc]
 ## 📦 projects/ — cards vivos (camada operacional)
 
 Estado vivo de cada projeto (stack, repo_path, **token_weight**, brain_policy, próxima ação). O agente consulta ANTES de carregar contexto pesado.
-- [[mailerweb-panel-v2-proj|panel-v2]] (crítico) · [[theds-panel-proj|theds]] (crítico) · [[mailerweb-portal-proj|portal]] · [[wiks-proj|wiks]] · [[prontuario-proj|prontuario]] · [[faculdade-alessandro-proj|faculdade]] · [[faculdade-atvdd-proj|atvdd]] · [[meudinheiro-v2-proj|meudinheiro]]
+- [[mailerweb-panel-v2-proj|panel-v2]] (crítico) · [[theds-panel-proj|theds]] (crítico) · [[mailerweb-portal-proj|portal]] · [[wiks-proj|wiks]] · [[meudinheiro-v2-proj|meudinheiro]] · [[dev-brain-proj|dev-Brain]]
 
 ## 🤖 agents/ — sub-agents
 
@@ -52,13 +52,14 @@ Estado vivo de cada projeto (stack, repo_path, **token_weight**, brain_policy, p
 
 ## 📊 dashboards/ — leitura gerencial + operação
 
-- [[projects-board|projetos]] (tabela gerada por `build-dashboards.py`, sem plugin) · [[lessons-board|lições]] · [[pending-board|pendências]] · [[graph-health-board|saúde do grafo]]
-- [[tasks-board|board Kanban]] — planejar/mover cards · [[tasks-open|tarefas abertas]] — Tasks query + convenção que a IA segue
+- [[Home|Home]] · [[projects.base|Projects (Bases)]] · [[projects-board|projetos (fallback gerado)]] · [[lessons-board|lições]] · [[pending-board|pendências]] · [[graph-health-board|saúde do grafo]]
+- [[projects.base|Kanban Bases]] — status dos project cards · comando `Project Manager: Open dashboard` — execução em `work/projects/`
+- [[tasks-board|board de checklists]] · [[tasks-open|tarefas abertas]] · [[ai-triggers|contrato da fila IA]] · [[tags-board|tags]]
 
 ## ⚖️ decisions/ — ADRs (decisões arquiteturais)
 
 Escolha estrutural datada e **imutável** (o POR QUÊ). Ver [[decisions/README\|decisions]] · template em [[_template]].
-- [[0001-dois-cerebros-mailerweb-readonly|ADR-0001]] dois cérebros / read-only · [[0002-dashboards-plugin-free|ADR-0002]] dashboards sem plugin
+- [[0001-dois-cerebros-mailerweb-readonly|ADR-0001]] dois cérebros / read-only · [[0002-dashboards-plugin-free|ADR-0002]] dashboards sem plugin · [[0004-mcp-obsidian-local-rest-api-2026-09|ADR-0004]] MCP Obsidian · [[0005-operacao-de-projetos-e-triggers-ia-2026-09|ADR-0005]] projetos/triggers
 
 ## 🗺️ map/ — Inventário do devSpace
 

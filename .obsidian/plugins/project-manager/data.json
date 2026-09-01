@@ -1,0 +1,46 @@
+{
+  "projectsFolder": "work/projects",
+  "peopleFolder": "work/people",
+  "excludedFolders": [
+    "templates",
+    "work/projects/archive"
+  ],
+  "defaultView": "kanban",
+  "notificationsEnabled": true,
+  "notificationLeadDays": 2,
+  "autoArchiveDays": 0,
+  "customFields": [
+    {
+      "id": "project_ref",
+      "name": "Project context",
+      "type": "text",
+      "icon": "brain"
+    },
+    {
+      "id": "ai_trigger",
+      "name": "AI trigger",
+      "type": "select",
+      "options": [
+        "none",
+        "ready",
+        "running",
+        "blocked",
+        "done"
+      ],
+      "icon": "bot"
+    },
+    {
+      "id": "ai_action",
+      "name": "AI action",
+      "type": "select",
+      "options": [
+        "analyze",
+        "plan",
+        "implement",
+        "review",
+        "journal"
+      ],
+      "icon": "workflow"
+    }
+  ]
+}

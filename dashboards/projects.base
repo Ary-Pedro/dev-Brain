@@ -1,0 +1,56 @@
+filters:
+  and:
+    - file.inFolder("projects")
+    - type == "project"
+properties:
+  file.name:
+    displayName: Projeto
+  status:
+    displayName: Status
+  token_weight:
+    displayName: Peso IA
+  stack:
+    displayName: Stack
+  brain_policy:
+    displayName: Domínio
+  repo_path:
+    displayName: Repositório
+views:
+  - type: table
+    name: Projetos
+    order:
+      - file.name
+      - status
+      - token_weight
+      - stack
+      - brain_policy
+      - repo_path
+    sort:
+      - property: status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: cards
+    name: Cards
+    order:
+      - file.name
+      - status
+      - token_weight
+      - stack
+  - type: kanban-view
+    name: Fluxo
+    order:
+      - file.name
+      - token_weight
+      - stack
+      - brain_policy
+    groupByProperty: note.status
+    cardTitleProperty: file.name
+    columnOrders:
+      note.status:
+        - active
+        - draft
+    cardOrders:
+      note.status: {}
+    columnColors:
+      note.status: {}

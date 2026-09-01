@@ -1,0 +1,30 @@
+/* Dashboard leve: funciona com tema padrão e respeita modo claro/escuro. */
+.dashboard .markdown-preview-sizer,
+.dashboard.markdown-source-view.mod-cm6 .cm-contentContainer {
+  max-width: 1100px;
+}
+
+.dashboard h1 {
+  letter-spacing: -0.025em;
+  margin-bottom: 0.35rem;
+}
+
+.dashboard .callout[data-callout="home-card"] {
+  --callout-color: 96, 165, 250;
+  --callout-icon: lucide-layout-dashboard;
+  display: inline-block;
+  vertical-align: top;
+  width: min(100%, 31rem);
+  margin: 0.35rem 0.5rem 0.35rem 0;
+}
+
+.dashboard .callout[data-callout="home-card"] .callout-title {
+  font-size: 1rem;
+}
+
+@media (max-width: 700px) {
+  .dashboard .callout[data-callout="home-card"] {
+    display: block;
+    width: 100%;
+  }
+}

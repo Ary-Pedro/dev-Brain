@@ -1,0 +1,18 @@
+{
+  "excalibrainFilepath": "dashboards/excalibrain.md",
+  "indexUpdateInterval": 60000,
+  "excludeFilepaths": [
+    ".obsidian",
+    ".sync",
+    "assets",
+    "codex-mirror",
+    "graph",
+    "skill-observations",
+    "work/projects/archive"
+  ],
+  "showFolderNodes": false,
+  "showTagNodes": false,
+  "showAttachments": false,
+  "maxItemCount": 30,
+  "renderSiblings": false
+}

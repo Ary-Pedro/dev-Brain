@@ -2,12 +2,14 @@
 type: project
 project: <% tp.file.title %>
 scope: <% tp.file.title %>
-repo_path: 
+repo_path:
 stack: []
 brain_policy: dev-brain
 write_policy: dev-brain-only
 domain_brain: (nenhum)
 status: draft
+priority: medium
+next_review:
 token_weight: baixo
 graph_nodes: 0
 graph_edges: 0
@@ -17,6 +19,10 @@ confidence: low
 last_verified: <% tp.date.now("YYYY-MM-DD") %>
 token_policy: summary-first
 tags: [project]
+operational_project:
+up: "[[00-index]]"
+banner: "[[assets/banners/projects.svg]]"
+banner-y: 50
 ---
 
 # <% tp.file.title %> — card vivo
