@@ -2,8 +2,7 @@
   "monoFontFamily": "",
   "alwaysUpdateLinks": true,
   "newLinkFormat": "shortest",
-  "attachmentFolderPath": "graph",
+  "attachmentFolderPath": "assets/attachments",
   "showUnsupportedFiles": true,
-  "newFileLocation": "folder",
-  "newFileFolderPath": "NOTAS"
+  "newFileLocation": "root"
 }

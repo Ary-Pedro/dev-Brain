@@ -138,7 +138,8 @@ A primeira shortlist, registrada em junho de 2026, citava QuickAdd, Smart Connec
 ## MCP/REST adotado
 
 - Plugin: `obsidian-local-rest-api` 5.1.0.
-- Endpoint: `https://127.0.0.1:27124/mcp/`.
-- Docker publica `127.0.0.1:27124:27124`; HTTP `27123` fica desligado.
+- Windows/UI: `https://127.0.0.1:27124/mcp/`.
+- Docker/REST: `https://127.0.0.1:27125`, publicado de `27124`.
+- Codex no WSL: `http://127.0.0.1:27126/mcp/`, publicado de `27123`, loopback e bearer obrigatórios.
 - Filesystem continua fallback.
 - Decisão e teste: [[0004-mcp-obsidian-local-rest-api-2026-09]] · [[mcp-obsidian]].

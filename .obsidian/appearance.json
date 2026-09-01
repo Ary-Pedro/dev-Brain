@@ -11,7 +11,8 @@
     "rounded-images",
     "focus-mode",
     "catppuccin-mocha",
-    "commander-highlight"
+    "commander-highlight",
+    "dev-brain-dashboard"
   ],
   "accentColor": "#8b5cf6"
 }

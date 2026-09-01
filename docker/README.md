@@ -26,7 +26,8 @@ Primeira vez baixa a imagem `lscr.io/linuxserver/obsidian` (~1.5 GB).
 ## Acessar
 
 - http://localhost:3838  (ou https://localhost:3839) — interface gráfica
-- https://127.0.0.1:27124/mcp/ — MCP nativo autenticado; somente loopback do host
+- https://127.0.0.1:27125/ — REST/HTTPS do Docker; o app Windows usa `27124`
+- http://127.0.0.1:27126/mcp/ — MCP autenticado para Codex no WSL
 - No WSL2: o `localhost` do Windows alcança a porta. Se não, use o IP do WSL: `hostname -I`.
 
 ## Abrir o vault (1ª vez)
@@ -51,6 +52,6 @@ docker compose down -v          # remover tudo, inclusive settings do Obsidian
 
 - O vault é **bind-mount read-write**: edições no Obsidian gravam direto em `~/devSpace/dev-Brain`.
 - `obsidian_config` (named volume) guarda só o estado/UI do Obsidian, não o vault.
-- MCP/REST: `0.0.0.0:27124` existe dentro do container; Docker publica apenas `127.0.0.1:27124` no host.
-- HTTP inseguro `27123` permanece desativado. API key e certificados não entram no Git.
+- MCP/REST: portas internas `27124` (HTTPS) e `27123` (HTTP) são publicadas como `127.0.0.1:27125` e `127.0.0.1:27126`.
+- HTTP `27126` existe para o cliente MCP no WSL, exige bearer token e nunca deve sair do loopback. API key e certificados não entram no Git.
 - Grafo de **código** (graphify) é outra coisa: `dev-Brain/graph/*/GRAPH_REPORT.md` + `graph.json` (ver `graph/README.md`).

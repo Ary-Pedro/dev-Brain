@@ -8,37 +8,28 @@ source: human
 status: active
 last_verified: 2026-09-01
 token_policy: full
-tags: [meta, mcp, obsidian, security]
+tags: [meta, mcp, obsidian, security, codex]
 ---
 
 # MCP Obsidian — acesso vivo ao vault
 
 ## Decisão atual
 
-Usar **Local REST API with MCP 5.1.0**. O plugin já contém servidor MCP nativo e acessa estado vivo do Obsidian: vault, metadados, arquivo ativo e comandos.
+Usar **Local REST API with MCP 5.1.0**. O plugin contém servidor MCP nativo e acessa vault, metadados, arquivo ativo e comandos.
 
-Não adicionar outra ponte agora:
-
-- `MarkusPfundstein/mcp-obsidian`: depende do mesmo REST API e adiciona processo Python intermediário.
-- `istefox/obsidian-mcp-connector`: servidor completo, mas escuta apenas em loopback dentro do processo do Obsidian; no Docker atual, o host não alcança esse listener sem rede/bridge adicional.
-- Filesystem local: continua fallback simples quando estado vivo do app não for necessário.
-
-Decisão: [[0004-mcp-obsidian-local-rest-api-2026-09]].
-
-## Arquitetura
+Topologia:
 
 ```text
-Cliente MCP no host
-  -> HTTPS https://127.0.0.1:27124/mcp/
-  -> publicação Docker 127.0.0.1:27124:27124
-  -> listener 0.0.0.0:27124 dentro do container
-  -> plugin Local REST API with MCP
-  -> vault /config/dev-Brain
+Obsidian Windows/UI -> HTTPS 127.0.0.1:27124 -> cópia Windows do vault
+Codex no WSL      -> HTTP  127.0.0.1:27126 -> Docker:27123 -> vault canônico WSL
+REST Docker       -> HTTPS 127.0.0.1:27125 -> Docker:27124 -> vault canônico WSL
 ```
 
-`0.0.0.0` vale somente dentro do namespace do container. A publicação Docker fica presa ao loopback do host. Não publicar como `27124:27124`.
+Portas `27125` e `27126` são publicadas somente em loopback. `27126` exige bearer token mesmo usando HTTP. Não publicar nenhuma API do vault em `0.0.0.0` no host.
 
-## Configuração do plugin
+Decisões: [[0004-mcp-obsidian-local-rest-api-2026-09]] · [[0006-obsidian-windows-primario-2026-09]].
+
+## Configuração do plugin Docker
 
 Arquivo runtime, ignorado pelo Git:
 
@@ -51,72 +42,64 @@ Configuração esperada:
 ```json
 {
   "bindingHost": "0.0.0.0",
-  "enableInsecureServer": false,
+  "enableInsecureServer": true,
   "enableSecureServer": true,
   "port": 27124,
   "insecurePort": 27123
 }
 ```
 
-O Obsidian gera `apiKey` e certificados no primeiro carregamento do plugin. Nunca copiar esses valores para nota, commit, log ou exemplo versionado.
+`0.0.0.0` vale dentro do container. Docker restringe ambas as publicações ao `127.0.0.1` do host. O Obsidian gera `apiKey` e certificados. Nunca copiar esses valores para nota, commit, log ou exemplo versionado.
 
-## Cliente MCP
+## Cliente Codex
 
-Endpoint:
+Configuração global esperada em `~/.codex/config.toml`:
 
-```text
-https://127.0.0.1:27124/mcp/
+```toml
+[mcp_servers.obsidianDevBrain]
+url = "http://127.0.0.1:27126/mcp/"
+bearer_token_env_var = "OBSIDIAN_DEV_BRAIN_API_KEY"
 ```
 
-Autenticação:
+O ambiente local carrega `OBSIDIAN_DEV_BRAIN_API_KEY` do `data.json` ignorado pelo Git. O segredo não fica no repositório.
 
-```text
-Authorization: Bearer <segredo local>
+Validar registro:
+
+```bash
+codex mcp get obsidianDevBrain
+codex mcp list
 ```
 
-Exemplo conceitual — o cliente deve resolver o token por variável/secret store, sem valor literal no repositório:
-
-```json
-{
-  "mcpServers": {
-    "obsidian": {
-      "type": "http",
-      "url": "https://127.0.0.1:27124/mcp/",
-      "headers": {
-        "Authorization": "Bearer ${OBSIDIAN_API_KEY}"
-      }
-    }
-  }
-}
-```
-
-O certificado é emitido por CA local do plugin. Preferir confiar nessa CA no cliente/OS. Não habilitar HTTP `27123` apenas para contornar TLS.
+Nova sessão do Codex é necessária após alterar MCP ou variável de ambiente.
 
 ## Subir e validar
 
 ```bash
 cd ~/devSpace/dev-Brain
 docker compose -f docker/docker-compose.yml up -d
-curl -k -i https://127.0.0.1:27124/
-ss -ltnp | grep -E ':(27124|27123)\b'
+bash scripts/install-plugins.sh --check
+ss -ltnp | grep -E ':(27125|27126)\b'
 ```
 
-Resultado seguro esperado:
+Teste REST autenticado sem imprimir segredo:
 
-- `27124` publicado em `127.0.0.1`, não em `0.0.0.0` no host;
-- `27123` fechado;
-- requisição a endpoint protegido sem bearer token rejeitada com `401`;
-- cliente autenticado lista tools e consegue ler `Home.md`;
-- teste de escrita usa nota temporária e remove a nota ao final.
+```bash
+KEY=$(python3 -c 'import json; print(json.load(open(".obsidian/plugins/obsidian-local-rest-api/data.json"))["apiKey"])')
+curl -sS -o /dev/null -w '%{http_code}\n' \
+  -H "Authorization: Bearer $KEY" \
+  http://127.0.0.1:27126/vault/
+unset KEY
+```
 
-## Primeiro uso
+Resultado esperado: HTTP `200`; `27125` e `27126` presos a `127.0.0.1`; requisição sem bearer rejeitada com `401`.
 
-1. Abrir `http://127.0.0.1:3838`.
-2. Abrir `/config/dev-Brain` como vault.
+## Primeiro uso no Windows
+
+1. Executar `scripts/install-plugins.sh` apontando para o vault Windows.
+2. Abrir o vault pelo Obsidian Windows.
 3. Autorizar plugins comunitários.
 4. Confirmar **Local REST API with MCP** ativo.
-5. Conferir HTTPS ligado, HTTP desligado e bind interno `0.0.0.0`.
-6. Restringir o arquivo runtime: `chmod 600 .obsidian/plugins/obsidian-local-rest-api/data.json`.
-7. Copiar API key somente para o secret store/configuração local do cliente.
+5. Manter HTTPS em `27124` e loopback.
+6. Nunca versionar `data.json`.
 
 Relacionado: [[obsidian-plugins]] · [[routing]].

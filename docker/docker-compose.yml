@@ -21,7 +21,8 @@ services:
     ports:
       - "3838:3000"               # http  (web GUI) — 3000/3001 ocupadas pelo mailerweb frontend
       - "3839:3001"               # https
-      - "127.0.0.1:27124:27124"   # Local REST API + MCP; acessível só no host local
+      - "127.0.0.1:27125:27124"   # API do Obsidian Docker; 27124 fica reservado ao app Windows
+      - "127.0.0.1:27126:27123"   # MCP HTTP loopback para clientes WSL/Codex (bearer obrigatório)
     volumes:
       - obsidian_config:/config                       # settings/estado do Obsidian (persistente)
       - ${HOME}/devSpace/dev-Brain:/config/dev-Brain  # o vault (bind, read-write)
