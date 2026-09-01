@@ -23,4 +23,4 @@ aliases: [graphify-readonly-repo-scratch-pattern]
 
 **Evitar futuro:** antes de rodar qualquer pipeline de graphify/AST sobre um repo com regra de "não tocar" no CLAUDE.md do projeto, checar se é `cwd`-relativo. Vendor dirs (`node_modules`, `venv`, `.next`, `__pycache__`, dist, `.claude/worktrees`) já são cobertos pelo `graphify.detect._SKIP_DIRS`/`_is_noise_dir` por padrão — não precisa excluir manualmente. Mas dirs de dados não-vendor (ex: assets de mídia `data/` num monorepo) precisam de `extra_excludes` explícito no `detect()`, já que não são reconhecidos como "cache/build dir".
 
-**Visto em:** [[daily/2026-07-30]] · script [[dev-Brain/graph/build-all.sh]]
+**Visto em:** [[daily/2026-07-30]] · script `graph/build-all.sh`

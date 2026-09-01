@@ -16,4 +16,4 @@ aliases: [documentation-canonical-entrypoint]
 
 **Evitar futuro:** toda mudança de direção atualiza primeiro entrada canônica; documento novo precisa declarar escopo, vigência e relação com fonte principal.
 
-**Visto em:** [[daily/2026-08-31]] · stack [[architecture]]
+**Visto em:** [[daily/2026-08-31]] · stack `architecture`

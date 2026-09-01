@@ -35,6 +35,15 @@ O alvo está em ~/devSpace/mailerWeb/ ?
 
 > Skills/agents/plugins disponíveis para sugerir: ver [[_toolbox]] (mantido pelo hook `dev-brain-sync.js` a cada sessão).
 
+> ⚙️ **Nem tudo listado em [[_toolbox]] está ligado.** Estado padrão é minimalista — só `caveman`,
+> `claude-mem`, `dev-django`, `dev-uiux` e `mailerweb-bridge` ficam sempre ativos em
+> `~/.claude/settings.json`; o resto foi desligado por baixo uso real (ver [[_tool-activation-policy]]).
+>
+> 🔔 **OBRIGATÓRIO, não opcional**: antes de fechar qualquer resposta, checar se a ferramenta ideal
+> pro pedido está desligada. Se estiver, sinalizar ao usuário e oferecer o fluxo de ativação sob
+> demanda — nunca substituir em silêncio por uma ferramenta ligada só porque é "parecida o
+> suficiente". Detalhe da rotina em [[_tool-activation-policy]].
+
 ## Sempre (qualquer projeto)
 
 Aplicar `know/`:

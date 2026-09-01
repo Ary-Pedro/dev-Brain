@@ -4,9 +4,11 @@ scope: global
 brain_policy: dev-brain
 write_policy: dev-brain-only
 audience: human
-source: ai
+source: human
 status: active
 date: <% tp.date.now("YYYY-MM-DD") %>
+last_verified: <% tp.date.now("YYYY-MM-DD") %>
+token_policy: summary-first
 tags: [session]
 ---
 
@@ -25,4 +27,5 @@ tags: [session]
 
 
 ## Pendências
-- [ ] 
+
+- [ ]  #task

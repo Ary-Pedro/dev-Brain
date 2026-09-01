@@ -17,7 +17,7 @@ tags: [meta, toolbox]
 >
 > dev-Brain usa esta lista para **sugerir** skill/plugin/agent certo por tarefa. Ver [[routing]].
 
-Última sync: 2026-08-13T12:09:28.448Z
+Última sync: 2026-09-01T15:41:21.959Z
 
 ## Índice de gatilhos (por fase)
 
@@ -109,42 +109,31 @@ tags: [meta, toolbox]
 | `uiux-basic` | Análise de UX/UI sem ferramenta externa — qualidade de fluxo, avaliação heurística, carga cognitiva, | user |
 | `uiux-figma` | Extrai guia de UX/UI do Figma via MCP quando o arquivo de design é a fonte de verdade — tokens, layo | user |
 
-## Agents (24)
+## Agents (13)
 
 | Agent | Descrição | Origem |
 |-------|-----------|--------|
 | `agent-sdk-verifier-py` | Use this agent to verify that a Python Agent SDK application is properly configured, follows SDK bes | plugin |
 | `agent-sdk-verifier-ts` | Use this agent to verify that a TypeScript Agent SDK application is properly configured, follows SDK | plugin |
-| `architect` | Arquiteto de software. Use ao desenhar sistema/módulo/feature complexa, decidir estrutura, avaliar t | user |
-| `brain-architect` | Mantém a saúde do dev-Brain: frontmatter padrão ([[_frontmatter]]), links/MOCs, triagem de missing-l | user |
 | `cavecrew-builder` | Surgical 1-2 file edit. Typo fixes, single-function rewrites, mechanical | plugin |
 | `cavecrew-investigator` | Read-only code locator. Returns file:line table for "where is X defined", | plugin |
 | `cavecrew-reviewer` | Diff/branch/file reviewer. One line per finding, severity-tagged, no praise, | plugin |
 | `code-simplifier` | Simplifies and refines code for clarity, consistency, and maintainability while preserving all funct | plugin |
-| `context-economist` | <Decide o MENOR conjunto de fontes p/ responder uma tarefa no devSpace, minimizando tokens. Use ANTE | user |
-| `data-analyst` | Analista de dados. Use ao definir/validar métrica ou KPI, montar relatório/dashboard de dados, inter | user |
-| `dev-dba` | DBA / engenheiro de dados sênior. Use quando a tarefa for modelar schema, escrever/otimizar query, c | user |
-| `dev-devops` | Engenheiro DevOps/infra sênior. Use quando a tarefa for Docker/Compose, CI/CD (GitLab/GitHub Actions | user |
 | `dev-django` | Dev sênior Python/Django. Use quando a tarefa for codar/revisar/refatorar Python/Django (projetos: m | user |
-| `dev-next` | Dev sênior TypeScript/Next.js. Use quando a tarefa for codar, revisar ou refatorar TypeScript/Next.j | user |
-| `dev-spring` | Dev sênior Java/Spring Boot. Use quando a tarefa for codar, revisar ou refatorar Java/Spring Boot —  | user |
 | `dev-uiux` | Dev de UI/UX & front craft sênior. Use quando a tarefa tocar interface, acessibilidade (WCAG/a11y),  | user |
 | `impeccable-asset-producer` | Produces clean reusable raster assets from approved Impeccable mock references without redesigning t | plugin |
 | `impeccable-documenter` | Records DESIGN.md and its sidecar from a finished Impeccable build, deriving the design system from  | plugin |
 | `impeccable-finish-reviewer` | Reviews a finished Impeccable build against its direction contract, the approved comp, and the chose | plugin |
 | `impeccable-manual-edit-applier` | Applies leased Impeccable live manual copy-edit batches to source and returns canonical Apply result | plugin |
 | `mailerweb-bridge` | Ponte read-only para o domínio MailerWeb. Responde "onde está X", "o que é o fluxo Y", "qual a regra | user |
-| `process-analyst` | Analista de processo/requisitos (BPM + engenharia de requisitos). Use ANTES de codar feature nova/am | user |
-| `project-watcher` | Observador de projetos ativos (monitor) do devSpace. Use para gerar um panorama do que está acontece | user |
-| `qa-engineer` | Engenheiro de QA / gate de qualidade. Use para validar prontidão de uma entrega antes de merge/relea | user |
 
 ## Plugins (8)
 
 - `caveman@caveman`
+- `claude-mem@thedotmack`
 - `impeccable@impeccable`
 - `obsidian@obsidian-skills`
 - `superpowers@claude-plugins-official`
-- `claude-mem@thedotmack`
 - `code-simplifier@claude-plugins-official`
 - `claude-md-management@claude-plugins-official`
 - `agent-sdk-dev@claude-plugins-official`
@@ -152,19 +141,3 @@ tags: [meta, toolbox]
 ## Commands (0)
 
 _nenhum_
-
-### Engineering Fundamentals
-- [SOLID Principles](./engineering-fundamentals.md)
-- [Big O Complexity](./engineering-fundamentals.md)
-- [Design Patterns](./engineering-fundamentals.md)
-
-### Frontend
-- [UI Patterns](./frontend-patterns.md)
-- [Performance](./frontend-patterns.md)
-
-### Database
-- [SQL Design](./database-design.md)
-- [NoSQL](./database-design.md)
-
-### Open Source Tools
-- [Tools Catalog](./opensource-tools.md)

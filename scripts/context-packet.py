@@ -1,88 +1,125 @@
 #!/usr/bin/env python3
-"""
-context-packet.py — monta o PACOTE DE CONTEXTO mínimo p/ uma tarefa, a partir do
-card do projeto + digest + lessons/decisions relevantes. NÃO despeja o vault.
+"""Monta pacote de contexto mínimo para uma tarefa, sem despejar o vault."""
+from __future__ import annotations
 
-Esse pacote é a ENTRADA da IA (Claude/Codex). Camadas (ver [[flow]]):
-  0 regra fixa · 1 skill · 2 ESTE pacote · 3 digest do grafo · 4 arquivo real só se preciso.
-
-Uso: python3 scripts/context-packet.py <slug> "<descrição da tarefa>"
-     (slug = nome do card sem -proj, ex: meudinheiro-v2, mailerweb-panel-v2)
-Saída: markdown no stdout (redirecione p/ um arquivo se quiser).
-"""
-import re, sys, pathlib
+import pathlib
+import re
+import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-if len(sys.argv) < 2:
-    print("uso: context-packet.py <slug> \"<tarefa>\""); sys.exit(2)
-slug = sys.argv[1].replace("-proj", "")
-task = sys.argv[2] if len(sys.argv) > 2 else "(descreva a tarefa)"
 
-def fm(text):
-    m = re.match(r"---\n(.*?)\n---", text, re.DOTALL)
-    d = {}
-    if m:
-        for ln in m.group(1).splitlines():
-            mm = re.match(r"([a-z_]+):\s*(.*)", ln)
-            if mm: d[mm.group(1)] = mm.group(2).strip()
-    return d
+STACK_NOTES = {
+    "django": "python-django",
+    "python": "python-django",
+    "spring": "java-spring",
+    "java": "java-spring",
+    "next": "typescript-next",
+    "nextjs": "typescript-next",
+    "typescript": "typescript-next",
+    "react": "typescript-next",
+    "vite": "typescript-next",
+}
+STACK_FAMILIES = {
+    "python": {"python", "django", "celery", "pytest", "drf"},
+    "javascript": {"javascript", "typescript", "next", "nextjs", "react", "vite", "node"},
+    "java": {"java", "spring"},
+}
 
-card_p = ROOT / "projects" / f"{slug}-proj.md"
-if not card_p.exists():
-    print(f"# Context Packet\n\n⚠️ Sem card projects/{slug}-proj.md. Crie via templates/project-card.md."); sys.exit(1)
-card = fm(card_p.read_text(encoding="utf-8"))
 
-stack = card.get("stack", "").strip("[]")
-weight = card.get("token_weight", "?")
-domain = card.get("domain_brain", "(nenhum)")
-is_mw = "mailerweb" in (card.get("scope", "") + domain)
+def fm(text: str) -> dict[str, str]:
+    match = re.match(r"---\r?\n(.*?)\r?\n---", text, re.DOTALL)
+    data: dict[str, str] = {}
+    if match:
+        for line in match.group(1).splitlines():
+            item = re.match(r"([A-Za-z_][A-Za-z0-9_-]*):\s*(.*)", line)
+            if item:
+                data[item.group(1)] = item.group(2).strip()
+    return data
 
-# regras de stack
-stack_note = {"django": "python-django", "python": "python-django", "spring": "java-spring",
-              "java": "java-spring", "next": "typescript-next", "typescript": "typescript-next",
-              "react": "typescript-next", "vite": "typescript-next"}
-rules = set()
-for k, v in stack_note.items():
-    if k in stack.lower(): rules.add(v)
 
-# lessons relevantes (scope = mailerweb se projeto MW, senão cross-repo + scope==slug)
-lessons = []
-for p in (ROOT / "know" / "lessons").glob("*.md"):
-    if p.name == "README.md": continue
-    d = fm(p.read_text(encoding="utf-8"))
-    sc = d.get("scope", "")
-    if (is_mw and sc == "mailerweb") or sc == "cross-repo" or sc == slug:
-        lessons.append(p.stem)
+def technical_families(text: str) -> set[str]:
+    tokens = set(re.findall(r"[a-z0-9]+", text.lower()))
+    return {family for family, markers in STACK_FAMILIES.items() if tokens & markers}
 
-decisions = [p.stem for p in sorted((ROOT / "decisions").glob("[0-9]*.md"))]
 
-print(f"""# Context Packet — {slug}
+def include_lesson(scope: str, lesson_fm: dict[str, str], slug: str, is_mailerweb: bool, project_families: set[str]) -> bool:
+    if scope == slug or (is_mailerweb and scope == "mailerweb"):
+        return True
+    if scope != "cross-repo":
+        return False
+    lesson_text = " ".join((lesson_fm.get("tags", ""), lesson_fm.get("keywords", "")))
+    lesson_families = technical_families(lesson_text)
+    return not lesson_families or bool(project_families & lesson_families)
+
+
+def build_packet(slug: str, task: str, root: pathlib.Path = ROOT) -> str:
+    slug = slug.removesuffix("-proj")
+    card_path = root / "projects" / f"{slug}-proj.md"
+    if not card_path.exists():
+        raise FileNotFoundError(f"Sem card projects/{slug}-proj.md. Crie via templates/project-card.md.")
+
+    card = fm(card_path.read_text(encoding="utf-8"))
+    stack = card.get("stack", "").strip("[]")
+    weight = card.get("token_weight", "?")
+    domain = card.get("domain_brain", "(nenhum)")
+    is_mailerweb = "mailerweb" in (card.get("scope", "") + domain).lower()
+    project_families = technical_families(stack)
+
+    rules = {note for marker, note in STACK_NOTES.items() if marker in re.findall(r"[a-z0-9]+", stack.lower())}
+
+    lessons = []
+    for path in sorted((root / "know" / "lessons").glob("*.md")):
+        if path.name == "README.md":
+            continue
+        lesson_fm = fm(path.read_text(encoding="utf-8"))
+        if include_lesson(lesson_fm.get("scope", ""), lesson_fm, slug, is_mailerweb, project_families):
+            lessons.append(path.stem)
+
+    decisions = [path.stem for path in sorted((root / "decisions").glob("[0-9]*.md"))]
+    return f"""# Context Packet — {slug}
 
 ## Tarefa
 {task}
 
 ## Projeto / domínio
 - Projeto: [[{slug}-proj|{slug}]] · stack: {stack} · token_weight: **{weight}**
-- Domínio: {"mailerweb-brain via [[mailerweb-bridge]] (READ-ONLY)" if is_mw else "independente — só dev-Brain, NÃO citar MailerWeb"}
+- Domínio: {"mailerweb-brain via [[mailerweb-bridge]] (READ-ONLY)" if is_mailerweb else "independente — só dev-Brain, NÃO citar MailerWeb"}
 - Mapa/estrutura: [[{slug}]] · grafo: [[{slug}-grafo]] · digest: graph/{slug}.digest.json
 
 ## Regras aplicáveis (know/)
-{chr(10).join(f"- [[{r}]]" for r in sorted(rules)) or "- (genéricas)"}
+{chr(10).join(f"- [[{rule}]]" for rule in sorted(rules)) or "- (genéricas)"}
 - universais: [[_principles]] [[code-style]] [[naming]] [[testing]] [[error-handling]] [[security]]
 
 ## Arquivos prováveis
 - (preencher após digest/graphify query — NÃO abrir repo inteiro)
 
 ## Lições relacionadas
-{chr(10).join(f"- [[{l}]]" for l in lessons) or "- (nenhuma)"}
+{chr(10).join(f"- [[{lesson}]]" for lesson in lessons) or "- (nenhuma)"}
 
 ## Decisões relacionadas
-{chr(10).join(f"- [[{d}]]" for d in decisions) or "- (nenhuma)"}
+{chr(10).join(f"- [[{decision}]]" for decision in decisions) or "- (nenhuma)"}
 
 ## Não fazer
 - NÃO abrir repo inteiro nem graph.json cru (use digest + graphify query).
-{"- NÃO escrever no mailerweb-brain (read-only). NÃO duplicar domínio aqui." if is_mw else "- NÃO citar apps/fluxos/regras MailerWeb (anti-alucinação)."}
+{"- NÃO escrever no mailerweb-brain (read-only). NÃO duplicar domínio aqui." if is_mailerweb else "- NÃO citar apps/fluxos/regras MailerWeb (anti-alucinação)."}
 
 ## Orçamento de contexto
-**{weight}** — {"crítico: exigir plano antes de ler mais; bridge+digest+query, nunca repo inteiro" if weight in ("crítico","critico") else "alto: delegar/digest" if weight=="alto" else "médio: digest + graphify query dirigida" if weight in ("médio","medio") else "baixo: resumo + ~2 notas"}
-""")
+**{weight}** — {"crítico: exigir plano antes de ler mais; bridge+digest+query, nunca repo inteiro" if weight in ("crítico", "critico") else "alto: delegar/digest" if weight == "alto" else "médio: digest + graphify query dirigida" if weight in ("médio", "medio") else "baixo: resumo + ~2 notas"}
+"""
+
+
+def main(argv: list[str] | None = None) -> int:
+    args = sys.argv[1:] if argv is None else argv
+    if not args:
+        print('uso: context-packet.py <slug> "<tarefa>"')
+        return 2
+    try:
+        print(build_packet(args[0], args[1] if len(args) > 1 else "(descreva a tarefa)"))
+    except FileNotFoundError as error:
+        print(f"# Context Packet\n\n⚠️ {error}")
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

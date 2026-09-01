@@ -19,3 +19,6 @@
 ## 2026-08-02T20:47:53.698Z
 - +agents: agent-sdk-verifier-py, agent-sdk-verifier-ts, code-simplifier
 - +plugins: agent-sdk-dev@claude-plugins-official, claude-md-management@claude-plugins-official, claude-mem@thedotmack, code-simplifier@claude-plugins-official
+
+## 2026-08-18T17:03:48.066Z
+- -agents: architect, brain-architect, context-economist, data-analyst, dev-dba, dev-devops, dev-next, dev-spring, process-analyst, project-watcher, qa-engineer

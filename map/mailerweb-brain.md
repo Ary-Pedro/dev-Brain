@@ -24,10 +24,9 @@ Vault Obsidian de **markdown** (~44 `.md`, ~17.677 palavras) — apps, fluxos, e
 
 ## Estrutura de código (grafo) — limitação
 
-Grafo AST: [[mailerweb-brain-grafo]] · `graph/mailerweb-brain/graph.json`.
+Não há grafo AST útil para este vault Markdown. O `build-all.sh` não inclui mais `mailerweb-brain`: AST encontrava apenas configuração do Obsidian, não conhecimento de domínio.
 
-> ⚠️ **Grafo trivial (5 nós / 4 arestas).** O `build-all.sh` roda AST-only; vault de markdown **não produz AST** — os 5 nós são chaves de config do Obsidian (`userIgnoreFilters`, `strictLineBreaks`…), não conteúdo. Para mapear o domínio de verdade, precisa da via **semântica/LLM** (`/graphify <path>`), não do build AST. Enquanto isso, o conteúdo é consultado via [[mailerweb-bridge]], não pelo grafo.
-> Output gerado **fora** do repo (scratch-dir → `dev-Brain/graph/mailerweb-brain/`), preservando a regra read-only. Ver [[graphify-readonly-repo-scratch-pattern]].
+> Conteúdo é consultado via [[mailerweb-bridge]] (read-only). Caso um mapa semântico volte a ser necessário, gerar fora do repo fonte conforme [[graphify-readonly-repo-scratch-pattern]].
 
 ## Roteamento
 

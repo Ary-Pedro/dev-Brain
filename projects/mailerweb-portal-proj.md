@@ -15,6 +15,8 @@ graph_edges: 1691
 source: human+graphify
 audience: ai
 tags: [project, mailerweb]
+banner: "[[assets/banners/projects.svg]]"
+banner-y: 50
 ---
 
 # mailerweb-portal (card vivo)

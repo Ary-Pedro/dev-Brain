@@ -51,7 +51,7 @@ Por stack: [[typescript-next]] (apps/studio, timeline-remotion) · Python nos `w
 
 Grafo AST: [[megabrain-grafo]] · relatório bruto `graph/megabrain/GRAPH_REPORT.md`.
 
-> ⚠️ `graphify-out/` foi criado **dentro** do repo pelo `build-all.sh` (repo gravável, não read-only) — não é gitignored lá ainda. Ver pendência em [[00-graph-index]].
+> Build atual roda em `graph/.build-tmp/megabrain/`; não cria `graphify-out/` no repo fonte. Ver [[graphify-readonly-repo-scratch-pattern]].
 
 ---
 Voltar ao [[00-index]].

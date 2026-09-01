@@ -89,7 +89,7 @@ Resumo da ordem: resumo em 3ª pessoa → corpo (se lógica não-trivial) → `A
 ## Commits semânticos
 
 Já coberto por [[git-commits]] (Conventional Commits). MailerWeb especificamente: mensagem em
-**português**, comentário de código em **inglês** (ver [[feedback_code_comments_english]] no
+**português**, comentário de código em **inglês** (ver `feedback_code_comments_english` no
 memory do projeto). Sem trailer `Co-Authored-By`.
 
 ## Sobre o guia genérico de "Boas Práticas Python" (PEP8/black/flake8/pylint)

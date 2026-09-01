@@ -15,6 +15,8 @@ graph_edges: 38682
 source: human+graphify
 audience: ai
 tags: [project, mailerweb]
+banner: "[[assets/banners/projects.svg]]"
+banner-y: 50
 ---
 
 # mailerweb-panel-v2 — CARD VIVO

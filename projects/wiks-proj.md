@@ -16,7 +16,10 @@ audience: ai
 confidence: med
 last_verified: 2026-06-19
 token_policy: summary-first
+graph_policy: none
 tags: [project, mailerweb, docs]
+banner: "[[assets/banners/projects.svg]]"
+banner-y: 50
 ---
 
 # wiks — card vivo

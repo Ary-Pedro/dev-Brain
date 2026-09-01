@@ -15,6 +15,8 @@ graph_edges: 1301
 source: human+graphify
 audience: ai
 tags: [project]
+banner: "[[assets/banners/projects.svg]]"
+banner-y: 50
 ---
 
 # meudinheiro-v2 — card vivo
