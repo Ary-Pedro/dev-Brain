@@ -32,3 +32,5 @@
 **Context:** Ativação de commit/pull/push automático em dois clones já sujos do mesmo vault, um no WSL e outro no Windows.
 **Observation:** Antes de ligar autosync Git, salvar patches e arquivos não rastreados, importar conteúdo legítimo entre clones, remover segredos, excluir estado volátil e criar um commit baseline. Ativar o daemon/plugin somente depois de ambos apontarem para o mesmo commit limpo; caso contrário, a primeira rotina automática pode publicar trabalho antigo, credenciais ou ruído de UI.
 **Suggested skill:** devops-delivery / infra-security — incluir um gate “dirty multi-clone baseline” em automações Git persistentes.
+
+<!-- 2026-09-01 final sync validation checkpoint: no observations -->
