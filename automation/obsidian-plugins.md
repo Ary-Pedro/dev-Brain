@@ -143,3 +143,41 @@ A primeira shortlist, registrada em junho de 2026, citava QuickAdd, Smart Connec
 - Codex no WSL: `http://127.0.0.1:27126/mcp/`, publicado de `27123`, loopback e bearer obrigatórios.
 - Filesystem continua fallback.
 - Decisão e teste: [[0004-mcp-obsidian-local-rest-api-2026-09]] · [[mcp-obsidian]].
+
+## Sincronização GitHub
+
+Plugin: `obsidian-git` 2.39.0. O GitHub é o único transporte entre máquinas:
+
+```text
+WSL/Linux ── commit/pull/push ── GitHub ── pull/commit/push ── Obsidian Windows
+```
+
+Configuração versionada:
+
+- commit-and-sync 1 minuto após parar de editar;
+- pull do GitHub a cada 1 minuto e ao abrir o vault;
+- `pullBeforePush: true`, merge Git padrão e conflito nunca resolvido automaticamente;
+- mensagem automática contém hostname, data e quantidade de arquivos;
+- Obsidian Sync oficial desligado para evitar dois sistemas escrevendo no mesmo vault;
+- estado de navegação (`Recent Files`), workspaces e backups de migração ficam fora do Git.
+
+No WSL, onde o Obsidian desktop não está aberto, um serviço Git faz o mesmo fluxo a cada 20 segundos:
+
+```bash
+bash scripts/install-git-autosync-service.sh
+systemctl --user status dev-brain-git-autosync.service
+journalctl --user -u dev-brain-git-autosync.service -f
+```
+
+Clone novo:
+
+```bash
+git clone https://github.com/Ary-Pedro/dev-Brain.git
+cd dev-Brain
+bash scripts/bootstrap-obsidian.sh
+```
+
+No Windows, execute o bootstrap pelo **Git Bash**, feche e reabra o Obsidian. Git for Windows 2.29+ e Git Credential Manager são requisitos. Binários de plugins continuam regeneráveis e não são versionados.
+
+> [!warning] Conflitos
+> “Quase em tempo real” significa 20–60 segundos, não edição colaborativa byte a byte. Não edite a mesma nota simultaneamente em duas máquinas. Em conflito, a automação para e preserva ambos os lados para resolução manual.

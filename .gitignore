@@ -54,3 +54,10 @@ __pycache__/
 
 # Credenciais/certificados gerados pelo Local REST API + MCP
 .obsidian/plugins/obsidian-local-rest-api/data.json
+
+# Obsidian — listas/artefatos locais que mudam a cada navegação
+.obsidian/plugins/recent-files-obsidian/data.json
+.obsidian/plugins/breadcrumbs/data-backup__*.json
+conflict-files-obsidian-git.md
+.git_credentials_input
+.git_credentials_input.response

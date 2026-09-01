@@ -32,14 +32,11 @@ SORT token_weight ASC
 | [[theds-panel-proj\|theds-panel]] | **crítico** | active | python, django, react, celery, mysql, redis | mailerweb-brain | 0 | — |
 | [[dev-brain-proj\|dev-brain]] | **médio** | active | markdown, python, bash, docker, obsidian | (nenhum) | 0 | — |
 | [[mailerweb-portal-proj\|mailerweb-portal]] | **médio** | active | python, django-cms, mysql | mailerweb-brain | 799 | 801 KB |
-| [[prontuario-proj\|prontuario]] | **médio** | active | java, spring-boot, maven, h2 | (nenhum) | 1648 | 1753 KB |
 | [[wiks-proj\|wiks]] | **médio** | active | markdown, docs | mailerweb-brain | 0 | — |
-| [[faculdade-alessandro-proj\|faculdade-alessandro]] | **baixo** | active | java, spring-boot, docker | (nenhum) | 379 | 419 KB |
-| [[faculdade-atvdd-proj\|faculdade-atvdd]] | **baixo** | draft | typescript, vite, react | (nenhum) | 0 | — |
 | [[meudinheiro-v2-proj\|meudinheiro-v2]] | **baixo** | active | typescript, nextjs, prisma, postgres | (nenhum) | 622 | 639 KB |
 
 > Regra de peso (ver [[context-economist]]): `baixo`=resumo+2 notas · `médio`=digest+graphify query · `alto`=bridge/subagent · `crítico`=exigir plano, nunca abrir repo inteiro.
-> Gerado de `projects/*.md` por `dashboards/build-dashboards.py`. 9 projetos.
+> Gerado de `projects/*.md` por `dashboards/build-dashboards.py`. 6 projetos.
 <!-- @generated:end -->
 
 <!-- @user:start -->

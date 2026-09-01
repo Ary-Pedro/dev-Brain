@@ -1,0 +1,17 @@
+{
+  "autoCommitMessage": "sync({{hostname}}): {{date}} — {{numFiles}} arquivo(s)",
+  "commitDateFormat": "YYYY-MM-DD HH:mm:ss",
+  "autoSaveInterval": 1,
+  "autoPullInterval": 1,
+  "autoPullOnBoot": true,
+  "disablePush": false,
+  "pullBeforePush": true,
+  "syncMethod": "merge",
+  "mergeStrategy": "none",
+  "customMessageOnAutoBackup": false,
+  "autoBackupAfterFileChange": true,
+  "disablePopupsForNoChanges": true,
+  "showErrorNotices": true,
+  "showStatusBar": true,
+  "differentIntervalCommitAndPush": false
+}
