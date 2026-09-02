@@ -17,7 +17,7 @@ tags: [meta, toolbox]
 >
 > dev-Brain usa esta lista para **sugerir** skill/plugin/agent certo por tarefa. Ver [[routing]].
 
-Última sync: 2026-09-02T13:49:39.424Z
+Última sync: 2026-09-02T14:29:13.468Z
 
 ## Índice de gatilhos (por fase)
 
@@ -74,7 +74,7 @@ tags: [meta, toolbox]
 - `agent-workbench` — gerar routing card (skill+agent+MCP)
 - `caveman` — comunicação comprimida, economizar token
 
-## Skills (30)
+## Skills (34)
 
 | Skill | Descrição | Origem |
 |-------|-----------|--------|
@@ -97,6 +97,10 @@ tags: [meta, toolbox]
 | `javascript-platform` | Revisa/modela trabalho em JavaScript/TypeScript de plataforma — browser, Node.js, PWA, React Native, | user |
 | `journal` | Resume a sessão atual no dev-Brain — cria/atualiza a daily note (problema→solução, decisões, keyword | user |
 | `mailerweb-domain` | Aplica as regras de domínio MailerWeb — consentimento/opt-in, quotas/rate, webhooks, deliverability  | user |
+| `plannotator` | Reference for using the Plannotator CLI: plan review, code review, annotating files, URLs, folders,  | user |
+| `plannotator-annotate` | Open Plannotator's annotation UI for a markdown file, HTML file, URL, or folder and then respond to  | user |
+| `plannotator-last` | Open Plannotator on the latest rendered assistant message and use the returned annotations to revise | user |
+| `plannotator-review` | Open Plannotator's browser-based code review UI for the current worktree or a pull request URL, then | user |
 | `poo` | Modelagem orientada a objetos de qualidade — encapsulamento, composição sobre herança, coesão/acopla | user |
 | `process-modeling` | Transforma ambiguidade de processo de negócio em artefatos — documento de visão, mapa de stakeholder | user |
 | `prompt-library` | Transforma pedido vago em prompt curto e reutilizável com as skills certas, agents, testes e critéri | user |

@@ -22,3 +22,6 @@
 
 ## 2026-08-18T17:03:48.066Z
 - -agents: architect, brain-architect, context-economist, data-analyst, dev-dba, dev-devops, dev-next, dev-spring, process-analyst, project-watcher, qa-engineer
+
+## 2026-09-02T14:29:13.471Z
+- +skills: plannotator, plannotator-annotate, plannotator-last, plannotator-review
