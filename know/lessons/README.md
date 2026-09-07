@@ -82,3 +82,4 @@ Ver [[routing]] · [[_strategy]] · daily em `daily/`.
 | [[mcp-host-nativo-antes-de-bridge|Preferir MCP nativo do host antes de adicionar bridge]] | mcp, bridge, plugin-host, docker, localhost, bind, autenticação |
 | [[teste-pipeline-fixture-vazia-falso-positivo|Teste de pipeline passa sem exercitar o caminho principal]] | pipeline, fixture-vazia, falso-positivo, unittest, side-effect, persistencia |
 | [[e2e-opt-in-nao-e-cobertura-continua|Spec E2E opt-in não é cobertura contínua]] | playwright, e2e, opt-in, test-skip, ci, cobertura, release-readiness |
+| [[prioridade-humana-admissao-por-recursos|Prioridade humana deve agir na admissão por recursos]] | human-first, fila, fifo, admission-control, ram, prioridade, automacao |
