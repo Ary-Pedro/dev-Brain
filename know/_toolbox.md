@@ -17,7 +17,7 @@ tags: [meta, toolbox]
 >
 > dev-Brain usa esta lista para **sugerir** skill/plugin/agent certo por tarefa. Ver [[routing]].
 
-Última sync: 2026-09-08T12:20:36.576Z
+Última sync: 2026-09-08T13:06:49.604Z
 
 ## Índice de gatilhos (por fase)
 
