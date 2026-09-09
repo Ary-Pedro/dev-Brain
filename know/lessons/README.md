@@ -84,3 +84,5 @@ Ver [[routing]] · [[_strategy]] · daily em `daily/`.
 | [[e2e-opt-in-nao-e-cobertura-continua|Spec E2E opt-in não é cobertura contínua]] | playwright, e2e, opt-in, test-skip, ci, cobertura, release-readiness |
 | [[prioridade-humana-admissao-por-recursos|Prioridade humana deve agir na admissão por recursos]] | human-first, fila, fifo, admission-control, ram, prioridade, automacao |
 | [[roadmap-rastreabilidade-intencao-runtime-evidencia|Roadmap deve reconciliar intenção, runtime e evidência]] | roadmap, rastreabilidade, histórico-git, runtime, evidência, dod, snapshot |
+
+| [[consolidacao-documental-sem-perder-runtime]] | markdown, runtime, working-tree, backup, checksum |
