@@ -88,3 +88,5 @@ Ver [[routing]] · [[_strategy]] · daily em `daily/`.
 | [[consolidacao-documental-sem-perder-runtime]] | markdown, runtime, working-tree, backup, checksum |
 
 | [[docker-stats-teto-nao-e-consumo\|Docker Stats: teto não é consumo]] | docker-stats, memory-limit, cgroup, ram, admissao |
+
+| [[outbox-ack-tardio-preservar-resultado]] | outbox, ack, corrida, erro-terminal, idempotencia, lease |
