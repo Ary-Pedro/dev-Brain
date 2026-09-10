@@ -21,10 +21,10 @@ customFields:
     type: "select"
     options: ["analyze","plan","implement","review","journal"]
     icon: "workflow"
-teamMembers: []
+teamMembers: ["ia", "[[pedro cezar]]"]
 savedViews: []
 createdAt: "2026-09-01T13:00:00.000Z"
-updatedAt: "2026-09-10T16:47:48.398Z"
+updatedAt: "2026-09-10T16:54:02.776Z"
 config:
   defaultView: "kanban"
 ---
