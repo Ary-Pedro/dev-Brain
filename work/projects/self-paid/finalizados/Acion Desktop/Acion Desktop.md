@@ -1,0 +1,20 @@
+---
+pm-project: true
+id: "2plb6ubymtvt1tsn"
+title: "Acion Desktop"
+description: ""
+color: "#8b72be"
+icon: "lucide-anchor"
+taskIds: ["ty9t5uepmtvt4oqq"]
+parent: "[[work/projects/self-paid/finalizados/finalizados]]"
+customFields: []
+teamMembers: ["[[pedro cezar]]", "pedro vinicius"]
+savedViews: []
+createdAt: "2026-09-10T17:32:23.447Z"
+updatedAt: "2026-09-10T17:35:00.728Z"
+---
+
+# lucide-anchor Acion Desktop
+
+## Tasks
+- [x] [[arquitetura|arquitetura]]
