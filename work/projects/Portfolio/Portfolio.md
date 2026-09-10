@@ -10,7 +10,7 @@ customFields: []
 teamMembers: ["[[pedro cezar]]"]
 savedViews: []
 createdAt: "2026-09-10T17:14:32.729Z"
-updatedAt: "2026-09-10T18:07:20.856Z"
+updatedAt: "2026-09-10T18:29:09.896Z"
 ---
 
 # lucide-person-standing Portfolio
