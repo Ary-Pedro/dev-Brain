@@ -5,13 +5,13 @@ title: "Acadêmico"
 description: "projetos simples mas desenvolvidos no inicio, sem uso de IA"
 color: "#8b72be"
 icon: "lucide-school-2"
-taskIds: ["nk6ggjixmtvtz2g7"]
+taskIds: ["nk6ggjixmtvtz2g7", "g6bqglecmtvu094t", "uc9o1mslmtvu3hyu", "x520whmfmtvu4qk6"]
 parent: "[[work/projects/projetos breves/projetos breves]]"
 customFields: []
 teamMembers: []
 savedViews: []
 createdAt: "2026-09-10T17:54:08.124Z"
-updatedAt: "2026-09-10T17:59:07.976Z"
+updatedAt: "2026-09-10T18:03:11.256Z"
 ---
 
 # lucide-school-2 Acadêmico
@@ -19,4 +19,7 @@ updatedAt: "2026-09-10T17:59:07.976Z"
 projetos simples mas desenvolvidos no inicio, sem uso de IA
 
 ## Tasks
-- [x] [[photoshop|PhotoShop]]
+- [ ] [[photoshop|PhotoShop]]
+- [ ] [[sis.-academia|Sis. academia]]
+- [x] [[adam,-space-apps|adam, SPACE APPS]]
+- [ ] [[flora-maritima,-space-apps|flora maritima, SPACE APPS]]

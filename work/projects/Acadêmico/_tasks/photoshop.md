@@ -5,7 +5,7 @@ parentId:
 id: nk6ggjixmtvtz2g7
 title: PhotoShop
 type: task
-status: done
+status: review
 priority: medium
 start: 2026-09-10
 due: ""
@@ -15,8 +15,7 @@ tags: []
 subtaskIds: []
 dependencies: []
 createdAt: 2026-09-10T17:58:14.311Z
-updatedAt: 2026-09-10T17:59:07.976Z
-completed: 2026-09-10
+updatedAt: 2026-09-10T18:01:31.907Z
 ---
 
 Feito em C, fiz diversos filtros usando varias logicas diferentes para praticar o uso de matriz
