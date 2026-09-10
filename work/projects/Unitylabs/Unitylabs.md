@@ -6,12 +6,12 @@ description: "100Hrs no projeto de games da faculdade unilasalle, onde desenvolv
 color: "#8b72be"
 icon: "lucide-alarm-clock-off"
 taskIds: ["3qtde2qgmtvtdz57"]
-parent: "[[work/projects/games/games]]"
+parent: "[[work/projects/games/finalizados/finalizados]]"
 customFields: []
 teamMembers: []
 savedViews: []
 createdAt: "2026-09-10T17:41:34.354Z"
-updatedAt: "2026-09-10T17:42:26.518Z"
+updatedAt: "2026-09-10T17:45:48.837Z"
 ---
 
 # lucide-alarm-clock-off Unitylabs
