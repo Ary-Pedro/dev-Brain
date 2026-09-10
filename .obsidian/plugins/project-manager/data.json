@@ -146,5 +146,7 @@
   "collapsedTasks": {
     "work/projects/dev-Brain/dev-Brain.md": []
   },
-  "collapsedProjects": []
+  "collapsedProjects": [
+    "work/projects/self-paid/finalizados/finalizados.md"
+  ]
 }

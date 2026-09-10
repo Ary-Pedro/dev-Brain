@@ -11,7 +11,7 @@ customFields: []
 teamMembers: ["[[pedro cezar]]", "Stefany", "pedro vinicus", "samuel"]
 savedViews: []
 createdAt: "2026-09-10T17:30:50.254Z"
-updatedAt: "2026-09-10T17:34:11.219Z"
+updatedAt: "2026-09-10T17:38:21.819Z"
 ---
 
 # lucide-anchor Acion
