@@ -1,7 +1,7 @@
 ---
 pm-task: true
 projectId: devbrain-ops-20260901
-parentId: null
+parentId:
 id: db-review-projects
 title: Revisar projetos ativos
 type: task
@@ -15,12 +15,12 @@ tags:
   - dev-brain
 subtaskIds: []
 dependencies: []
+createdAt: 2026-09-01T13:00:00.000Z
+updatedAt: 2026-09-10T16:44:17.228Z
 customFields:
   project_ref: "[[projects/dev-brain-proj]]"
   ai_trigger: none
   ai_action: review
-createdAt: 2026-09-01T13:00:00.000Z
-updatedAt: 2026-09-01T13:00:00.000Z
 ---
 
 Project: [[dev-Brain|dev-Brain]]
