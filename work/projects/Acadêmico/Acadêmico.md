@@ -11,7 +11,7 @@ customFields: []
 teamMembers: []
 savedViews: []
 createdAt: "2026-09-10T17:54:08.124Z"
-updatedAt: "2026-09-10T18:03:11.256Z"
+updatedAt: "2026-09-10T18:06:25.113Z"
 ---
 
 # lucide-school-2 Acadêmico
@@ -19,7 +19,7 @@ updatedAt: "2026-09-10T18:03:11.256Z"
 projetos simples mas desenvolvidos no inicio, sem uso de IA
 
 ## Tasks
-- [ ] [[photoshop|PhotoShop]]
-- [ ] [[sis.-academia|Sis. academia]]
+- [x] [[photoshop|PhotoShop]]
+- [x] [[sis.-academia|Sis. academia]]
 - [x] [[adam,-space-apps|adam, SPACE APPS]]
-- [ ] [[flora-maritima,-space-apps|flora maritima, SPACE APPS]]
+- [x] [[flora-maritima,-space-apps|flora maritima, SPACE APPS]]
