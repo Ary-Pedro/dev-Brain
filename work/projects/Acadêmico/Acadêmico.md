@@ -1,0 +1,19 @@
+---
+pm-project: true
+id: "1sc94acnmtvttsho"
+title: "Acadêmico"
+description: "projetos simples mas desenvolvidos no inicio, sem uso de IA"
+color: "#8b72be"
+icon: "lucide-school-2"
+taskIds: []
+parent: "[[work/projects/projetos breves/projetos breves]]"
+customFields: []
+teamMembers: []
+savedViews: []
+createdAt: "2026-09-10T17:54:08.124Z"
+updatedAt: "2026-09-10T17:54:36.592Z"
+---
+
+# lucide-school-2 Acadêmico
+
+projetos simples mas desenvolvidos no inicio, sem uso de IA
