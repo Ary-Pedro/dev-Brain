@@ -24,7 +24,7 @@ customFields:
 teamMembers: []
 savedViews: []
 createdAt: "2026-09-01T13:00:00.000Z"
-updatedAt: "2026-09-10T16:44:38.852Z"
+updatedAt: "2026-09-10T16:47:48.398Z"
 config:
   defaultView: "kanban"
 ---
@@ -37,4 +37,4 @@ Gestão operacional do vault e do assistente dev. Contexto canônico em [[00-ind
 - [ ] [[revisar-projetos-ativos|Revisar projetos ativos]]
 - [ ] [[preparar-próxima-sessão-da-ia|Preparar próxima sessão da IA]]
 - [ ] [[destilar-conhecimento-da-semana|Destilar conhecimento da semana]]
-- [x] [[validar-integracao-obsidian-mcp|Validar integração Obsidian MCP]]
+- [x] [[validar-integração-obsidian-mcp|Validar integração Obsidian MCP]]

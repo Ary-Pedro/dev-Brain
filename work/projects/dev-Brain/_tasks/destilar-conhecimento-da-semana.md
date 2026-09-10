@@ -1,26 +1,26 @@
 ---
 pm-task: true
 projectId: devbrain-ops-20260901
-parentId: null
+parentId:
 id: db-review-knowledge
 title: Destilar conhecimento da semana
 type: task
 status: todo
 priority: medium
 start: 2026-09-01
-due: ""
+due: 2026-09-12
 progress: 0
 assignees: []
 tags:
   - dev-brain
 subtaskIds: []
 dependencies: []
+createdAt: 2026-09-01T13:00:00.000Z
+updatedAt: 2026-09-10T16:47:48.398Z
 customFields:
   project_ref: "[[projects/dev-brain-proj]]"
   ai_trigger: none
   ai_action: journal
-createdAt: 2026-09-01T13:00:00.000Z
-updatedAt: 2026-09-01T13:00:00.000Z
 ---
 
 Project: [[dev-Brain|dev-Brain]]

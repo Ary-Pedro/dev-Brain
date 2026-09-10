@@ -8,7 +8,7 @@ type: task
 status: in-progress
 priority: high
 start: 2026-09-01
-due: ""
+due: 2026-11-01
 progress: 25
 assignees: []
 tags:
@@ -16,7 +16,7 @@ tags:
 subtaskIds: []
 dependencies: []
 createdAt: 2026-09-01T13:00:00.000Z
-updatedAt: 2026-09-10T16:44:17.228Z
+updatedAt: 2026-09-10T16:47:32.562Z
 customFields:
   project_ref: "[[projects/dev-brain-proj]]"
   ai_trigger: none
