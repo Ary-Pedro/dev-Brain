@@ -6,12 +6,12 @@ description: "Empresa facilitadora de compra de passagens turística"
 color: "#f21c1c"
 icon: "lucide-anchor"
 taskIds: []
-parent: "[[work/projects/self-paid/finalizados/finalizados]]"
+parent: "[[work/projects/self-paid/finalizados_paid/finalizados_paid]]"
 customFields: []
 teamMembers: ["[[pedro cezar]]", "stefany"]
 savedViews: []
 createdAt: "2026-09-10T17:36:18.657Z"
-updatedAt: "2026-09-10T17:36:46.569Z"
+updatedAt: "2026-09-10T17:48:30.175Z"
 ---
 
 # lucide-anchor DeAaZTur

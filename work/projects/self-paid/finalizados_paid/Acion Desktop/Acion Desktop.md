@@ -6,12 +6,12 @@ description: ""
 color: "#8b72be"
 icon: "lucide-anchor"
 taskIds: ["ty9t5uepmtvt4oqq"]
-parent: "[[work/projects/self-paid/finalizados/finalizados]]"
+parent: "[[work/projects/self-paid/finalizados_paid/finalizados_paid]]"
 customFields: []
 teamMembers: ["[[pedro cezar]]", "pedro vinicius"]
 savedViews: []
 createdAt: "2026-09-10T17:32:23.447Z"
-updatedAt: "2026-09-10T17:35:00.728Z"
+updatedAt: "2026-09-10T17:48:39.830Z"
 ---
 
 # lucide-anchor Acion Desktop
