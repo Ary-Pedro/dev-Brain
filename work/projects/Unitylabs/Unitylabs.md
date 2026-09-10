@@ -7,7 +7,7 @@ color: "#8b72be"
 icon: lucide-alarm-clock-off
 taskIds:
   - 3qtde2qgmtvtdz57
-parent: "[[finalizados-games]]"
+parent: "[[finalizados_games]]"
 customFields: []
 teamMembers: []
 savedViews: []
