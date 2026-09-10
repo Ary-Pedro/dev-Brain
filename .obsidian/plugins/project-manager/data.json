@@ -128,7 +128,20 @@
   "saveTaskOnClose": true,
   "taskEditorSurface": "modal",
   "projectSurface": "overview",
-  "projectFilters": {},
+  "projectFilters": {
+    "project:work/projects/self-paid/Cariocars/Cariocars.md": {
+      "filter": {
+        "text": "concluiso",
+        "statuses": [],
+        "priorities": [],
+        "assignees": [],
+        "tags": [],
+        "dueDateFilter": "any",
+        "showArchived": false
+      },
+      "activeSavedViewId": null
+    }
+  },
   "scopeViews": {},
   "collapsedTasks": {
     "work/projects/dev-Brain/dev-Brain.md": []
