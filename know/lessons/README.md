@@ -86,3 +86,5 @@ Ver [[routing]] · [[_strategy]] · daily em `daily/`.
 | [[roadmap-rastreabilidade-intencao-runtime-evidencia|Roadmap deve reconciliar intenção, runtime e evidência]] | roadmap, rastreabilidade, histórico-git, runtime, evidência, dod, snapshot |
 
 | [[consolidacao-documental-sem-perder-runtime]] | markdown, runtime, working-tree, backup, checksum |
+
+| [[docker-stats-teto-nao-e-consumo\|Docker Stats: teto não é consumo]] | docker-stats, memory-limit, cgroup, ram, admissao |
