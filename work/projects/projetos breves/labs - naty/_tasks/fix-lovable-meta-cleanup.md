@@ -5,7 +5,7 @@ parentId:
 id: naty-fix-lovable
 title: Limpar resíduos Lovable (meta tags + badge)
 type: task
-status: todo
+status: done
 priority: medium
 start: 2026-09-11
 due: 2026-09-12

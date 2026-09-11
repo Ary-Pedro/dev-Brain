@@ -5,7 +5,7 @@ parentId:
 id: naty-fix-mag4x
 title: Objetiva inicial sempre 4x (nunca entrar direto em 40x)
 type: task
-status: todo
+status: done
 priority: high
 start: 2026-09-11
 due: 2026-09-12
