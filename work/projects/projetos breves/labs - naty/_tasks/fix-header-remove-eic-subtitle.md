@@ -5,7 +5,7 @@ parentId:
 id: naty-fix-header
 title: Remover subtítulo "EIC • Ciência interativa" do header
 type: task
-status: todo
+status: done
 priority: high
 start: 2026-09-11
 due: 2026-09-12
