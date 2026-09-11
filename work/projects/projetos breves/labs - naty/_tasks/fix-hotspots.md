@@ -5,7 +5,7 @@ parentId:
 id: naty-fix-hotspots
 title: Remover itens de legenda com X + esvaziar ácinos/folicular/cordonal
 type: task
-status: todo
+status: done
 priority: high
 start: 2026-09-11
 due: 2026-09-12

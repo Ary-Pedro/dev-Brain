@@ -5,7 +5,7 @@ parentId:
 id: naty-fix-sobre-selecao
 title: Remover bloco "Sobre a seleção" da página de categoria
 type: task
-status: todo
+status: done
 priority: high
 start: 2026-09-11
 due: 2026-09-12

@@ -5,7 +5,7 @@ parentId:
 id: naty-fix-lamina-cards
 title: Lâmina detalhada — manter só "Como identificar"
 type: task
-status: todo
+status: done
 priority: high
 start: 2026-09-11
 due: 2026-09-12

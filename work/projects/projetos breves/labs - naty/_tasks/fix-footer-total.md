@@ -5,7 +5,7 @@ parentId:
 id: naty-fix-footer-total
 title: Remover linha de crédito inteira do footer
 type: task
-status: todo
+status: done
 priority: high
 start: 2026-09-11
 due: 2026-09-12
