@@ -5,7 +5,7 @@ parentId:
 id: naty-verify-e2e
 title: E2E — todas as fotos do todo presentes + amplitudes 4x-100x por lâmina
 type: task
-status: todo
+status: done
 priority: high
 start: 2026-09-11
 due: 2026-09-12
