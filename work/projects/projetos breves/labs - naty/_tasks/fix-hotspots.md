@@ -9,14 +9,14 @@ status: done
 priority: high
 start: 2026-09-11
 due: 2026-09-12
-progress: 0
+progress: 100
 assignees: []
 tags:
   - labs-naty
 subtaskIds: []
 dependencies: []
 createdAt: 2026-09-11T00:00:00.000Z
-updatedAt: 2026-09-11T00:00:00.000Z
+updatedAt: 2026-09-12T00:00:00.000Z
 customFields:
   project_ref: "[[work/projects/projetos breves/labs - naty/labs - naty]]"
   ai_trigger: none
