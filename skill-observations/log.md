@@ -34,3 +34,11 @@
 **Suggested skill:** devops-delivery / infra-security — incluir um gate “dirty multi-clone baseline” em automações Git persistentes.
 
 <!-- 2026-09-01 final sync validation checkpoint: no observations -->
+
+### Observation 5: Repositionamento de hotspots via análise de densidade de bordas
+
+**Status:** OPEN
+**Date:** 2026-09-12
+**Context:** Sessão de revisão do PDF anotado do projeto a-naty (Microscópio Virtual EIC). Reposicionamento de marcadores em imagens 21 (osso-compacto) e 24-27 (esfregaço-sanguíneo) com base em anotações manuscritas do PDF.
+**Observation:** Quando o especialista (Naty) não está disponível para fornecer coordenadas exatas, a análise de densidade de bordas via PIL/Pillow em crops zoom 2x pode fornecer posições aproximadas viáveis para hotspots em imagens histológicas. A abordagem funciona bem para estruturas com alto contraste de textura (sistemas de Havers no osso compacto, células em esfregaço sanguíneo), mas pode falhar em regiões de baixo contraste ou textura homogênea.
+**Suggested skill:** task-observer — para futuras sessões de revisão de PDF anotado, automatizar a análise de coordenadas via edge-density detection.
