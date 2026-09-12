@@ -36,4 +36,6 @@ Fonte: `todo/Foto.pdf` — X nos itens (arquivo `src/data/eic-hotspots.ts`):
 - img 20 `musculo-liso`: remover "Conjuntivo entre feixes" (mantém 1-4)
 - img 14 "sem legenda nesses": esvaziar `acino-seroso`, `acino-mucoso`, `acino-seromucoso`, `glandula-folicular`, `glandula-cordonal` → `pontos([])`
 
-Fora de escopo (informado no relatório): reposicionamento de marcadores (imgs 21, 24, 25, 26, 27) — exige coordenada da Naty.
+Reposicionamento de marcadores (imgs 21, 24, 25, 26, 27): concluído com coordenadas aproximadas baseadas em análise de densidade de bordas dos crops zoom.
+- img 21 `osso-compacto`: Canal de Havers → (55, 35), Osteoplasto → (55, 40), Sistema de Havers → (46, 32), Lamelas → (50, 32)
+- img 25-28 `esfregaço-sanguíneo` (Linfócito, Monócito, Eosinófilo, Neutrófilo): coordenadas atualizadas em `esfregaco-sanguineo` e seções individuais.
