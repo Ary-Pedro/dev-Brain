@@ -90,3 +90,5 @@ Ver [[routing]] · [[_strategy]] · daily em `daily/`.
 | [[docker-stats-teto-nao-e-consumo\|Docker Stats: teto não é consumo]] | docker-stats, memory-limit, cgroup, ram, admissao |
 
 | [[outbox-ack-tardio-preservar-resultado]] | outbox, ack, corrida, erro-terminal, idempotencia, lease |
+
+- [[criterio-aceite-nao-e-estrategia-implementacao]] — aceite, escopo, restrição gratuita, planejamento, evidências
