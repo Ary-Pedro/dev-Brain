@@ -16,7 +16,7 @@ tags:
 subtaskIds: []
 dependencies: []
 createdAt: 2026-09-01T13:00:00.000Z
-updatedAt: 2026-09-10T16:47:32.562Z
+updatedAt: 2026-09-14T21:33:07.668Z
 customFields:
   project_ref: "[[projects/dev-brain-proj]]"
   ai_trigger: none

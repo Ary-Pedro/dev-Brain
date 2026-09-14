@@ -24,7 +24,7 @@ customFields:
 teamMembers: ["ia", "[[pedro cezar]]"]
 savedViews: []
 createdAt: "2026-09-01T13:00:00.000Z"
-updatedAt: "2026-09-10T16:54:02.776Z"
+updatedAt: "2026-09-14T21:33:07.683Z"
 config:
   defaultView: "kanban"
 ---
