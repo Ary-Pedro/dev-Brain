@@ -386,20 +386,20 @@ tools_reviewed: true
 
 > Boa coesão. Sub-grupos claros: PaaS, container mgmt, proxy, storage, secrets, IAM.
 
-| # | Ferramenta | Resumo | Status | Licença |
-|---|-----------|--------|--------|---------|
-| 253 | Coolify | PaaS para deploy de apps, bancos e serviços em servidor próprio. Docker-based. | 🟢 ATIVA | MIT |
-| 254 | Dokploy | PaaS moderno para deploy self-hosted com Docker. Simples e direto. | 🟢 ATIVA | MIT |
-| 255 | CapRover | PaaS simples sobre Docker para deploy de apps. Menos ativo que Coolify/Dokploy. | 🟡 ATENÇÃO | MIT |
-| 256 | Dokku | PaaS minimalista "Herói caseiro" via Git push e Docker. Muito maduro. | 🟢 ATIVA | MIT |
-| 257 | Portainer CE | Interface gráfica para gerenciar Docker, Swarm e Kubernetes. | 🟢 ATIVA | MIT |
-| 258 | Traefik | Proxy reverso e load balancer com certificados SSL automáticos. | 🟢 ATIVA | MIT |
-| 259 | Caddy | Servidor web com HTTPS automático e configuração simples em arquivo único. | 🟢 ATIVA | MIT |
-| 260 | Nginx Proxy Manager | Interface gráfica para configurar proxy reverso e certificados SSL no Nginx. | 🟢 ATIVA | MIT |
-| 261 | MinIO | Object storage S3-compatible self-hosted. Compatível com ecossistema AWS S3. | 🟢 ATIVA | AGPLv3 |
-| 262 | Vaultwarden | Servidor compatível com Bitwarden para gerenciamento de senhas. Mais leve que Bitwarden oficial. | 🟢 ATIVA | MIT |
-| 263 | Keycloak | SSO, OAuth2, OIDC e SAML para gestão de identidade e acesso. CNCF. | 🟢 ATIVA | Apache 2.0 |
-| 264 | Zitadel | Plataforma de identidade e autenticação moderna. Ory-backed. MIT. | 🟢 ATIVA | MIT |
+| #   | Ferramenta          | Resumo                                                                                           | Status     | Licença    |
+| --- | ------------------- | ------------------------------------------------------------------------------------------------ | ---------- | ---------- |
+| 253 | Coolify             | PaaS para deploy de apps, bancos e serviços em servidor próprio. Docker-based.                   | 🟢 ATIVA   | MIT        |
+| 254 | Dokploy             | PaaS moderno para deploy self-hosted com Docker. Simples e direto.                               | 🟢 ATIVA   | MIT        |
+| 255 | CapRover            | PaaS simples sobre Docker para deploy de apps. Menos ativo que Coolify/Dokploy.                  | 🟡 ATENÇÃO | MIT        |
+| 256 | Dokku               | PaaS minimalista "Herói caseiro" via Git push e Docker. Muito maduro.                            | 🟢 ATIVA   | MIT        |
+| 257 | Portainer CE        | Interface gráfica para gerenciar Docker, Swarm e Kubernetes.                                     | 🟢 ATIVA   | MIT        |
+| 258 | Traefik             | Proxy reverso e load balancer com certificados SSL automáticos.                                  | 🟢 ATIVA   | MIT        |
+| 259 | Caddy               | Servidor web com HTTPS automático e configuração simples em arquivo único.                       | 🟢 ATIVA   | MIT        |
+| 260 | Nginx Proxy Manager | Interface gráfica para configurar proxy reverso e certificados SSL no Nginx.                     | 🟢 ATIVA   | MIT        |
+| 261 | MinIO               | Object storage S3-compatible self-hosted. Compatível com ecossistema AWS S3.                     | 🟢 ATIVA   | AGPLv3     |
+| 262 | Vaultwarden         | Servidor compatível com Bitwarden para gerenciamento de senhas. Mais leve que Bitwarden oficial. | 🟢 ATIVA   | MIT        |
+| 263 | Keycloak            | SSO, OAuth2, OIDC e SAML para gestão de identidade e acesso. CNCF.                               | 🟢 ATIVA   | Apache 2.0 |
+| 264 | Zitadel             | Plataforma de identidade e autenticação moderna. Ory-backed. MIT.                                | 🟢 ATIVA   | MIT        |
 
 ---
 
