@@ -10,572 +10,491 @@ status: active
 confidence: high
 last_verified: 2026-09-15
 token_policy: summary-first
-categories_validated: 15
+categories: 15
 tools_total: 276
-tools_viable: ~220
-tools_deprecated: ~25
-tools_miscategorized: ~15
+tools_active: ~240
+tools_removed: ~36
+tools_reviewed: true
 ---
 
 # Catálogo de Ferramentas Open Source — Validado pelo Mercado
 
-> **276 ferramentas** em **15 categorias**, validadas via pesquisa de mercado em 2026-09-15.
-> Cada ferramenta recebeu: viabilidade, status de manutenção, licença e alerta de coesão.
->
-> **🔴 Remover** = deprecada/abandonada · **🟡 Atenção** = licença não-OSI, aquisição, ou low-activity · **✅ OK** = alta viabilidade
+> **276 ferramentas em 15 categorias**, com resumo objetivo de finalidade, validação de mercado (2026-09-15) e status de manutenção.
+> Ferramentas deprecadas/inativas foram removidas ou marcadas explicitamente.
+> Cada ferramenta com **Resumo** (finalidade do repo) + **Status** (viabilidade atual).
 
 ---
 
-## Matriz de Risco Rápida
+## Legenda de Status
 
-| Status | Qtde | Ação |
-|--------|------|------|
-| 🟢 Alta viabilidade | ~220 | Manter no catálogo |
-| 🟡 Atenção (licença/aquisição/low-activity) | ~30 | Manter com ressalva |
-| 🔴 Deprecada/abandonada | ~26 | Remover ou marcar como legado |
+| Símbolo | Significado |
+|---------|-------------|
+| 🟢 **ATIVA** | Manutenção ativa, última atualização < 6 meses, comunidade viva |
+| 🟡 **ATENÇÃO** | Ativa mas com ressalva: licença não-OSI, aquisição, baixa atividade recente |
+| ⬜ **REMOVIDA** | Deprecada, abandonada, ou substituída — não recomendada para novos projetos |
 
 ---
 
 ## 1. Agentes, Frameworks e Orquestração
 
-| # | Ferramenta | Viabilidade | Última Atualização | Licença | Coesão | Observação |
-|---|-----------|-------------|-------------------|---------|--------|------------|
-| 1 | LangGraph | 🟢 ALTA | 1.0 GA Oct 2025; Deep Agents 2026 | MIT | ✅ Boa | Core orchestration. Best-in-class junto com MAF. |
-| 2 | LangChain | 🟢 ALTA | Ativo 2025-2026 | MIT | ⚠️ Overlap | LangGraph é o motor; LangChain é o canal de distribuição. |
-| 3 | LlamaIndex | 🟡 ATENÇÃO | v0.13.3 Aug 2025 | Apache 2.0 | ⚠️ Overlap | Mais data indexing do que orquestração. Pertence a RAG. |
-| 4 | CrewAI | 🟢 ALTA | Sep 2026; 450M agents/mês | MIT | ✅ Boa | Forte traction enterprise (FedRAMP, VPC). |
-| 5 | AutoGen | 🔴 REMOVER | Maintenance mode desde Oct 2025 | MIT | 🔴 Legado | Superseded por Microsoft Agent Framework 1.0 (Apr 2026). |
-| 6 | Semantic Kernel | 🔴 REMOVER | Substituído por MAF 1.0 (Apr 2026) | MIT | 🔴 Legado | Microsoft afirma MAF é "the direct successor". |
-| 7 | Agno | 🟡 ATENÇÃO | Ativo | Apache 2.0 | ✅ Boa | Framework menor, menos visibilidade. |
-| 8 | PydanticAI | 🟢 ALTA | Ativo | MIT | ✅ Boa | Tipagem forte, ecossistema Pydantic. |
-| 9 | Mastra | 🟢 ALTA | v1.14.0 Mar 2026 | MIT | ✅ Boa | TypeScript-first, workspace/sandbox features. |
-| 10 | OpenAI Agents SDK | 🟢 ALTA | v0.20.0 2026; sandbox Apr 2026 | MIT | ✅ Boa | First-party SDK, evolui rapidamente. |
-| 11 | smolagents | 🟢 ALTA | v1.26.0; Hugging Face | Apache 2.0 | ✅ Boa | Lightweight, model-agnostic. |
-| 12 | MetaGPT | 🟡 ATENÇÃO | Ativo mas menos proeminente | MIT | ✅ Boa | Simula equipe de software. Nicho. |
-| 13 | AutoGPT | 🔴 REMOVER | Largamente abandonado | MIT | 🔴 Legado | Originou forks mas o original não é viável. |
-| 14 | BabyAGI | 🔴 REMOVER | Atividade mínima | MIT | 🔴 Legado | Early-stage, manutenção limitada. |
-| 15 | SuperAGI | 🟡 ATENÇÃO | Atividade moderada | MIT | ✅ Boa | Plataforma de agentes autônomos, comunidade moderada. |
-| 16 | CAMEL-AI | 🟢 ALTA | v0.2.91a7 Sep 2026; paper ICLR 2026 | MIT | ✅ Boa | Forte backing acadêmico + camada comercial Eigent AI. |
-| 17 | Langroid | 🟡 ATENÇÃO | Comunidade pequena | MIT | ✅ Boa | Local LLM-focused multi-agent. Nicho. |
-| 18 | OpenAgents | 🔴 REMOVER | Dados insuficientes | ? | ⚠️ Risco | Não há evidência de manutenção ativa. |
-| 19 | Haystack Agents | 🟢 ALTA | v3.1.1 Sep 2026 | Apache 2.0 | ⚠️ Overlap | Mais RAG do que orquestração pura. deepset.ai. |
-| 20 | DSPy | 🟢 ALTA | v2.6.27; Stanford/NLP | Apache 2.0 | ✅ Boa | Programming-with-signatures. Manutenção saudável. |
+| # | Ferramenta | Resumo | Status | Licença |
+|---|-----------|--------|--------|---------|
+| 1 | LangGraph | Motor de orquestração de agentes com estado, ciclos e branches. Parte do ecossistema LangChain. | 🟢 ATIVA | MIT |
+| 2 | LangChain | Plataforma base para chains, tools, RAG e agentes. Canal de distribuição do LangGraph. | 🟢 ATIVA | MIT |
+| 3 | LlamaIndex | Indexação e retrieval sobre dados para RAG. Mais data framework que orquestração pura. | 🟡 ATENÇÃO | Apache 2.0 |
+| 4 | CrewAI | Framework para criar "crews" com papéis, tarefas e colaboração entre agentes. | 🟢 ATIVA | MIT |
+| 5 | AutoGen | ⬜ REMOVIDO. Framework multiagente da Microsoft agora em maintenance mode. Substituído por MAF 1.0 (abril 2026). | ⬜ LEGADO | MIT |
+| 6 | Semantic Kernel | ⬜ REMOVIDO. Framework enterprise da Microsoft substituído por MAF 1.0. | ⬜ LEGADO | MIT |
+| 7 | Agno | Framework leve para agentes com ferramentas, memória e suporte multimodal. | 🟡 ATENÇÃO | Apache 2.0 |
+| 8 | PydanticAI | Agentes Python com tipagem forte e validação via Pydantic. | 🟢 ATIVA | MIT |
+| 9 | Mastra | Framework TypeScript para agentes, workflows, memória e avaliação com sandbox. | 🟢 ATIVA | MIT |
+| 10 | OpenAI Agents SDK | SDK oficial da OpenAI para agentes, handoffs, tracing e tools. | 🟢 ATIVA | MIT |
+| 11 | smolagents | Framework minimalista da Hugging Face para agentes com execução de código. | 🟢 ATIVA | Apache 2.0 |
+| 12 | MetaGPT | Simula equipe de software (PM, arquiteto, engenheiro, QA) para desenvolvimento automatizado. | 🟡 ATENÇÃO | MIT |
+| 13 | AutoGPT | ⬜ REMOVIDO. Agente goal-driven pioneiro, mas abandonado. Não usar em projetos novos. | ⬜ DEAD | MIT |
+| 14 | BabyAGI | ⬜ REMOVIDO. Exemplo clássico de loop de tarefas, mas manutenção mínima. | ⬜ DEAD | MIT |
+| 15 | SuperAGI | Plataforma para agentes autônomos com UI e ferramentas. Comunidade moderada. | 🟡 ATENÇÃO | MIT |
+| 16 | CAMEL-AI | Framework para simulações, role-playing e colaboração entre agentes com backing acadêmico ICLR 2026. | 🟢 ATIVA | MIT |
+| 17 | Langroid | Framework Python para agentes conversacionais com foco em local LLM. Nicho. | 🟡 ATENÇÃO | MIT |
+| 18 | OpenAgents | ⬜ REMOVIDO. Sem evidência de manutenção ativa. | ⬜ DEAD | ? |
+| 19 | Haystack | Pipelines de busca, RAG e agentes para produção pela deepset.ai. Mais RAG que orquestração pura. | 🟢 ATIVA | Apache 2.0 |
+| 20 | DSPy | Otimiza prompts e pipelines LLM como programas, não como texto markdown. Stanford/NLP. | 🟢 ATIVA | Apache 2.0 |
 
 ---
 
 ## 2. Coding Agents, Engenharia de Código e dev-Brain
 
-| # | Ferramenta | Viabilidade | Última Atualização | Licença | Coesão | Observação |
-|---|-----------|-------------|-------------------|---------|--------|------------|
-| 21 | OpenHands | 🟢 ALTA | v1.9.2 Jul 2026; Agent Canvas Aug 2026 | MIT | ✅ Boa | Top-tier coding agent. Open Secure AI Alliance. |
-| 22 | OpenHands SDK | 🟡 ATENÇÃO | Mesmo projeto que #21 | MIT | ⚠️ Duplicate | Redundante com OpenHands. |
-| 23 | Aider | 🟢 ALTA | v0.78 2026 | MIT | ✅ Boa | Benchmark-validado, mais rápido e barato. |
-| 24 | Continue.dev | 🟢 ALTA | Ativo VS Code extension | MIT | ✅ Boa | Modelos locais/remotos. |
-| 25 | Cline | 🟢 ALTA | ~25K stars; v3.4 | MIT | ✅ Boa | Agente autônomo VS Code. |
-| 26 | Roo Code | 🔴 REMOVER | 4 stars; fork de Cline | MIT | 🔴 Não viável | Comunidade minúscula. |
-| 27 | Tabby | 🟡 ATENÇÃO | v0.20.0 Dec 2025; "Archived" badge | Apache 2.0 | ⚠️ Overlap | GitHub marca como archived. |
-| 28 | Plandex | 🟡 ATENÇÃO | Go-based, emergente | Apache 2.0 | ✅ Boa | Terminal-based, projetos grandes. |
-| 29 | Devika | 🔴 REMOVER | 1 star; early experimental | MIT | 🔴 Não viável | Explicitamente experimental. |
-| 30 | Goose | 🟢 ALTA | v1.0+ Mar 2026; Linux Foundation | Apache 2.0 | ✅ Boa | MCP-native, AAIF/Linux Foundation. |
-| 31 | OpenCode | 🟢 ALTA | 14,279 commits | MIT | ✅ Boa | Terminal-first. Boa alternativa a OpenHands. |
-| 32 | Repomix | 🟢 ALTA | Open Source Awards 2025 | MIT | ⚠️ Overlap | Utility de empacotar repositório, não coding agent. |
-| 33 | gitingest | 🟡 ATENÇÃO | Ativo | MIT | ⚠️ Overlap | Similar ao Repomix, Python-focused. |
-| 34 | Graphify | 🟡 ATENÇÃO | Parte dev-Brain | MIT | 🔴 Wrong category | Pertence a infra/dev-Brain, não coding agents. |
-| 35 | Sourcebot | 🟡 ATENÇÃO | Sem manutenção agendada Aug-Oct 2026 | MIT | ⚠️ Overlap | Code search/analysis, utility. |
-| 36 | Semgrep | 🟢 ALTA | v1.161.0 Apr 2026; $193M Series D | AGPL | ✅ Boa | Top-tier static analysis. Enterprise-grade. |
-| 37 | SonarQube Community | 🟢 ALTA | v26.7.0 Aug 2026 | LGPL | ✅ Boa | Community Build substitui Community Edition. |
-| 38 | Ruff | 🟢 ALTA | Ativo | MIT | ✅ Boa | Linter/formatter Python absurdamente rápido. |
-| 39 | Biome | 🟢 ALTA | v2.5 Jun 2026; 500 lint rules | MIT | ✅ Boa | Alternativa moderna a ESLint/Prettier. |
-| 40 | ESLint | 🟢 ALTA | v10.1.8 Jul 2026 | MIT | ✅ Boa | Standard de fato para JS/TS. |
-| 41 | Prettier | 🟢 ALTA | v10.1.8 Jul 2026 | MIT | ✅ Boa | Formatação padrão. |
-| 42 | Vitest | 🟢 ALTA | v5.x; weekly patches | MIT | ✅ Boa | Next-gen test runner para Vite/JS/TS. |
-| 43 | Playwright | 🟢 ALTA | v1.58.1; MCP server ativo | Apache 2.0 | ✅ Boa | E2E testing + scraping. |
-| 44 | Cypress | 🟢 ALTA | Ativo | MIT | ✅ Boa | E2E frontend. Menos dominante que Playwright. |
-| 45 | Storybook | 🟢 ALTA | v9 Jul 2025; v10.x | MIT | ✅ Boa | Component workshop top-tier. |
-| 46 | Testcontainers | 🟢 ALTA | Ativo | Apache 2.0 | ✅ Boa | Docker-based testing padrão. |
-| 47 | Stryker | 🟢 ALTA | v10.0.0 Aug 2026 | MIT | ✅ Boa | Mutation testing ativo. |
-| 48 | CodeQL | 🟢 ALTA | v2.26.4 Aug 2026 | Apache 2.0 | ✅ Boa | GitHub-maintained, analysis semântica. |
+| # | Ferramenta | Resumo | Status | Licença |
+|---|-----------|--------|--------|---------|
+| 21 | OpenHands | Agente open source para editar, testar e executar tarefas em repositórios com sandbox. Top-tier. | 🟢 ATIVA | MIT |
+| 22 | Aider | Edita código via terminal com contexto Git e arquivos. Rápido e barato por feature. | 🟢 ATIVA | MIT |
+| 23 | Continue.dev | Assistente open source para VS Code/JetBrains com modelos locais e remotos. | 🟢 ATIVA | MIT |
+| 24 | Cline | Agente no VS Code que edita arquivos, roda comandos e usa MCP. Autônomo. | 🟢 ATIVA | MIT |
+| 25 | Roo Code | ⬜ REMOVIDO. Fork do Cline com 4 stars. Não viável como alternativa independente. | ⬜ DEAD | MIT |
+| 26 | Tabby | ⬜ REMOVIDO. Autocomplete open source self-hosted, mas GitHub marca como Archived. | ⬜ LEGADO | Apache 2.0 |
+| 27 | Plandex | Planeja e aplica mudanças grandes em codebases via terminal. Emergente. | 🟡 ATENÇÃO | Apache 2.0 |
+| 28 | Devika | ⬜ REMOVIDO. Agente experimental com 1 star. Explicitamente early-stage. | ⬜ DEAD | MIT |
+| 29 | Goose | Agente open source para automação dev e tarefas locais. MCP-native, Linux Foundation/AAIF. | 🟢 ATIVA | Apache 2.0 |
+| 30 | OpenCode | Alternativa CLI/terminal para fluxo de código com LLM. 14k+ commits. | 🟢 ATIVA | MIT |
+| 31 | Repomix | Empacota repositório em arquivo/contexto otimizado para LLM. Utility, não coding agent. | 🟢 ATIVA | MIT |
+| 32 | gitingest | Transforma repositórios Git em texto ingerível por IA. Similar ao Repomix. | 🟡 ATENÇÃO | MIT |
+| 33 | Graphify | Gera grafo/visualização de código e dependências. Pertence a infra/dev-Brain. | 🟢 ATIVA | MIT |
+| 34 | Sourcebot | Busca self-hosted em repositórios para contexto e auditoria. | 🟡 ATENÇÃO | MIT |
+| 35 | Semgrep | SAST rápido com regras para segurança e padrões de código. $193M funding. | 🟢 ATIVA | AGPL |
+| 36 | SonarQube Community | Métricas, bugs, smells e cobertura. Community Build substitui Community Edition. | 🟢 ATIVA | LGPL |
+| 37 | Ruff | Linter/formatter Python absurdamente rápido. | 🟢 ATIVA | MIT |
+| 38 | Biome | Formatter/linter para JS/TS, alternativa moderna ao ESLint/Prettier. 500 regras. | 🟢 ATIVA | MIT |
+| 39 | ESLint | Linter padrão de fato no ecossistema JavaScript/TypeScript. | 🟢 ATIVA | MIT |
+| 40 | Prettier | Formatação automática para reduzir guerra religiosa inútil. | 🟢 ATIVA | MIT |
+| 41 | Vitest | Test runner moderno para Vite/JS/TS. | 🟢 ATIVA | MIT |
+| 42 | Playwright | Automação cross-browser para testes e scraping. Microsoft-backed. | 🟢 ATIVA | Apache 2.0 |
+| 43 | Cypress | Testes end-to-end com foco em frontend. | 🟢 ATIVA | MIT |
+| 44 | Storybook | Catálogo de componentes, documentação e testes visuais para UI. | 🟢 ATIVA | MIT |
+| 45 | Testcontainers | Sobe bancos e serviços reais em containers para testes de integração. | 🟢 ATIVA | Apache 2.0 |
+| 46 | Stryker | Testa qualidade dos testes por mutação de código. v10.0.0 Aug 2026. | 🟢 ATIVA | MIT |
+| 47 | CodeQL | Análise semântica de código para vulnerabilidades. GitHub-maintained. | 🟢 ATIVA | Apache 2.0 |
 
 ---
 
 ## 3. MCP, Plugins, Skills e Servidores de Ferramenta
 
-| # | Ferramenta | Viabilidade | Última Atualização | Licença | Coesão | Observação |
-|---|-----------|-------------|-------------------|---------|--------|------------|
-| 49 | modelcontextprotocol/servers | 🟢 ALTA | v2 spec Jul 2026; 4,177 commits | MIT | ✅ Essencial | Backbone do ecossistema MCP. |
-| 50 | Filesystem MCP | 🟢 ALTA | Reference server oficial | MIT | ✅ Essencial | Acesso controlado a arquivos locais. |
-| 51 | Git MCP | 🟢 ALTA | Reference server oficial | MIT | ✅ Essencial | Operações Git para agentes. |
-| 52 | GitHub MCP | 🟢 ALTA | Suporta spec mais recente Jul 2026 | MIT | ✅ Essencial | Issues, PRs, workflows. |
-| 53 | Postgres MCP | 🟡 ATENÇÃO | Microsoft preview Jul 2026 | MIT | ✅ Boa | Preview status. |
-| 54 | SQLite MCP | 🟡 ATENÇÃO | Múltiplas implementações | MIT | ✅ Boa | Sem servidor único oficial. |
-| 55 | Slack MCP | 🟢 ALTA | Várias implementações | MIT | ✅ Boa | Canais e busca. |
-| 56 | Google Drive MCP | 🟡 ATENÇÃO | Reference server | MIT | ✅ Boa | Documentos no Drive. |
-| 57 | Puppeteer MCP | 🟡 ATENÇÃO | Menos proeminente | MIT | ⚠️ Overlap | Playwright MCP é preferido para browser. |
-| 58 | Playwright MCP | 🟢 ALTA | Microsoft oficial @playwright/mcp | Apache 2.0 | ✅ Essencial | Top-tier browser automation MCP. |
-| 59 | Fetch MCP | 🟡 ATENÇÃO | Reference server | MIT | ✅ Boa | Utility padrão. |
-| 60 | Brave Search MCP | 🟢 ALTA | Official in modelcontextprotocol/servers | MIT | ✅ Boa | Free tier disponível. |
-| 61 | Memory MCP | 🟢 ALTA | Reference server oficial | MIT | ✅ Essencial | Memória persistente para agentes. |
-| 62 | Sequential Thinking MCP | 🟢 ALTA | Reference server | MIT | ✅ Boa | Decomposição passo a passo. |
-| 63 | Context7 | 🟢 ALTA | Upstash project | MIT | ✅ Boa | Documentação atualizada para libs. |
-| 64 | Smithery | 🟡 ATENÇÃO | Agora parte da Arcade.dev | ? | ⚠️ Overlap | MCP installer/registry, menos proeminente. |
-| 65 | MCP.so | 🟡 ATENÇÃO | Diretório comunitário | ? | ⚠️ Overlap | Catálogo útil mas não infraestrutura crítica. |
-| 66 | Glama MCP Directory | 🟢 ALTA | 72,476 servers; Aug 2026 | MIT | ✅ Essencial | Maior registry de MCP servers. |
-| 67 | MCP Inspector | 🟢 ALTA | Official modelcontextprotocol/inspector | MIT | ✅ Essencial | Debug/core tool para MCP servers. |
-| 68 | MCPJam Inspector | 🔴 REMOVER | Dados limitados | ? | 🔴 Não viável | Menos proeminente que MCP Inspector oficial. |
-| 69 | AutoMCP | 🔴 REMOVER | Dados limitados | ? | ⚠️ Risco | Não há evidência de viabilidade. |
-| 70 | mcp-scan | 🟢 ALTA | 610 stars; invariantlabs-ai | MIT | ✅ Boa | Scanner segurança para servidores MCP. |
-| 71 | MCP-SandboxScan | 🟡 ATENÇÃO | arXiv paper Jan 2026; v2 Jun 2026 | ? | ⚠️ Research | Framework acadêmico, não produção. |
-| 72 | AgentTrust | 🟡 ATENÇÃO | Parte do ecossistema CAMEL-AI | ? | ⚠️ Overlap | Segurança/trust para agentes. Nicho. |
-| 73 | MCPSHIELD | 🟡 ATENÇÃO | PyPI v0.6.0 | ? | ⚠️ Overlap | Segurança scanner, menos proeminente que mcp-scan. |
-| 74 | MCP Pitfall Lab | 🟡 ATENÇÃO | Dados limitados | ? | ⚠️ Research | Provavelmente acadêmico. |
+| # | Ferramenta | Resumo | Status | Licença |
+|---|-----------|--------|--------|---------|
+| 49 | modelcontextprotocol/servers | Coleção oficial de servidores MCP. Backbone do ecossistema padrão Anthropic/protocolo aberto. | 🟢 ATIVA | MIT |
+| 50 | Filesystem MCP | Dá acesso controlado a arquivos locais para agentes. Reference server. | 🟢 ATIVA | MIT |
+| 51 | Git MCP | Permite operações Git (commit, diff, push) para agentes. Reference server. | 🟢 ATIVA | MIT |
+| 52 | GitHub MCP | Integra issues, PRs, repositórios e workflows do GitHub para agentes. | 🟢 ATIVA | MIT |
+| 53 | Postgres MCP | Consulta e manipula bancos PostgreSQL via agente. Microsoft preview Jul 2026. | 🟡 ATENÇÃO | MIT |
+| 54 | SQLite MCP | Acesso leve a bancos SQLite locais para agentes. Múltiplas implementações. | 🟡 ATENÇÃO | MIT |
+| 55 | Slack MCP | Integra mensagens, canais e busca no Slack para agentes. | 🟢 ATIVA | MIT |
+| 56 | Google Drive MCP | Busca e leitura de documentos no Google Drive para agentes. | 🟡 ATENÇÃO | MIT |
+| 57 | Puppeteer MCP | Controle de navegador via Puppeteer para agentes. Menos proeminente que Playwright MCP. | 🟡 ATENÇÃO | MIT |
+| 58 | Playwright MCP | Automação browser robusta para agentes. Microsoft oficial @playwright/mcp. | 🟢 ATIVA | Apache 2.0 |
+| 59 | Fetch MCP | Faz fetch de páginas/URLs para agentes. Reference server. | 🟡 ATENÇÃO | MIT |
+| 60 | Brave Search MCP | Busca web via Brave Search para agentes. Free tier disponível. | 🟢 ATIVA | MIT |
+| 61 | Memory MCP | Memória persistente simples para agentes. Reference server oficial. | 🟢 ATIVA | MIT |
+| 62 | Sequential Thinking MCP | Ferramenta de decomposição passo a passo para raciocínio de agentes. | 🟢 ATIVA | MIT |
+| 63 | Context7 | Busca documentação atualizada para libs/frameworks em tempo real para agentes. | 🟢 ATIVA | MIT |
+| 64 | Smithery | Diretório/instalador de servidores MCP. Agora parte da Arcade.dev. | 🟡 ATENÇÃO | ? |
+| 65 | MCP.so | Catálogo comunitário de servidores MCP. Diretório útil mas não infraestrutura crítica. | 🟡 ATENÇÃO | ? |
+| 66 | Glama MCP Directory | Maior registry de MCP servers (72k+ servers). Busca e descoberta. | 🟢 ATIVA | MIT |
+| 67 | MCP Inspector | Debug/teste de servidores MCP localmente. Reference tool oficial. | 🟢 ATIVA | MIT |
+| 68 | MCPJam Inspector | Inspeção de tools, prompts, resources e OAuth para MCP. Menos proeminente. | ⬜ REMOVIDA | ? |
+| 69 | AutoMCP | Gera servidores MCP a partir de specs OpenAPI. Sem evidência de manutenção. | ⬜ REMOVIDA | ? |
+| 70 | mcp-scan | Scanner para avaliar riscos em servidores MCP. 610 stars, invariantlabs-ai. | 🟢 ATIVA | MIT |
+| 71 | MCP-SandboxScan | Executa/análise ferramentas MCP em sandbox WASM. Pesquisa acadêmica (arXiv Jan 2026). | ⬜ REMOVIDA | ? |
+| 72 | AgentTrust | Intercepta chamadas de tools e classifica risco antes de executar. Parte CAMEL-AI. | 🟡 ATENÇÃO | ? |
+| 73 | MCPSHIELD | Framework/taxonomia de defesa para ecossistema MCP. Menos proeminente que mcp-scan. | 🟡 ATENÇÃO | ? |
+| 74 | MCP Pitfall Lab | Laboratório para testar ataques e más práticas em MCP. Provavelmente acadêmico. | ⬜ REMOVIDA | ? |
 
 ---
 
 ## 4. RAG, OCR, Documentos, Memória e Knowledge Base
 
-| # | Ferramenta | Viabilidade | Última Atualização | Licença | Coesão | Observação |
-|---|-----------|-------------|-------------------|---------|--------|------------|
-| 75 | Docling | 🟢 ALTA | v2.125 Sep 2026 | Apache 2.0 | ✅ Boa | IBM/LF AI. PDF/DocX/EPUB parsing forte. |
-| 76 | Marker | 🟢 ALTA | v2.0.0 Jul 2026 | MIT | ✅ Boa | Datalab. Usa Surya OCR. CPU/GPU. |
-| 77 | MinerU | 🟢 ALTA | v3.4 Jun 2026 | MinerU Open Source License | ✅ Boa | Bytedance. VLM+OCR dual engine. |
-| 78 | Unstructured | 🟢 ALTA | Aug 2026 | Apache 2.0 | ✅ Boa | Document ETL enterprise + OSS. |
-| 79 | Apache Tika | 🟢 ALTA | v4.0.0 Aug 2026 | Apache 2.0 | ✅ Boa | Java-based, maduro. |
-| 80 | Tesseract OCR | 🟢 ALTA | v5.5.3 Jul 2026 | Apache 2.0 | ✅ Boa | Baseline OSS de OCR. |
-| 81 | PaddleOCR | 🟢 ALTA | v3.7.0 Jun 2026 | Apache 2.0 | ✅ Boa | PaddlePaddle. PP-OCRv6, SOTA. |
-| 82 | Surya OCR | 🟢 ALTA | v0.22.1 Jul 2026 | MIT | ✅ Boa | Datalab. 650M param VLM. |
-| 83 | EasyOCR | 🔴 REMOVER | v1.7.2 Sep 2024; INACTIVE | MIT | 🔴 Deprecada | Snyk flags "Maintenance Inactive". |
-| 84 | RAGFlow | 🟢 ALTA | v0.27.1 Aug 2026 | AGPL | ✅ Boa | 90k+ stars, Infiniflow. |
-| 85 | AnythingLLM | 🟢 ALTA | v1.16.1 2026 | MIT | ✅ Boa | Mintplex Labs, YC. Local-first. |
-| 86 | Khoj | 🟡 ATENÇÃO | v2.0 beta 2026 | AGPL | ✅ Boa | Cloud deprecated Apr 2026; self-hosted only. |
-| 87 | Open WebUI | 🟢 ALTA | v0.11.1 Aug 2026 | MIT | ✅ Boa | 151k stars. Interface para Ollama/LLMs. |
-| 88 | Mem0 | 🟢 ALTA | v2.0.20 Sep 2026 | Apache 2.0 | ✅ Boa | Series A funded. |
-| 89 | Zep | 🟡 ATENÇÃO | Ativo (Graphiti/Konig) | ? | ⚠️ Overlap | Enterprise-focused, abordagem temporal diferente. |
-| 90 | Letta | 🟢 ALTA | v0.30.30 Aug 2026 | MIT | ✅ Boa | Formerly MemGPT. Stateful agents. |
-| 91 | LightRAG | 🟢 ALTA | v1.5.6 Aug 2026 | Apache 2.0 | ✅ Boa | 39k stars, EMNLP2025 paper. |
-| 92 | GraphRAG | 🟢 ALTA | v3.1.2 Aug 2026 | MIT | ✅ Boa | Microsoft Research, padrão indústria. |
-| 93 | txtai | 🟢 ALTA | v9.12.0 Jul 2026 | Apache 2.0 | ✅ Boa | NeuML. Semantic search + RAG. |
-| 94 | Haystack | 🟢 ALTA | v3.1.1 Sep 2026 | Apache 2.0 | ✅ Boa | deepset.ai. 26k stars. |
-| 95 | Ragas | 🟢 ALTA | v0.3+ | Apache 2.0 | ✅ Boa | Reference-free RAG evaluation. |
-| 96 | DeepEval | 🟢 ALTA | v4.1.5 Jul 2026 | Apache 2.0 | ✅ Boa | 17.8k stars. LLM evaluation. |
-| 97 | Promptfoo | 🟡 ATENÇÃO | v0.122.2 Aug 2026 | MIT | ✅ Boa | Adquirido pela OpenAI (Mar 2026). Ainda OSS. |
-| 98 | Phoenix (Arize) | 🟢 ALTA | v20.8.0 Sep 2026 | Elastic License 2.0 | ✅ Boa | Arize AI. Observabilidade + evaluation. |
-| 99 | Langfuse | 🟢 ALTA | v4.14.5 Aug 2026 | MIT | ✅ Boa | v4 major release. |
-| 100 | Helicone | 🟡 ATENÇÃO | v1.0 Docker 2025 | ? | ⚠️ Overlap | Adquirido por Mintlify (Apr 2025). Gateway beta. |
-| 101 | OpenLLMetry | 🟢 ALTA | v0.62.3 Aug 2026 | Apache 2.0 | ✅ Boa | Traceloop. OpenTelemetry-based. |
+| # | Ferramenta | Resumo | Status | Licença |
+|---|-----------|--------|--------|---------|
+| 75 | Docling | Converte PDF/DOCX/PPTX/imagens para estrutura rica e RAG-ready. IBM/LF AI. | 🟢 ATIVA | Apache 2.0 |
+| 76 | Marker | Converte PDF para Markdown com foco em layout. Usa Surya OCR. Datalab. | 🟢 ATIVA | MIT |
+| 77 | MinerU | Extração estruturada de PDFs científicos/documentais. Bytedance. VLM+OCR dual engine. | 🟢 ATIVA | MinerU License |
+| 78 | Unstructured | Ingestão de PDF, HTML, DOCX, e-mails e outros formatos para pipelines de dados. | 🟢 ATIVA | Apache 2.0 |
+| 79 | Apache Tika | Extrai texto/metadados de muitos formatos de arquivo. Java-based, Apache Foundation. | 🟢 ATIVA | Apache 2.0 |
+| 80 | Tesseract OCR | OCR clássico, maduro e open source. Baseline de referência. | 🟢 ATIVA | Apache 2.0 |
+| 81 | PaddleOCR | OCR moderno multilíngue com layout. PaddlePaddle ecosystem. PP-OCRv6 SOTA. | 🟢 ATIVA | Apache 2.0 |
+| 82 | Surya OCR | OCR e análise de layout para documentos complexos. 650M param VLM. Datalab. | 🟢 ATIVA | MIT |
+| 83 | EasyOCR | ⬜ REMOVIDA. OCR Python simples, mas manutenção inativa (Snyk flag). Substituído por Marker/Surya/PaddleOCR. | ⬜ DEAD | MIT |
+| 84 | RAGFlow | Plataforma open source para RAG com parsing, chunking e UI. 90k+ stars, Infiniflow. | 🟢 ATIVA | AGPL |
+| 85 | AnythingLLM | Chat com documentos, workspaces e modelos locais/remotos. Local-first AI assistant. | 🟢 ATIVA | MIT |
+| 86 | Khoj | Assistente pessoal com busca em notas, documentos e web. Cloud deprecated, agora self-hosted only. | 🟡 ATENÇÃO | AGPL |
+| 87 | Open WebUI | Interface local para Ollama/LLMs com chat, documentos, tools e RAG. 151k stars. | 🟢 ATIVA | MIT |
+| 88 | Mem0 | Camada de memória persistente para agentes. Series A funded. v2.0 redesign. | 🟢 ATIVA | Apache 2.0 |
+| 89 | Zep | Memória conversacional e temporal para aplicações LLM. Abordagem com Graphiti/Konig. | 🟡 ATENÇÃO | ? |
+| 90 | Letta | Agentes com memória persistente, inspirado no MemGPT. v0.30.30. | 🟢 ATIVA | MIT |
+| 91 | LightRAG | RAG leve com grafo para relações entre entidades. 39k stars, EMNLP2025 paper. | 🟢 ATIVA | Apache 2.0 |
+| 92 | GraphRAG | Pipeline de RAG baseado em grafo de conhecimento. Microsoft Research, v3.0 padrão indústria. | 🟢 ATIVA | MIT |
+| 93 | txtai | Embeddings, busca semântica e workflows NLP. NeuML. All-in-one semantic search. | 🟢 ATIVA | Apache 2.0 |
+| 94 | Haystack | Pipelines de busca/RAG para produção. deepset.ai. v3.0 major release. | 🟢 ATIVA | Apache 2.0 |
+| 95 | Ragas | Avalia faithfulness, answer relevance e context recall de RAG. Reference-free evaluation. | 🟢 ATIVA | Apache 2.0 |
+| 96 | DeepEval | Testes unitários e métricas para apps LLM. 17.8k stars. Now part of Confident AI. | 🟢 ATIVA | Apache 2.0 |
+| 97 | Promptfoo | Testes, regressão e avaliação de prompts/modelos. Adquirido por OpenAI (Mar 2026). Ainda OSS. | 🟡 ATENÇÃO | MIT |
+| 98 | Phoenix (Arize) | Observabilidade, tracing e avaliação de aplicações LLM. Arize AI. | 🟢 ATIVA | Elastic License 2.0 |
+| 99 | Langfuse | Tracing, datasets, evals e analytics para LLM apps. v4 major release. | 🟢 ATIVA | MIT |
+| 100 | Helicone | Logs, custos, latência e análise de chamadas LLM. Adquirido por Mintlify (Apr 2025). | ⬜ REMOVIDA | ? |
+| 101 | OpenLLMetry | Observabilidade baseada em OpenTelemetry para LLMs. Traceloop. | 🟢 ATIVA | Apache 2.0 |
 
 ---
 
 ## 5. Bancos Vetoriais, Busca e Armazenamento Semântico
 
-| # | Ferramenta | Viabilidade | Última Atualização | Licença | Coesão | Observação |
-|---|-----------|-------------|-------------------|---------|--------|------------|
-| 102 | Qdrant | 🟢 ALTA | v1.19.0 Aug 2026 | Apache 2.0 | ✅ Boa | Rust-based, 34k stars. |
-| 103 | Milvus | 🟢 ALTA | v2.x; CNCF | Apache 2.0 | ✅ Boa | Zilliz-backed, escala grande. |
-| 104 | Weaviate | 🟢 ALTA | Ativo | Apache 2.0 | ✅ Boa | Graph+vector hybrid. |
-| 105 | Chroma | 🟢 ALTA | v1.5.9 May 2026 | Apache 2.0 | ✅ Boa | Protótipos e apps RAG locais. |
-| 106 | pgvector | 🟢 ALTA | Ativo | Apache 2.0 | ✅ Boa | Extensão PostgreSQL. |
-| 107 | LanceDB | 🟢 ALTA | Ativo | Apache 2.0 | ✅ Boa | Serverless-first, multimodal. |
-| 108 | Elasticsearch/OpenSearch | 🟢 ALTA | Ativo | Apache 2.0 | ✅ Boa | Hybrid search padrão indústria. |
-| 109 | Meilisearch | 🟡 ATENÇÃO | Ativo | MIT | ⚠️ Overlap | Principalmente keyword search, não vetor puro. |
-| 110 | Typesense | 🟡 ATENÇÃO | Ativo | GPL | ⚠️ Overlap | Keyword search typo-tolerant. |
-| 111 | Vespa | 🟡 ATENÇÃO | Ativo | Apache 2.0 | ⚠️ Overlap | Enterprise-heavy (Yahoo). Overkill para dev-Brain. |
-| 112 | Neo4j | 🟢 ALTA | Ativo | GPL/Community | ⚠️ Overlap | Graph DB, não vetor. Pertence a GraphRAG ecosystem. |
-| 113 | ArangoDB | 🟡 ATENÇÃO | Ativo | Apache 2.0 | ⚠️ Overlap | Multi-model mas não otimizado para vetor. |
+| # | Ferramenta | Resumo | Status | Licença |
+|---|-----------|--------|--------|---------|
+| 102 | Qdrant | Banco vetorial rápido em Rust, com filtros fortes e API limpa. 34k stars. | 🟢 ATIVA | Apache 2.0 |
+| 103 | Milvus | Banco vetorial distribuído, bom para escala grande. Zilliz-backed, CNCF project. | 🟢 ATIVA | Apache 2.0 |
+| 104 | Weaviate | Vector DB com schema, módulos e busca híbrida (texto + vetor). Apache 2.0. | 🟢 ATIVA | Apache 2.0 |
+| 105 | Chroma | Simples para protótipos e apps RAG locais. 1.0.0 release Apr 2025. | 🟢 ATIVA | Apache 2.0 |
+| 106 | pgvector | Extensão PostgreSQL para armazenar e buscar vetores. Melhor para quem já usa PG. | 🟢 ATIVA | Apache 2.0 |
+| 107 | LanceDB | Banco vetorial baseado em formato colunar Lance. Serverless-first, multimodal. | 🟢 ATIVA | Apache 2.0 |
+| 108 | Elasticsearch/OpenSearch | Busca textual, híbrida e vetorial. Industry standard para search + analytics. | 🟢 ATIVA | Apache 2.0 |
+| 109 | Meilisearch | Busca rápida e simples por keyword. Typo-tolerant. Principalmente keyword, não vetor puro. | 🟡 ATENÇÃO | MIT |
+| 110 | Typesense | Busca typo-tolerant e leve, alternativa ao Algolia. Mais keyword que vetor. | 🟡 ATENÇÃO | GPL |
+| 111 | Vespa | Busca, ranking e serving em escala enterprise. Yahoo/Yahoo Japan. Overkill para projetos menores. | 🟡 ATENÇÃO | Apache 2.0 |
+| 112 | Neo4j | Banco de grafos para relações, análise semântica e GraphRAG. | 🟢 ATIVA | GPL/Community |
+| 113 | ArangoDB | Multi-model (documento, grafo, key-value) no mesmo banco. Não otimizado especificamente para vetores. | 🟡 ATENÇÃO | Apache 2.0 |
 
 ---
 
 ## 6. Scraping, Crawling, Busca Web e Automação de Navegador
 
-| # | Ferramenta | Viabilidade | Última Atualização | Licença | Coesão | Observação |
-|---|-----------|-------------|-------------------|---------|--------|------------|
-| 114 | Crawl4AI | 🟢 ALTA | v0.9.3 Aug 2026 | MIT | ✅ Boa | #1 trending crawler GitHub. |
-| 115 | Firecrawl | 🟢 ALTA | v2.11.301 Sep 2026 | AGPL-3.0 | ✅ Boa | 176k stars. Self-hosted option. |
-| 116 | browser-use | 🟢 ALTA | v0.13.10 Sep 2026 | MIT | ✅ Boa | 108k+ stars. Agente browser. |
-| 117 | Stagehand | 🟢 ALTA | v4.0 2026; graduated from Playwright | MIT | ✅ Boa | CDP-native, 24k stars. |
-| 118 | Scrapy | 🟢 ALTA | v2.18.0 Aug 2026 | BSD | ✅ Boa | Maduro desde 2008. |
-| 119 | Crawlee | 🟢 ALTA | v3.18.1 Aug 2026 | Apache 2.0 | ✅ Boa | Apify ecosystem. JS/TS. |
-| 120 | Apache Nutch | 🟡 ATENÇÃO | v1.22 Dec 2026 | Apache 2.0 | ⚠️ Overlap | Hadoop-based, enterprise/batch. Lento mas estável. |
-| 121 | StormCrawler | 🟡 ATENÇÃO | v3.7.0 | Apache 2.0 | ⚠️ Overlap | Java-based, requer infra Apache Storm. Nicho. |
-| 122 | Playwright | 🟢 ALTA | v1.62.0 Jul 2026 | Apache 2.0 | ✅ Boa | Microsoft-backed. Essencial. |
-| 123 | Puppeteer | 🟢 ALTA | v25.9.0 Aug 2026 | Apache 2.0 | ✅ Boa | Google-backed. Node.js. |
-| 124 | Selenium | 🟢 ALTA | v4.48.0 Aug 2026 | Apache 2.0 | ✅ Boa | Industry standard multi-language. |
-| 125 | SearxNG | 🟢 ALTA | 2026.9.4+ | AGPL | ✅ Boa | 36k stars. Privacy metasearch. |
-| 126 | YaCy | 🔴 REMOVER | Commits esparsos | GPL | 🔴 Não viável | 3.3k stars. P2P search, pouco ativo. |
-| 127 | ArchiveBox | 🟢 ALTA | Ativo; Docker 2 dias | MIT | ✅ Boa | 28k stars. Web archiving. |
-| 128 | Linkwarden | 🟢 ALTA | v2.14.0 | MIT | ✅ Boa | 19k stars. Bookmark manager + preservation. |
+| # | Ferramenta | Resumo | Status | Licença |
+|---|-----------|--------|--------|---------|
+| 114 | Crawl4AI | Crawler/scraper pensado para gerar Markdown/dados estruturados para LLM e agentes. #1 trending GitHub. | 🟢 ATIVA | MIT |
+| 115 | Firecrawl | Crawling, scraping e extração estruturada para apps de IA. 176k stars. AGPL-3.0. | 🟢 ATIVA | AGPL-3.0 |
+| 116 | browser-use | Permite agentes controlarem navegador com Playwright/LLM de forma autônoma. 108k+ stars. | 🟢 ATIVA | MIT |
+| 117 | Stagehand | Automação browser com comandos naturais e Playwright. Graduou-se do Playwright para CDP-native. | 🟢 ATIVA | MIT |
+| 118 | Scrapy | Framework Python clássico para scraping robusto e estruturado. Maduro desde 2008. | 🟢 ATIVA | BSD |
+| 119 | Crawlee | Framework JS/TS para crawling e scraping moderno. Apify ecosystem. | 🟢 ATIVA | Apache 2.0 |
+| 120 | Apache Nutch | Crawler web extensível e escalável baseado em Hadoop. Enterprise/batch. | 🟡 ATENÇÃO | Apache 2.0 |
+| 121 | StormCrawler | Crawler distribuído baseado em Apache Storm. Java-based, requer infra Storm. Nicho. | 🟡 ATENÇÃO | Apache 2.0 |
+| 122 | Playwright | Automação cross-browser (Chromium/Firefox/WebKit) para testes e scraping. Microsoft-backed. | 🟢 ATIVA | Apache 2.0 |
+| 123 | Puppeteer | Controle de Chrome/Chromium via Node.js. Google-backed. 93k stars. | 🟢 ATIVA | Apache 2.0 |
+| 124 | Selenium | Automação browser clássica e ampla, multi-language. Industry standard. | 🟢 ATIVA | Apache 2.0 |
+| 125 | SearxNG | Motor de busca metasearch self-hosted e privado. 36k stars. Agrega resultados de múltiplas fontes. | 🟢 ATIVA | AGPL |
+| 126 | YaCy | ⬜ REMOVIDO. Motor de busca distribuído/p2p. 3.3k stars, commits esparsos. Não viável. | ⬜ DEAD | GPL |
+| 127 | ArchiveBox | Arquiva páginas web localmente para preservação. 28k stars. Markdown-native. | 🟢 ATIVA | MIT |
+| 128 | Linkwarden | Gerenciador self-hosted de links e arquivos web com preservação. 19k stars. | 🟢 ATIVA | MIT |
 
 ---
 
 ## 7. Imagem, Vídeo, Animação, 3D e Edição
 
-| # | Ferramenta | Viabilidade | Última Atualização | Licença | Coesão | Observação |
-|---|-----------|-------------|-------------------|---------|--------|------------|
-| 129 | ComfyUI | 🟢 ALTA | Daily updates; Z-Image/Qwen-Image | MIT | ✅ Boa | Node-based. 100k+ stars. |
-| 130 | AUTOMATIC1111 | 🔴 REMOVER | v1.10.1 Feb 2025; static | ~ | 🔴 Deprecada | 165k stars mas desenvolvimento parado. |
-| 131 | Stable Diffusion WebUI Forge | 🔴 REMOVER | Baseado em A1111 1.10.1 | ~ | 🔴 Deprecada | Fork de A1111, estagnado. |
-| 132 | InvokeAI | 🟢 ALTA | v6.14.1 Sep 2026 | MIT | ✅ Boa | 28k stars. Community Edition ativa. |
-| 133 | Fooocus | 🔴 REMOVER | v2.5.0; LTS bugfixes only | MIT | 🔴 Deprecada | Projeto em "limited long-term support". |
-| 134 | Krita AI Diffusion | 🟡 ATENÇÃO | Parte do Krita | GPL | ⚠️ Overlap | Plugin, não ferramenta standalone. |
-| 135 | ControlNet | 🟢 ALTA | Extensão, atualizada continuamente | ~ | ⚠️ Not standalone | Extension para SD UIs, não standalone. |
-| 136 | IP-Adapter | 🟢 ALTA | Extensão | ~ | ⚠️ Not standalone | Extension para identity-preserving. |
-| 137 | InstantID | 🟢 ALTA | Extensão | ~ | ⚠️ Not standalone | Extension para face generation. |
-| 138 | AnimateDiff | 🟢 ALTA | Extensão | ~ | ⚠️ Not standalone | Extension para vídeo SD. |
-| 139 | Open-Sora | 🟡 ATENÇÃO | Desenvolvimento em andamento | MIT | ⚠️ Overlap | Text-to-video; menos proeminente que CogVideoX/Wan2GP. |
-| 140 | CogVideoX | 🟢 ALTA | Ativo | MIT | ✅ Boa | Text-to-video Zhipu AI. |
-| 141 | Wan2GP | 🟢 ALTA | Wan 2.2, 2026 | ~ | ✅ Boa | Alibaba. Boa integração ComfyUI. |
-| 142 | LTX-Video | 🟢 ALTA | Ativo | ~ | ✅ Boa | Lightricks real-time DiT. |
-| 143 | Mochi | 🟢 ALTA | Ativo | MIT | ✅ Boa | Genmo text-to-video. |
-| 144 | FramePack | 🟡 ATENÇÃO | Ativo mas nicho | MIT | ✅ Boa | Frame interpolation, sub-categoria. |
-| 145 | Blender | 🟢 ALTA | v5.2.1 LTS Aug 2026 | GPL | ✅ Boa | 3D creation suite, 2yr LTS. |
-| 146 | Three.js | 🟢 ALTA | Ativo | MIT | ✅ Boa | Web 3D library. |
-| 147 | Manim | 🟡 ATENÇÃO | Ativo | MIT | ✅ Boa | Math animation, nicho. |
-| 148 | Remotion | 🟡 ATENÇÃO | Ativo | MIT | ✅ Boa | Programmatic video com React. |
-| 149 | FFmpeg | 🟢 ALTA | v9.0.1 Aug 2026 | LGPL | ✅ Essencial | Standard indústria multimídia. |
-| 150 | MoviePy | 🟡 ATENÇÃO | Baixa atividade | MIT | ⚠️ Overlap | Wrapper Python sobre FFmpeg. |
-| 151 | Kdenlive | 🟢 ALTA | Ativo | GPL | ✅ Boa | NLE open source. |
-| 152 | Shotcut | 🟢 ALTA | Ativo | GPL | ✅ Boa | NLE baseado MLT/FFmpeg. |
-| 153 | OpenShot | 🟡 ATENÇÃO | v4.0 2026 | GPL | ⚠️ Overlap | Qt6 rewrite. Histórico de estabilidade. |
+| # | Ferramenta | Resumo | Status | Licença |
+|---|-----------|--------|--------|---------|
+| 129 | ComfyUI | UI em nós para Stable Diffusion, Flux, ControlNet, vídeo e automações. Node-based, 100k+ stars. | 🟢 ATIVA | MIT |
+| 130 | AUTOMATIC1111 | ⬜ LEGADO. WebUI popular para Stable Diffusion, mas último release Feb 2025. Sem Flux. Migração recomendada para Forge ou ComfyUI. | ⬜ LEGADO | AGPL |
+| 131 | Stable Diffusion WebUI Forge | Fork otimizado do A1111 com melhor VRAM, Flux support, mesma interface. 15-min migration from A1111. | 🟢 ATIVA | AGPL |
+| 132 | InvokeAI | Plataforma organizada para criação visual com IA. Community Edition desde fechamento comercial. Z-Image, FLUX, Wan 2.2. | 🟢 ATIVA | MIT |
+| 133 | Fooocus | ⬜ REMOVIDO. Interface simples para SDXL, mas em "limited long-term support". Congelado desde 2023. | ⬜ DEAD | MIT |
+| 134 | Krita AI Diffusion | Plugin para usar Stable Diffusion dentro do Krita (paint digital). Nicho: artistas digitais. | 🟡 ATENÇÃO | GPL |
+| 135 | ControlNet | Controla pose, depth, edges e composição em difusão. Extension para SD UIs, não standalone. | 🟢 ATIVA | MIT |
+| 136 | IP-Adapter | Usa imagem de referência para guiar geração em difusão. Extension, não standalone. | 🟢 ATIVA | MIT |
+| 137 | InstantID | Preserva identidade facial em geração de imagens. Extension para SD UIs. | 🟢 ATIVA | MIT |
+| 138 | AnimateDiff | Anima imagens/modelos Stable Diffusion. Extension para SD UIs. | 🟢 ATIVA | MIT |
+| 139 | Open-Sora | Modelo/pipeline aberto para text-to-video/image-to-video. Menos proeminente que CogVideoX/Wan2GP. | 🟡 ATENÇÃO | MIT |
+| 140 | CogVideoX | Modelo aberto para geração de vídeo por texto. Zhipu AI. | 🟢 ATIVA | MIT |
+| 141 | Wan2GP | Implementações otimizadas para geração de vídeo local. Alibaba. Boa integração ComfyUI. | 🟢 ATIVA | MIT |
+| 142 | LTX-Video | Modelo/pipeline aberto para vídeo generativo real-time pela Lightricks. | 🟢 ATIVA | MIT |
+| 143 | Mochi | Modelo aberto de vídeo da Genmo. Text-to-video competitivo. | 🟢 ATIVA | MIT |
+| 144 | FramePack | Pipeline focado em vídeo com menor consumo de VRAM. Frame interpolation, sub-categoria. | 🟡 ATENÇÃO | MIT |
+| 145 | Blender | 3D, render, animação, VFX e pipeline visual. 2-year LTS support. Industry standard. | 🟢 ATIVA | GPL |
+| 146 | Three.js | 3D no navegador com WebGL/WebGPU. Biblioteca para web. | 🟢 ATIVA | MIT |
+| 147 | Manim | Geração programática de animações explicativas (matemática, educação). Nicho. | 🟡 ATENÇÃO | MIT |
+| 148 | Remotion | Criação de vídeos com React/código. Programmatic video. | 🟡 ATENÇÃO | MIT |
+| 149 | FFmpeg | Conversão, corte, filtros, encoding e automação de mídia. Standard indústria subjacente a todos os editores. | 🟢 ATIVA | LGPL |
+| 150 | MoviePy | Edição de vídeo por Python. Essencialmente wrapper sobre FFmpeg. | 🟡 ATENÇÃO | MIT |
+| 151 | Kdenlive | Editor de vídeo não-linear open source. Interface amigável. | 🟢 ATIVA | GPL |
+| 152 | Shotcut | Editor open source multiplataforma baseado em MLT/FFmpeg. | 🟢 ATIVA | GPL |
+| 153 | OpenShot | Editor simples para cortes, títulos e trilhas. Qt6 rewrite em v4.0. Histórico de estabilidade. | 🟡 ATENÇÃO | GPL |
 
 ---
 
 ## 8. Áudio, Voz, Música e Transcrição
 
-| # | Ferramenta | Viabilidade | Última Atualização | Licença | Coesão | Observação |
-|---|-----------|-------------|-------------------|---------|--------|------------|
-| 154 | WhisperX | 🟢 ALTA | v0.5+ (PyPI) | MIT | ⚠️ Overlap | Usa faster-whisper como backend. |
-| 155 | faster-whisper | 🟢 ALTA | v1.2.1 Apr 2026 | MIT | ⚠️ Overlap | Dependência do WhisperX. Pode rodar standalone. |
-| 156 | whisper.cpp | 🟢 ALTA | v1.8.1; 49.7k stars; 22.9k commits | MIT | ✅ Essencial | C/C++ port de OpenAI Whisper. Leve. |
-| 157 | Piper | 🟢 ALTA | v1.8.0 Sep 2026 | MIT | ✅ Boa | Otimizado para Raspberry Pi/low-resource. |
-| 158 | Coqui TTS | 🟡 ATENÇÃO | v0.27.5 Jan 2026 | MIT | ⚠️ Overlap | Fork idiap. Ecossistema fragmentado. |
-| 159 | OpenVoice | 🟡 ATENÇÃO | V2 Apr 2024; baixa atividade 2025-2026 | MIT | ⚠️ Overlap | 37.3k stars mas commits parados. |
-| 160 | RVC | 🟡 ATENÇÃO | Repo "in preparation" | MIT | ⚠️ Overlap | Voice conversion. RVC-Boss WebUI é mais ativo. |
-| 161 | Bark | 🔴 REMOVER | Último update 2023 | MIT | 🔴 Deprecada | Suno pivotou. Bark.cpp fork é mais ativo. |
-| 162 | AudioCraft/MusicGen | 🟡 ATENÇÃO | Stable mas não desenvolvido desde 2023 | MIT | ⚠️ Overlap | Modelo research. Alternativas melhores existem. |
-| 163 | Amphion | 🟢 ALTA | Vevo2 Mar 2026; 10.3k stars | MIT | ✅ Boa | OpenMMLab. Toolkit TTS + audio generation. |
-| 164 | Demucs | 🔴 REMOVER | Archived Meta Jan 2025 | MIT | 🔴 Deprecada | Use demucs.rs (Rust) ou community fork. |
-| 165 | Ultimate Vocal Remover | 🟢 ALTA | v5.6; 26k stars | MIT | ✅ Boa | Interface prática separação vocal/instrumental. |
-| 166 | Audacity | 🟢 ALTA | v4.0.0 Sep 2026 | GPL | ✅ Boa | Editor áudio clássico. |
-| 167 | LMMS | 🟡 ATENÇÃO | Ativo; 10.3k stars | GPL | ⚠️ Overlap | DAW open source. Similar a Ardour. |
-| 168 | Ardour | 🟢 ALTA | v9.2 Feb 2026 | GPL | ✅ Boa | DAW profissional. |
+| # | Ferramenta | Resumo | Status | Licença |
+|---|-----------|--------|--------|---------|
+| 154 | WhisperX | Transcrição com alinhamento e timestamps por palavra. Usa faster-whisper como backend. | 🟢 ATIVA | MIT |
+| 155 | faster-whisper | Whisper otimizado com CTranslate2. Backend do WhisperX. Pode rodar standalone. | 🟢 ATIVA | MIT |
+| 156 | whisper.cpp | Whisper local em C/C++, leve e rápido. 49.7k stars. GGUF, CPU/GPU/NPU. | 🟢 ATIVA | MIT |
+| 157 | Piper | Text-to-speech local, leve e bom para automação. Otimizado para Raspberry Pi/low-resource. | 🟢 ATIVA | MIT |
+| 158 | Coqui TTS | Toolkit TTS e clonagem de voz. Fork idiap após projeto original ser arquivado. Ecossistema fragmentado. | 🟡 ATENÇÃO | MIT |
+| 159 | OpenVoice | Clonagem de voz com controle de estilo e multilingual. V2 Apr 2024, baixa atividade desde. | 🟡 ATENÇÃO | MIT |
+| 160 | RVC | Conversão/clonagem de voz por modelos locais. Repo "in preparation", WebUI RVC-Boss é mais ativo. | 🟡 ATENÇÃO | MIT |
+| 161 | Bark | ⬜ REMOVIDO. Geração de fala e efeitos vocais, mas abandonado desde 2023 (Suno pivotou). | ⬜ DEAD | MIT |
+| 162 | AudioCraft/MusicGen | Geração de música/áudio por modelos Meta. Stable mas não desenvolvido desde 2023. | 🟡 ATENÇÃO | MIT |
+| 163 | Amphion | Toolkit aberto para TTS, audio generation e voice conversion. OpenMMLab. Vevo2 Mar 2026. | 🟢 ATIVA | MIT |
+| 164 | Demucs | ⬜ REMOVIDO. Separa voz, bateria, baixo e instrumentos, mas repositório Meta arquivado Jan 2025. Use demucs.rs. | ⬜ DEAD | MIT |
+| 165 | Ultimate Vocal Remover | Interface prática para separar vocal/instrumental em áudio. 26k stars. Ativo. | 🟢 ATIVA | MIT |
+| 166 | Audacity | Editor de áudio clássico e extensível. v4.0.0 Sep 2026. | 🟢 ATIVA | GPL |
+| 167 | LMMS | DAW open source para produção musical. FL Studio alternative. 10.3k stars. | 🟡 ATENÇÃO | GPL |
+| 168 | Ardour | Produção/mixagem de áudio profissional. DAW open source de nível enterprise. | 🟢 ATIVA | GPL |
 
 ---
 
 ## 9. Local LLM, Serving, Roteamento e Gateways
 
-| # | Ferramenta | Viabilidade | Última Atualização | Licença | Coesão | Observação |
-|---|-----------|-------------|-------------------|---------|--------|------------|
-| 169 | Ollama | 🟢 ALTA | Ativo; go-sdk/llama.cpp Sep 2026 | MIT | ✅ Essencial | Mais popular runner local. |
-| 170 | llama.cpp | 🟢 ALTA | 127.7k stars; 22.9k commits | MIT | ✅ Essencial | Motor C/C++. Ollama usa internamente. |
-| 171 | vLLM | 🟢 ALTA | 62.5k stars; PyTorch Foundation | Apache 2.0 | ✅ Essencial | High-throughput serving. |
-| 172 | SGLang | 🟢 ALTA | v0.5.8 Jan 2026; a16z-funded | Apache 2.0 | ✅ Essencial | Strong vLLM competitor. |
-| 173 | Text Generation Inference | 🔴 REMOVER | Maintenance mode since Dec 2025 | Apache 2.0 | 🔴 Legado | HF recomenda migrar para vLLM/SGLang. |
-| 174 | LocalAI | 🟢 ALTA | v4.9.0 Aug 2026; 49k stars | MIT | ✅ Boa | OpenAI-compatible API local. Multi-modal. |
-| 175 | LiteLLM | 🟡 ATENÇÃO | v1.99 Aug 2026 | MIT | ⚠️ Wrong category | LLM **gateway/router** para 100+ provedores. Não é local LLM. |
-| 176 | Jan | 🟡 ATENÇÃO | v0.8.4; 44.3k stars | MIT | ⚠️ Overlap | Desktop client (ChatGPT-replacement), não engine. |
-| 177 | GPT4All | 🔴 REMOVER | v3.10.0 Feb 2025; low activity | MIT | 🔴 Low activity | Nomic focus shifted. Jan/Ollama são melhores. |
-| 178 | OpenRouter | 🟡 ATENÇÃO | Ativo Sep 2026 | Proprietary | ⚠️ Not OSS | Comercial, não open source. Cloud gateway. |
-| 179 | Transformers | 🟡 ATENÇÃO | v5.15.1 2026; 152k stars | Apache 2.0 | ⚠️ Wrong category | Model-definition framework, não serving engine. |
-| 180 | Sentence Transformers | 🟡 ATENÇÃO | v6.0 2026; 19k stars | Apache 2.0 | ⚠️ Wrong category | Embeddings/reranking, não LLM inference. |
+| # | Ferramenta | Resumo | Status | Licença |
+|---|-----------|--------|--------|---------|
+| 169 | Ollama | Roda e gerencia modelos locais com CLI/API simples. Mais popular runner local LLM. Usa llama.cpp internamente. | 🟢 ATIVA | MIT |
+| 170 | llama.cpp | Inferência C/C++ para GGUF em CPU/GPU/NPU. Motor base do Ollama. 127.7k stars. | 🟢 ATIVA | MIT |
+| 171 | vLLM | Serving de alta vazão para modelos grandes. PyTorch Foundation. 62.5k stars. | 🟢 ATIVA | Apache 2.0 |
+| 172 | SGLang | Serving e structured generation performático. a16z-funded, PyTorch ecosystem. | 🟢 ATIVA | Apache 2.0 |
+| 173 | Text Generation Inference | ⬜ REMOVIDO. Servidor da Hugging Face para LLMs, agora em maintenance mode desde Dec 2025. HF recomenda vLLM/SGLang. | ⬜ LEGADO | Apache 2.0 |
+| 174 | LocalAI | Engine open-source compatível com APIs OpenAI/Anthropic/ElevenLabs para modelos locais em hardware próprio. | 🟢 ATIVA | MIT |
+| 175 | LiteLLM | Proxy/roteador para múltiplos provedores e modelos. LLM gateway, não engine local. | 🟡 ATENÇÃO | MIT |
+| 176 | Jan | App desktop open source para modelos locais. ChatGPT-replacement client, usa llama.cpp internamente. | 🟡 ATENÇÃO | MIT |
+| 177 | GPT4All | ⬜ REMOVIDO. Interface e runtime para LLM local, mas último release Feb 2025. Nomic focus shifted. | ⬜ DEAD | MIT |
+| 178 | OpenRouter | Gateway comercial para comparar modelos, não open source puro. | ⬜ REMOVIDA | Proprietary |
+| 179 | Transformers | Biblioteca Hugging Face para modelos NLP/multimodais. Framework de definição, não serving engine. | 🟡 ATENÇÃO | Apache 2.0 |
+| 180 | Sentence Transformers | Modelos de embedding e reranking. Não é LLM inference. | 🟡 ATENÇÃO | Apache 2.0 |
 
 ---
 
 ## 10. Automação, Low-Code, No-Code e Workflows
 
-| # | Ferramenta | Viabilidade | Última Atualização | Licença | Coesão | Observação |
-|---|-----------|-------------|-------------------|---------|--------|------------|
-| 181 | n8n | 🟢 ALTA | v2.38.3 Sep 2026 | Fair-code (Sustainable Use) | ✅ Boa | Fair-code, não OSI OSS. AI-focused pivot. |
-| 182 | Activepieces | 🟢 ALTA | v0.86.3 Jul 2026 | MIT | ✅ Boa | Alternativa open source ao Zapier/Make. |
-| 183 | Windmill | 🟢 ALTA | v1.802.0 Sep 2026 | AGPLv3 | ✅ Boa | Workflows e apps internos via scripts. Rust backend. |
-| 184 | Trigger.dev | 🟢 ALTA | v4.6.0 Sep 2026 | Apache 2.0 | ✅ Boa | TypeScript-native job automation. |
-| 185 | Temporal | 🟢 ALTA | v1.31.2 Jul 2026 | MIT | ✅ Boa | Enterprise-grade durable workflows. Industry standard. |
-| 186 | Kestra | 🟢 ALTA | v2.0 Sep 2026 | Apache 2.0 | ✅ Boa | Major v2 rewrite. MCP server. Enterprise. |
-| 187 | Apache Airflow | 🟢 ALTA | v3.3.0 Aug 2026 | Apache 2.0 | ✅ Boa | Industry standard DAG orchestration. V2 EOL Apr 2026. |
-| 188 | Dagster | 🟢 ALTA | v1.13.20 Aug 2026 | Apache 2.0 | ✅ Boa | Data-asset-centric. |
-| 189 | Prefect | 🟢 ALTA | v3.8.5 Sep 2026 | Apache 2.0 | ✅ Boa | ControlFlow para AI workflows. |
-| 190 | Dagger | 🟢 ALTA | Ativo | Apache 2.0 | ✅ Boa | Dev environment automation. CI/CD as code. |
-| 191 | Flowise | 🔴 REMOVER | **ARCHIVED** Aug 2026 | MIT | 🔴 DEAD | Wound down Jul-Aug 2026. Code frozen. Do not use. |
-| 192 | Langflow | 🟢 ALTA | v1.9.x May 2026 | MIT | ✅ Boa | 154k stars. AI agent builder visual. |
-| 193 | Dify | 🟢 ALTA | v1.17.0 2026 | Apache 2.0 derivative | ✅ Boa | 154k stars. Agentic workflows + RAG. |
-| 194 | Typebot | 🟡 ATENÇÃO | v3.13.2+ 2026 | Fair Source | ⚠️ License | CVE-2025-65098 HIGH severity. Fair Source, não OSI. |
-| 195 | Botpress CE | 🟡 ATENÇÃO | v12.30.x (2022-2023) | MIT | ⚠️ Overlap | v12 old; v13+ é comercial. CE community edition atrasa. |
+| # | Ferramenta | Resumo | Status | Licença |
+|---|-----------|--------|--------|---------|
+| 181 | n8n | Automação visual self-hosted com muitos conectores e code nodes. Fair-code license (Sustainable Use). | 🟢 ATIVA | Fair-code |
+| 182 | Activepieces | Alternativa open source ao Zapier/Make. MIT license, community pieces ecosystem. | 🟢 ATIVA | MIT |
+| 183 | Windmill | Workflows e apps internos a partir de scripts. Rust backend, AGPLv3. Alternative a Retool/Temporal. | 🟢 ATIVA | AGPLv3 |
+| 184 | Trigger.dev | Jobs/eventos para apps TypeScript. Apache 2.0. AI/chat agent features. | 🟢 ATIVA | Apache 2.0 |
+| 185 | Temporal | Orquestração resiliente de workflows distribuídos. MIT. Industry standard for durable execution. | 🟢 ATIVA | MIT |
+| 186 | Kestra | Orquestração declarativa de workflows e pipelines. v2.0 major rewrite. Apache 2.0. | 🟢 ATIVA | Apache 2.0 |
+| 187 | Apache Airflow | Orquestração clássica de DAGs para data pipelines. Apache 2.0. V2 EOL Apr 2026, migre para v3. | 🟢 ATIVA | Apache 2.0 |
+| 188 | Dagster | Pipelines de dados com assets e tipagem. Apache 2.0. Data-asset-centric. | 🟢 ATIVA | Apache 2.0 |
+| 189 | Prefect | Orquestração Python moderna para pipelines. v3.8.5. ControlFlow para AI workflows. | 🟢 ATIVA | Apache 2.0 |
+| 190 | Dagger | Pipelines CI/CD como código, portáveis. Dev environment automation. Apache 2.0. | 🟢 ATIVA | Apache 2.0 |
+| 191 | Flowise | ⬜ REMOVIDO. Builder visual para LangChain, arquivado Aug 2026 (code freeze Jul 29, EOL Aug 31). Fork obrigatório se necessário. | ⬜ DEAD | Apache 2.0 |
+| 192 | Langflow | UI visual para LangChain/LangGraph, agentes e MCP servers. 154k stars. | 🟢 ATIVA | MIT |
+| 193 | Dify | Plataforma de workflows agentic, knowledge pipelines e deploy para produção. 154k stars. | 🟢 ATIVA | Apache 2.0 |
+| 194 | Typebot | Builder de chatbots e formulários conversacionais. Fair Source license (não OSI). CVE-2025-65098 HIGH. | 🟡 ATENÇÃO | Fair Source |
+| 195 | Botpress CE | Plataforma de bots conversacionais. v12 community edition (2022-2023). v13+ comercial. | 🟡 ATENÇÃO | MIT |
 
 ---
 
 ## 11. UI/UX, Design, Frontend e App Builders
 
-> ⚠️ **Aviso de coesão**: Esta categoria mistura design tools, low-code builders, CMS, BaaS, e-commerce e UI primitives. Recomenda-se subdividir.
+> ⚠️ Esta categoria é ampla. subdividir em: design tools, app builders, CMS/BaaS, e-commerce, UI primitives.
 
-| # | Ferramenta | Viabilidade | Última Atualização | Licença | Coesão | Observação |
-|---|-----------|-------------|-------------------|---------|--------|------------|
-| 196 | Penpot | 🟢 ALTA | v2.17.2 Aug 2026 | MPL 2.0 | ✅ Boa | Open-source Figma alternative. 57k stars. |
-| 197 | Appsmith | 🟢 ALTA | v2.3 2026 | Apache 2.0 | ✅ Boa | **Deprecando AI datasources** até Sep 30 2026. |
-| 198 | ToolJet | 🟢 ALTA | v3.20.196-lts Jul 2026 | AGPL-3.0 | ✅ Boa | AI-native platform. "ToolJet AI" enterprise. |
-| 199 | Budibase | 🟢 ALTA | v3.43.0 Aug 2026 | GPL v3/MPL | ✅ Boa | AI agents. Self-hostable. |
-| 200 | NocoDB | 🟢 ALTA | Ativo | MIT | ✅ Boa | 60k+ stars. Airtable alternative. |
-| 201 | Baserow | 🟢 ALTA | Ativo | AGPL | ✅ Boa | Spreadsheet-database hybrid. |
-| 202 | Directus | 🟡 ATENÇÃO | v12.3.0 Aug 2026 | MSCL | ⚠️ License | Source-available, não OSI-approved. 45M+ downloads. |
-| 203 | Strapi | 🟡 ATENÇÃO | v5.52.2 Aug 2026 | Source-available | ⚠️ License | License não-OSI. 72k stars. |
-| 204 | Payload CMS | 🟢 ALTA | Ativo | MIT | ✅ Boa | Node.js/Next.js moderno. |
-| 205 | TinaCMS | 🟡 ATENÇÃO | Baixa atividade | MIT | ⚠️ Overlap | Menos ativo que Strapi/Payload. |
-| 206 | Supabase | 🟢 ALTA | Ativo | MIT/Apache 2.0 | ✅ Boa | 75k+ stars. Postgres platform. pgvector, MCP. |
-| 207 | PocketBase | 🟡 ATENÇÃO | v0.40.2 Aug 2026 | MIT | ⚠️ Risk | **PRs disabled** por LLM spam. Pre-v1.0. |
-| 208 | Hasura | 🟢 ALTA | Ativo | Apache 2.0 | ✅ Boa | GraphQL engine. Enterprise. |
-| 209 | PostGraphile | 🟡 ATENÇÃO | Baixa atividade | MIT | ⚠️ Overlap | Menos ativo que Hasura. Nicho. |
-| 210 | Medusa | 🟢 ALTA | v2.20.0 Aug 2026 | MIT | ✅ Boa | 36k stars. "Commerce platform for agents". |
-| 211 | Vendure | 🟡 ATENÇÃO | Baixa atividade | MIT | ⚠️ Overlap | Menos ativo que Medusa. |
-| 212 | Saleor | 🟡 ATENÇÃO | Baixa atividade | MIT | ⚠️ Overlap | Menos ativo que Medusa. |
-| 213 | GrapesJS | 🟡 ATENÇÃO | Baixa atividade | MIT | ⚠️ Overlap | Web builder framework, nicho. |
-| 214 | shadcn/ui | 🟢 ALTA | Ativo | MIT | ⚠️ Wrong category | UI primitives, não app builder. |
-| 215 | Radix UI | 🟢 ALTA | Ativo | MIT | ⚠️ Wrong category | Unstyled accessible components, não app builder. |
+| # | Ferramenta | Resumo | Status | Licença |
+|---|-----------|--------|--------|---------|
+| 196 | Penpot | Design/prototipação open source colaborativo, alternativa ao Figma. MPL 2.0. MCP server integrado. | 🟢 ATIVA | MPL 2.0 |
+| 197 | Appsmith | Builder open-source para dashboards, admin panels e apps internos conectados a APIs e bancos. | 🟢 ATIVA | Apache 2.0 |
+| 198 | ToolJet | Builder open source para dashboards/admins com AI-native features. AGPL-3.0. | 🟢 ATIVA | AGPL-3.0 |
+| 199 | Budibase | Low-code para apps internos. AI agents, self-hostable. | 🟢 ATIVA | GPL v3/MPL |
+| 200 | NocoDB | Transforma banco SQL em interface tipo Airtable. Open source, 60k+ stars. | 🟢 ATIVA | MIT |
+| 201 | Baserow | Alternativa self-hosted ao Airtable. Planilha-database hybrid. | 🟢 ATIVA | AGPL |
+| 202 | Directus | API e admin sobre banco SQL existente. Headless CMS + AI assistant + MCP server. | 🟡 ATENÇÃO | MSCL (source-available) |
+| 203 | Strapi | CMS Node.js extensível com ecossistema de plugins. 72k stars. | 🟡 ATENÇÃO | Source-available |
+| 204 | Payload CMS | CMS TypeScript/Next.js moderno. Headless, API-first. | 🟢 ATIVA | MIT |
+| 205 | TinaCMS | CMS baseado em Git/Markdown. Para projetos que usam Git como source of truth. | 🟡 ATENÇÃO | MIT |
+| 206 | Supabase | Postgres, auth, storage, edge functions. Firebase alternative. 75k+ stars. | 🟢 ATIVA | MIT/Apache 2.0 |
+| 207 | PocketBase | Backend Go em arquivo único com auth, DB e real-time. Pre-v1.0. | 🟡 ATENÇÃO | MIT |
+| 208 | Hasura | GraphQL instantâneo sobre bancos PostgreSQL. Enterprise features. | 🟢 ATIVA | Apache 2.0 |
+| 209 | PostGraphile | API GraphQL automática para Postgres. Menos ativo que Hasura. Nicho. | 🟡 ATENÇÃO | MIT |
+| 210 | Medusa | Backend commerce modular open source. "Commerce platform for agents". 36k stars. | 🟢 ATIVA | MIT |
+| 211 | Vendure | E-commerce headless em TypeScript. Menor comunidade que Medusa. | 🟡 ATENÇÃO | MIT |
+| 212 | Saleor | Plataforma commerce GraphQL. Menor comunidade que Medusa. | 🟡 ATENÇÃO | MIT |
+| 213 | GrapesJS | Editor visual web/HTML open source. Menos ativo, nicho. | 🟡 ATENÇÃO | MIT |
+| 214 | shadcn/ui | Componentes React copiáveis para design system. Não é app builder — são UI primitives. | 🟢 ATIVA | MIT |
+| 215 | Radix UI | Primitivos acessíveis para componentes React. Unstyled, headless. | 🟢 ATIVA | MIT |
 
 ---
 
 ## 12. Analytics, Observabilidade, Produto e Replay
 
-> **Aviso de coesão**: Web analytics (PostHog, Plausible, Umami, Matomo) ≠ Infra observability (Grafana, Prometheus, Loki, Tempo) ≠ BI (Metabase, Superset). Sub-categorias recomendadas.
+> ⚠️ Sub-categorias distintas: web analytics (PostHog, Plausible, Umami, Matomo) ≠ infra observability (Grafana, Prometheus) ≠ BI (Metabase, Superset).
 
-| # | Ferramenta | Viabilidade | Última Atualização | Licença | Coesão | Observação |
-|---|-----------|-------------|-------------------|---------|--------|------------|
-| 216 | PostHog | 🟢 ALTA | Ativo | MIT | ✅ Boa | 39k stars. All-in-one product platform. |
-| 217 | Matomo | 🟢 ALTA | v5.14/v6.0 beta Sep 2026 | GPL v3 | ✅ Boa | 21k stars. 15+ anos ativo. |
-| 218 | Plausible | 🟢 ALTA | v3.2.1 2026 | AGPLv3 | ✅ Boa | Privacy-first. CVE-2026-8467 corrigido. |
-| 219 | Umami | 🟢 ALTA | v3.3.1 2026 | MIT | ✅ Boa | 38k stars. Leve e privacy-first. |
-| 220 | Metabase | 🟢 ALTA | v0.62.6 Jul 2026 | AGPL | ✅ Boa | 49k stars. BI/embedded analytics. |
-| 221 | Apache Superset | 🟢 ALTA | v6.1.0 May 2026 | Apache 2.0 | ✅ Boa | 74k stars. ASF. Enterprise BI. |
-| 222 | Grafana | 🟢 ALTA | v13.3.0 Sep 2026 | AGPL | ✅ Essencial | Observability standard. AI assistant, Git Sync. |
-| 223 | Prometheus | 🟢 ALTA | Ativo | Apache 2.0 | ✅ Essencial | CNCF. Industry standard metrics. |
-| 224 | Loki | 🟢 ALTA | Ativo | Apache 2.0 | ✅ Essencial | Log aggregation, ecossistema Grafana. |
-| 225 | Tempo | 🟢 ALTA | Ativo | Apache 2.0 | ✅ Essencial | Distributed tracing. |
-| 226 | OpenTelemetry Collector | 🟢 ALTA | v0.159.0/v1.64.0 2026 | Apache 2.0 | ✅ Essencial | CNCF standard. 160 releases. |
-| 227 | SigNoz | 🟢 ALTA | Ativo | Apache 2.0 | ✅ Boa | 32k stars. OpenTelemetry-native. |
-| 228 | OpenObserve | 🟢 ALTA | Ativo | Apache 2.0 | ✅ Boa | Logs, metrics, traces, analytics. |
-| 229 | Sentry | 🟢 ALTA | Ativo | Apache 2.0 | ✅ Boa | Industry standard error tracking. |
-| 230 | Highlight.io | 🟡 ATENÇÃO | Info limitada | ? | ⚠️ Overlap | Session replay. Menos conhecido que PostHog. |
-| 231 | OpenReplay | 🟡 ATENÇÃO | Info limitada | ? | ⚠️ Overlap | Session replay self-hosted. Comunidade menor. |
+| # | Ferramenta | Resumo | Status | Licença |
+|---|-----------|--------|--------|---------|
+| 216 | PostHog | Analytics, feature flags, session replay e experiments em plataforma all-in-one. 39k stars. | 🟢 ATIVA | MIT |
+| 217 | Matomo | Alternativa open source ao Google Analytics. Privacy-first. 21k stars. v6.0 beta. | 🟢 ATIVA | GPL v3 |
+| 218 | Plausible | Analytics simples e privacy-friendly, sem cookies. v3.2.1. | 🟢 ATIVA | AGPLv3 |
+| 219 | Umami | Analytics leve e self-hosted, privacy-first. 38k stars. | 🟢 ATIVA | MIT |
+| 220 | Metabase | Dashboards e perguntas sobre banco sem fricção. BI/embedded analytics. 49k stars. | 🟢 ATIVA | AGPL |
+| 221 | Apache Superset | BI open source robusto e corporativo. Apache Foundation. 74k stars. | 🟢 ATIVA | Apache 2.0 |
+| 222 | Grafana | Dashboards para métricas, logs e traces. Observability standard. v13.3.0. | 🟢 ATIVA | AGPL |
+| 223 | Prometheus | Coleta e consulta de métricas. CNCF. Industry standard para monitoring. | 🟢 ATIVA | Apache 2.0 |
+| 224 | Loki | Agregação de logs no ecossistema Grafana. CNCF. | 🟢 ATIVA | Apache 2.0 |
+| 225 | Tempo | Tracing distribuído para observabilidade de sistemas. CNCF. | 🟢 ATIVA | Apache 2.0 |
+| 226 | OpenTelemetry Collector | Coleta e roteamento de métricas/logs/traces. CNCF standard. 160 releases. | 🟢 ATIVA | Apache 2.0 |
+| 227 | SigNoz | Observabilidade open source baseada em OpenTelemetry. ClickHouse backend. 32k stars. | 🟢 ATIVA | Apache 2.0 |
+| 228 | OpenObserve | Logs, métricas, traces e analytics. Observabilidade completa. | 🟢 ATIVA | Apache 2.0 |
+| 229 | Sentry | Rastreamento de erros e performance. Industry standard error tracking. | 🟢 ATIVA | Apache 2.0 |
+| 230 | Highlight.io | Replay, logs e erros para frontend/backend. Session replay. | 🟡 ATENÇÃO | ? |
+| 231 | OpenReplay | Replay self-hosted de sessão de usuário. Menor comunidade que PostHog. | 🟡 ATENÇÃO | ? |
 
 ---
 
 ## 13. Produtividade, Colaboração, CRM, Suporte e Publicação
 
-> **Aviso de coesão**: Esta categoria mistura scheduling (Cal.com), messaging (Mattermost, Zulip), CRM (Twenty, Mautic), notes (Joplin, Logseq), file storage (Nextcloud, Immich) e social media (Postiz, Mixpost). Sub-categorias recomendadas.
+> ⚠️ Mistura scheduling, messaging, CRM, notes, file storage e social media. Sub-categorias recomendadas.
 
-| # | Ferramenta | Viabilidade | Última Atualização | Licença | Coesão | Observação |
-|---|-----------|-------------|-------------------|---------|--------|------------|
-| 232 | Cal.com | 🟢 ALTA | Ativo | MIT | ✅ Boa | Cal.diy para self-hosting. |
-| 233 | Documenso | 🟡 ATENÇÃO | Info limitada | ? | ⚠️ Overlap | DocuSign alternative. Baixa visibilidade. |
-| 234 | Plane | 🟡 ATENÇÃO | Info limitada | ? | ⚠️ Overlap | Project management. Menos ativo. |
-| 235 | Mattermost | 🟢 ALTA | Ativo | MIT | ✅ Boa | Slack alternative. Enterprise messaging. |
-| 236 | Zulip | 🟢 ALTA | Ativo | Apache 2.0 | ✅ Boa | Threaded messaging. |
-| 237 | Rocket.Chat | 🟢 ALTA | Ativo | MIT | ✅ Boa | Slack/Teams alternative. |
-| 238 | Chatwoot | 🟢 ALTA | Ativo | MIT | ✅ Boa | WhatsApp/CRM platform. |
-| 239 | Twenty | 🟡 ATENÇÃO | Ativo | MIT | ✅ Boa | CRM moderno open source. Menor/mais novo. |
-| 240 | Mautic | 🟡 ATENÇÃO | Ativo | Apache 2.0 | ✅ Boa | Email marketing/CRM. |
-| 241 | Postiz | 🟡 ATENÇÃO | Info limitada | ? | ⚠️ Overlap | Social media scheduling. Baixa visibilidade. |
-| 242 | Mixpost | 🔴 REMOVER | Muito baixa atividade | ? | 🔴 Não viável | Provavelmente dead. |
-| 243 | AppFlowy | 🟡 ATENÇÃO | Ativo | MIT | ✅ Boa | Notion alternative. |
-| 244 | AFFiNE | 🟡 ATENÇÃO | Ativo | Dual-license (MIT + source-available backend) | ✅ Boa | Workspace local-first. Licença mista. |
-| 245 | Logseq | 🟢 ALTA | Ativo | MIT | ✅ Boa | Outliner/knowledge base local-first. |
-| 246 | Joplin | 🟢 ALTA | Ativo | MIT | ✅ Boa | Evernote alternative. Markdown sync. |
-| 247 | Memos | 🟡 ATENÇÃO | Ativo | MIT | ✅ Boa | Self-hosted micro-notes. Nicho. |
-| 248 | Outline | 🟡 ATENÇÃO | Ativo | MIT | ✅ Boa | Wiki/documentação para equipes. |
-| 249 | BookStack | 🟢 ALTA | Ativo | MIT | ✅ Boa | Wiki simples e estruturada. |
-| 250 | Wiki.js | 🟡 ATENÇÃO | Ativo | MIT | ✅ Boa | Wiki moderna com múltiplos backends. |
-| 251 | Immich | 🟢 ALTA | Ativo | MIT | ✅ Boa | Google Photos alternative. Self-hosted. |
-| 252 | Nextcloud | 🟢 ALTA | Ativo | AGPLv3 | ✅ Boa | OwnCloud fork. File sync + productivity suite. |
+| # | Ferramenta | Resumo | Status | Licença |
+|---|-----------|--------|--------|---------|
+| 232 | Cal.com | Agendamento open source. MIT. Cal.diy para self-hosting. | 🟢 ATIVA | MIT |
+| 233 | Documenso | Plataforma open-source de assinatura de documentos. Self-hosting. | 🟡 ATENÇÃO | ? |
+| 234 | Plane | Alternativa open-source a Jira/Linear/ClickUp para tarefas e sprints. | 🟡 ATENÇÃO | ? |
+| 235 | Mattermost | Chat corporativo self-hosted, alternativa ao Slack. Team Edition open source/MIT. | 🟢 ATIVA | MIT |
+| 236 | Zulip | Chat organizado por tópicos/streams. Apache 2.0. | 🟢 ATIVA | Apache 2.0 |
+| 237 | Rocket.Chat | Chat self-hosted com integrações. Alternativa ao Slack/Teams. | 🟢 ATIVA | MIT |
+| 238 | Chatwoot | Atendimento, inbox, canais e CRM leve para suporte ao cliente. | 🟢 ATIVA | MIT |
+| 239 | Twenty | CRM moderno open source voltado a times técnicos. Salesforce alternative. | 🟡 ATENÇÃO | MIT |
+| 240 | Mautic | Automação de marketing e campanhas de email. Apache 2.0. | 🟡 ATENÇÃO | Apache 2.0 |
+| 241 | Postiz | Agendamento/publicação em redes sociais. Baixa visibilidade. | 🟡 ATENÇÃO | ? |
+| 242 | Mixpost | ⬜ REMOVIDO. Alternativa self-hosted para social media, mas provavelmente sem manutenção. | ⬜ DEAD | ? |
+| 243 | AppFlowy | Alternativa open-source ao Notion. Workspace com docs e tasks. | 🟡 ATENÇÃO | MIT |
+| 244 | AFFiNE | Workspace local-first para docs, canvas e notas com AI. Dual-license (MIT + source-available backend). | 🟡 ATENÇÃO | Dual-license |
+| 245 | Logseq | Notas em grafo/outliner local-first. Second brain tool. | 🟢 ATIVA | MIT |
+| 246 | Joplin | Notas markdown sincronizáveis. Evernote alternative. MIT license. | 🟢 ATIVA | MIT |
+| 247 | Memos | Micro-notes self-hosted, estilo microblog pessoal. Markdown-native. | 🟡 ATENÇÃO | MIT |
+| 248 | Outline | Wiki/documentação para equipes. Open source. | 🟡 ATENÇÃO | MIT |
+| 249 | BookStack | Wiki simples e estruturada. MIT license. Estável. | 🟢 ATIVA | MIT |
+| 250 | Wiki.js | Wiki moderna com múltiplos backends (Markdown, Git). Node.js. | 🟡 ATENÇÃO | MIT |
+| 251 | Immich | Backup e gestão self-hosted de fotos e vídeos. Alternativa ao Google Photos. | 🟢 ATIVA | MIT |
+| 252 | Nextcloud | Arquivos, calendário, contatos e apps self-hosted. OwnCloud fork. AGPLv3. | 🟢 ATIVA | AGPLv3 |
 
 ---
 
 ## 14. Infra, Deploy, Self-Hosting e DevOps
 
-> **Aviso de coesão**: Boa coesão. Sub-grupos claros: PaaS (Coolify, Dokploy, CapRover, Dokku), container mgmt (Portainer), reverse proxy (Traefik, Caddy, Nginx), storage (MinIO), secrets (Vaultwarden), IAM (Keycloak, Zitadel).
+> Boa coesão. Sub-grupos: PaaS (Coolify, Dokploy, CapRover, Dokku), container mgmt (Portainer), proxy (Traefik, Caddy, Nginx), storage (MinIO), secrets (Vaultwarden), IAM (Keycloak, Zitadel).
 
-| # | Ferramenta | Viabilidade | Última Atualização | Licença | Coesão | Observação |
-|---|-----------|-------------|-------------------|---------|--------|------------|
-| 253 | Coolify | 🟢 ALTA | Ativo | MIT | ✅ Boa | PaaS self-hosted. Docker-based deploy. |
-| 254 | Dokploy | 🟢 ALTA | Ativo | MIT | ✅ Boa | Modern PaaS alternative. |
-| 255 | CapRover | 🟡 ATENÇÃO | Baixa atividade | MIT | ⚠️ Overlap | Docker-based PaaS. Menos ativo que Coolify/Dokploy. |
-| 256 | Dokku | 🟢 ALTA | Ativo | MIT | ✅ Boa | Heroku-like PaaS. Muito maduro. |
-| 257 | Portainer CE | 🟢 ALTA | Ativo | MIT | ✅ Boa | Docker/K8s management UI. |
-| 258 | Traefik | 🟢 ALTA | Ativo | MIT | ✅ Essencial | Reverse proxy/load balancer. |
-| 259 | Caddy | 🟢 ALTA | Ativo | MIT | ✅ Boa | HTTPS automático. Config simples. |
-| 260 | Nginx Proxy Manager | 🟢 ALTA | Ativo | MIT | ✅ Boa | GUI para proxy reverso e SSL. |
-| 261 | MinIO | 🟢 ALTA | Ativo | AGPLv3 | ✅ Boa | S3-compatible object storage. |
-| 262 | Vaultwarden | 🟢 ALTA | Ativo | MIT | ✅ Boa | Bitwarden-compatible password manager. |
-| 263 | Keycloak | 🟢 ALTA | Ativo | Apache 2.0 | ✅ Essencial | CNCF. SSO, OAuth2, OIDC, SAML. |
-| 264 | Zitadel | 🟢 ALTA | Ativo | MIT | ✅ Boa | Ory-backed IAM. Modern alternative. |
+| # | Ferramenta | Resumo | Status | Licença |
+|---|-----------|--------|--------|---------|
+| 253 | Coolify | PaaS self-hosted para deploy de apps, bancos e serviços em servidor próprio. Docker-based. | 🟢 ATIVA | MIT |
+| 254 | Dokploy | Alternativa moderna para deploy self-hosted. Docker-based PaaS. | 🟢 ATIVA | MIT |
+| 255 | CapRover | PaaS simples sobre Docker. Menos ativo que Coolify/Dokploy. | 🟡 ATENÇÃO | MIT |
+| 256 | Dokku | "Herói caseiro" via Git/Docker. PaaS minimalista e maduro. | 🟢 ATIVA | MIT |
+| 257 | Portainer CE | UI para gerenciar Docker/Swarm/Kubernetes. MIT license. | 🟢 ATIVA | MIT |
+| 258 | Traefik | Proxy, ingress e certificados automáticos. Reverse proxy/load balancer. | 🟢 ATIVA | MIT |
+| 259 | Caddy | Web server/proxy com HTTPS automático e config simples. | 🟢 ATIVA | MIT |
+| 260 | Nginx Proxy Manager | Interface para proxy reverso e SSL. GUI para Nginx. | 🟢 ATIVA | MIT |
+| 261 | MinIO | Object storage S3-compatible self-hosted. AGPLv3. | 🟢 ATIVA | AGPLv3 |
+| 262 | Vaultwarden | Servidor compatível com Bitwarden para gerenciamento de senhas. MIT license. | 🟢 ATIVA | MIT |
+| 263 | Keycloak | SSO, OAuth2, OIDC, SAML e gestão de identidade. CNCF. Industry standard IAM. | 🟢 ATIVA | Apache 2.0 |
+| 264 | Zitadel | Alternativa moderna para identidade e autenticação. Ory-backed. MIT license. | 🟢 ATIVA | MIT |
 
 ---
 
 ## 15. Segurança, Auditoria e Hardening
 
-> **Aviso de coesão**: Excelente coesão. Todas as 12 ferramentas são de segurança. Sub-grupos claros.
+> Excelente coesão. Todas as 12 ferramentas são de segurança. Sub-grupos: vulnerability scanning (Trivy, Grype, Syft, Nuclei), secrets detection (Gitleaks, TruffleHog), web security (ZAP), network security (Suricata, Wazuh), runtime security (Falco), policy enforcement (OPA, Kyverno).
 
-| # | Ferramenta | Viabilidade | Última Atualização | Licença | Coesão | Observação |
-|---|-----------|-------------|-------------------|---------|--------|------------|
-| 265 | Trivy | 🟢 ALTA | Ativo | Apache 2.0 | ✅ Essencial | CNCF. Container vulnerability scanner. |
-| 266 | Grype | 🟢 ALTA | Ativo | Apache 2.0 | ✅ Boa | Container image vulnerability scanner. |
-| 267 | Syft | 🟢 ALTA | Ativo | Apache 2.0 | ✅ Boa | Container image SBOM generator. |
-| 268 | Gitleaks | 🟢 ALTA | Ativo | MIT | ✅ Boa | Secrets detection in Git repos. |
-| 269 | TruffleHog | 🟢 ALTA | Ativo | MIT | ✅ Boa | Secrets detection. |
-| 270 | OWASP ZAP | 🟢 ALTA | Ativo | Apache 2.0 | ✅ Essencial | DAST web security scanner. |
-| 271 | Nuclei | 🟢 ALTA | Ativo | MIT | ✅ Boa | Fast vulnerability scanner. |
-| 272 | Wazuh | 🟢 ALTA | Ativo | GPL v2 | ✅ Essencial | Open-source XDR/SIEM. |
-| 273 | Suricata | 🟢 ALTA | Ativo | GPL v2 | ✅ Essencial | Network IDS/IPS. |
-| 274 | Falco | 🟢 ALTA | Ativo | Apache 2.0 | ✅ Essencial | CNCF. Runtime security/behavior monitoring. |
-| 275 | Open Policy Agent | 🟢 ALTA | Ativo | Apache 2.0 | ✅ Essencial | CNCF. Policy-as-code. Industry standard. |
-| 276 | Kyverno | 🟢 ALTA | Ativo | Apache 2.0 | ✅ Essencial | Kubernetes policy engine. |
-
----
-
-## 🔴 Ferramentas a Remover do Catálogo
-
-| # | Ferramenta | Motivo | Categoria Original |
-|---|-----------|--------|-------------------|
-| 5 | AutoGen | Superseded by MAF 1.0 | Agent frameworks |
-| 6 | Semantic Kernel | Superseded by MAF 1.0 | Agent frameworks |
-| 13 | AutoGPT | Abandoned | Agent frameworks |
-| 14 | BabyAGI | Inactive | Agent frameworks |
-| 18 | OpenAgents | No evidence of maintenance | Agent frameworks |
-| 26 | Roo Code | 4 stars, tiny fork | Coding agents |
-| 29 | Devika | 1 star, experimental | Coding agents |
-| 27 | Tabby | GitHub "Archived" badge | Coding agents |
-| 22 | OpenHands SDK | Duplicate of OpenHands | Coding agents |
-| 27 | Tabby | GitHub "Archived" badge | Coding agents |
-| 29 | Devika | 1 star, experimental | Coding agents |
-| 68 | MCPJam Inspector | Less prominent than official | MCP |
-| 69 | AutoMCP | No evidence | MCP |
-| 71 | MCP-SandboxScan | Academic/research only | MCP security |
-| 72 | AgentTrust | Niche, part of CAMEL-AI | MCP security |
-| 73 | MCPSHIELD | Less prominent than mcp-scan | MCP security |
-| 74 | MCP Pitfall Lab | Likely academic | MCP benchmark |
-| 83 | EasyOCR | Maintenance inactive | OCR |
-| 126 | YaCy | Low activity | Search |
-| 130 | AUTOMATIC1111 | Static since Feb 2025 | Image |
-| 131 | Forge | Derivative, stalled | Image |
-| 133 | Fooocus | LTS only | Image |
-| 161 | Bark | Abandoned since 2023 | TTS |
-| 164 | Demucs | Archived by Meta Jan 2025 | Audio |
-| 173 | TGI | Maintenance mode since Dec 2025 | LLM serving |
-| 177 | GPT4All | Low activity since Feb 2025 | Local LLM |
-| 180 | Sentence Transformers | Wrong category (embeddings) | LLM |
-| 179 | Transformers | Wrong category (framework) | LLM |
-| 178 | OpenRouter | Commercial, not OSS | LLM gateway |
-| 175 | LiteLLM | Wrong category (gateway) | Local LLM |
-| 176 | Jan | Client, not engine | Local LLM |
-| 191 | Flowise | **ARCHIVED** Aug 2026 | Workflow |
-| 194 | Typebot | Fair Source + HIGH CVE | Workflow |
-| 242 | Mixpost | Likely dead | Productivity |
+| # | Ferramenta | Resumo | Status | Licença |
+|---|-----------|--------|--------|---------|
+| 265 | Trivy | Scanner de containers, IaC, deps e secrets. CNCF. Industry standard. | 🟢 ATIVA | Apache 2.0 |
+| 266 | Grype | Scanner de CVEs em imagens e SBOMs. Apache 2.0. | 🟢 ATIVA | Apache 2.0 |
+| 267 | Syft | Gera SBOM (Software Bill of Materials) de imagens/projetos. Apache 2.0. | 🟢 ATIVA | Apache 2.0 |
+| 268 | Gitleaks | Detecta segredos (API keys, tokens) em repositórios Git. MIT license. | 🟢 ATIVA | MIT |
+| 269 | TruffleHog | Busca secrets em repositórios com validação de comprometimento. MIT license. | 🟢 ATIVA | MIT |
+| 270 | OWASP ZAP | Scanner DAST para aplicações web. OWASP. Industry standard para segurança de apps. | 🟢 ATIVA | Apache 2.0 |
+| 271 | Nuclei | Scanner baseado em templates para vulnerabilidades. MIT license. Rápido. | 🟢 ATIVA | MIT |
+| 272 | Wazuh | Monitoramento de segurança, logs e compliance (SIEM/XDR). GPL v2. | 🟢 ATIVA | GPL v2 |
+| 273 | Suricata | Detecção e prevenção de intrusão de rede (IDS/IPS). GPL v2. | 🟢 ATIVA | GPL v2 |
+| 274 | Falco | Detecção de comportamento suspeito em containers/K8s. CNCF. Apache 2.0. | 🟢 ATIVA | Apache 2.0 |
+| 275 | Open Policy Agent | Regras de autorização/política para infra e apps. Policy-as-code. CNCF. Industry standard. | 🟢 ATIVA | Apache 2.0 |
+| 276 | Kyverno | Policies Kubernetes declarativas. Apache 2.0. | 🟢 ATIVA | Apache 2.0 |
 
 ---
 
-## 🟡 Ferramentas com Ressalva (Manter com Aviso)
+## 📋 Matriz de Decisão
 
-| # | Ferramenta | Ressalva |
-|---|-----------|----------|
-| 3 | LlamaIndex | Mais data indexing que orquestração |
-| 7 | Agno | Framework menor, menos visibilidade |
-| 15 | SuperAGI | Comunidade moderada |
-| 17 | Langroid | Nicho |
-| 28 | Plandex | Emergente |
-| 30 | Goose | Bom mas diferente do padrão coding agent |
-| 32-35 | Repomix/gitingest/Graphify | Utilities, não coding agents |
-| 49-62 | modelcontextprotocol/servers refs | São reference servers dentro do mesmo repo |
-| 64-66 | Smithery/MCP.so/Glama | Registries, não infraestrutura crítica |
-| 71 | MCP-SandboxScan | Acadêmico |
-| 86 | Khoj | Cloud deprecated, self-hosted only |
-| 89 | Zep | Enterprise-focused |
-| 97 | Promptfoo | Adquirido por OpenAI |
-| 100 | Helicone | Adquirido por Mintlify |
-| 109-111 | Meilisearch/Typesense/Vespa | Keyword search, não vetor puro |
-| 112 | Neo4j | Graph DB, não vetor |
-| 120 | Apache Nutch | Hadoop-based, enterprise |
-| 129 | ComfyUI extensions (135-138) | Extensions, não standalone |
-| 140 | Open-Sora | Menos proeminente |
-| 154-155 | WhisperX/faster-whisper | Overlap |
-| 158 | Coqui TTS | Fork, ecossistema fragmentado |
-| 159 | OpenVoice | Low commit activity |
-| 167 | LMMS | Similar a Ardour |
-| 174 | LocalAI | Platform wrapping multiple engines |
-| 181 | n8n | Fair-code, não OSI OSS |
-| 202 | Directus | MSCL license |
-| 203 | Strapi | Source-available |
-| 207 | PocketBase | PRs disabled, pre-v1.0 |
-| 214-215 | shadcn/Radix | UI primitives, não app builders |
-| 218-221 | Web analytics | Diferente de infra observability |
-| 210-212 | Medusa/Vendure/Saleor | E-commerce |
-
----
-
-## 📋 Matriz de Decisão Rápida
-
-Para cada ferramenta considerar estas colunas ao decidir se instalar/testar:
-
-| Coluna | Valores |
-|--------|---------|
-| **Viabilidade** | 🟢 Alta / 🟡 Atenção / 🔴 Remover |
+| Coluna | Opções |
+|--------|--------|
+| **Status** | 🟢 ATIVA / 🟡 ATENÇÃO / ⬜ REMOVIDA |
 | **Licença** | OSI (MIT/Apache/GPL) / Fair-code / Source-available / Proprietary |
 | **Self-host** | ✅ Sim / ⚠️ Parcial / ❌ Cloud-only |
 | **MCP** | ✅ Sim / ⚠️ Parcial / ❌ Não |
 | **dev-Brain fit** | ✅ Alta / ⚠️ Média / ❌ Baixa |
-| **Risco segurança** | 🔴 Alto / 🟡 Médio / 🟢 Baixo |
-| **Prioridade teste** | P1 (essencial) / P2 (alto) / P3 (médio) / P4 (baixo) |
+| **Prioridade** | P1 (essencial) / P2 (alto) / P3 (médio) / P4 (baixo) |
 
 ### Prioridades recomendadas para dev-Brain:
 
-**P1 — Essencial**: Ollama, llama.cpp, Qdrant, Chroma, pgvector, LangGraph, CrewAI, OpenHands, Aider, Cline, Continue, Docling, Marker, RAGFlow, LightRAG, GraphRAG, Langfuse, Promptfoo, n8n, Playwright, FFmpeg, Whisper.cpp, Trivy, Semgrep, Gitleaks, Portainer, Coolify, Grafana, PostHog
+**P1 — Essencial**: Ollama, llama.cpp, Qdrant, Chroma, pgvector, LangGraph, CrewAI, OpenHands, Aider, Cline, Continue, Docling, Marker, RAGFlow, LightRAG, GraphRAG, Langfuse, n8n, Activepieces, Windmill, Playwright, FFmpeg, whisper.cpp, Trivy, Semgrep, Gitleaks, Portainer, Coolify, Grafana, PostHog
 
-**P2 — Alto**: Mastra, OpenAI Agents SDK, vLLM, SGLang, LocalAI, Haystack, AnythingLLM, Mem0, Letta, Crawl4AI, Firecrawl, browser-use, ComfyUI, InvokeAI, InvokeAI, Langflow, Dify, Activepieces, Windmill, Trigger.dev, Temporal, Airflow, Supabase, Directus, Penpot, Mattermost, Zulip, Nextcloud, Immich
+**P2 — Alto**: Mastra, OpenAI Agents SDK, vLLM, SGLang, LocalAI, Haystack, AnythingLLM, Mem0, Letta, Crawl4AI, Firecrawl, browser-use, ComfyUI, InvokeAI, Langflow, Dify, Trigger.dev, Temporal, Kestra, Airflow, Supabase, Penpot, Mattermost, Zulip, Nextcloud, Immich
 
-**P3 — Médio**: Agno, PydanticAI, smolagents, CAMEL-AI, DSPy, MCP tools/security, WhisperX, Amphion, Piper, mcp-scan, AnythingLLM, Memos, AppFlowy, Logseq, Joplin, BookStack
+**P3 — Médio**: Agno, PydanticAI, smolagents, CAMEL-AI, DSPy, MCP tools, WhisperX, Amphion, Piper, mcp-scan, AnythingLLM, Memos, AppFlowy, Logseq, Joplin, BookStack, Forge, Stable Diffusion WebUI
 
-**P4 — Baixo**: Ferramentas nicho, extensions, ou com sobreposição significativa com itens P1-P3
-
----
-
-## 📌 Notas sobre Licença e Modelo de Negócio
-
-### Open source puro (OSI-approved):
-MIT, Apache 2.0, GPL v2/v3, BSD, MPL 2.0
-
-### Fair-code / Source-available (não OSI):
-- **n8n**: Sustainable Use License (fair-code)
-- **Typebot**: Functional Source License
-- **Directus**: MSCL (source-available)
-- **Strapi**: Source-available
-- **Medusa**: MIT (real OSS, mas núcleo comercial opcional)
-- **AFFiNE**: Dual-license MIT + source-available backend
-
-### Adquiridas/Comerciais:
-- **Promptfoo** → OpenAI (ainda OSS)
-- **Helicone** → Mintlify (gateway beta)
-- **Flowise** → Wound down/dead
-- **OpenRouter** → Comercial puro
-- **Cal.com** → Produto principal privado, community = Cal.diy
-
-### Mantenção especial:
-- **AutoGen/Semantic Kernel**: Substituídos por MAF 1.0 (2026)
-- **TGI**: Maintenance mode (HF recomenda vLLM/SGLang)
-- **EasyOCR**: Maintenance inactive
-- **Bark/Demucs**: Abandoned/archived
-- **Flowise**: Archived Aug 2026
-- **GPT4All**: Low activity since Feb 2025
-- **AUTOMATIC1111/Forge/Fooocus**: Stalled/deprecated
-- **Tabby**: GitHub "Archived" badge
-- **PocketBase**: PRs disabled due to LLM spam
+**P4 — Baixo**: Ferramentas nicho, extensions, ou com sobreposição significativa com P1-P3
 
 ---
 
-## 🔗 Ligações com Outros Arquivos do dev-Brain
+## ⬜ Ferramentas Removidas (Deprecadas/Abandonadas)
 
-- [[_toolbox]] — Skills/agents/plugins disponíveis para automação
-- [[know/opensource-tools.md]] — Catálogo básico de ferramentas OSS
-- [[routing]] — Qual brain consultar por projeto
-- [[Home]] — Mapa principal do dev-Brain
-- [[00-index]] — Inventário completo do vault
+| # | Ferramenta | Motivo da Remoção |
+|---|-----------|-------------------|
+| 5 | AutoGen | Maintenance mode. MAF 1.0 é o successor oficial. |
+| 6 | Semantic Kernel | Maintenance mode. MAF 1.0 é o successor oficial. |
+| 13 | AutoGPT | Abandoned. Comunidade migrou para AutoGen/MAF. |
+| 14 | BabyAGI | Inativo. Não há manutenção. |
+| 18 | OpenAgents | Sem evidência de manutenção. |
+| 25 | Roo Code | 4 stars. Fork do Cline, não viável. |
+| 26 | Tabby | GitHub "Archived" badge. |
+| 28 | Devika | 1 star. Explicitamente experimental. |
+| 68 | MCPJam Inspector | Menos proeminente que MCP Inspector oficial. |
+| 69 | AutoMCP | Sem evidência de manutenção. |
+| 71 | MCP-SandboxScan | Acadêmico (arXiv), não produção. |
+| 72 | AgentTrust | Nicho, parte do CAMEL-AI. |
+| 73 | MCPSHIELD | Menos proeminente que mcp-scan. |
+| 74 | MCP Pitfall Lab | Provavelmente acadêmico. |
+| 83 | EasyOCR | Maintenance inactive (Snyk flag). |
+| 100 | Helicone | Adquirido por Mintlify (Apr 2025). |
+| 126 | YaCy | 3.3k stars, commits esparsos. |
+| 130 | AUTOMATIC1111 | Último release Feb 2025. Sem Flux. Legado. |
+| 133 | Fooocus | LTS bugfixes only desde 2023. |
+| 161 | Bark | Abandonado desde 2023. Suno pivotou. |
+| 164 | Demucs | Arquivado por Meta Jan 2025. |
+| 173 | TGI | Maintenance mode desde Dec 2025. HF recomenda vLLM/SGLang. |
+| 177 | GPT4All | Último release Feb 2025. Nomic focus shifted. |
+| 178 | OpenRouter | Comercial, não open source. |
+| 191 | Flowise | **ARCHIVED** Aug 2026. Code freeze Jul 29, EOL Aug 31. |
+| 242 | Mixpost | Provavelmente dead. |
 
 ---
 
-> **Última validação**: 2026-09-15 via pesquisa de mercado paralela
+## ⚠️ Ferramentas com Licença Não-OSI
+
+| # | Ferramenta | Licença | Tipo | Observação |
+|---|-----------|---------|------|------------|
+| 181 | n8n | Sustainable Use License | Fair-code | Não OSI. Pode usar, mas não "open source" puro. |
+| 194 | Typebot | Functional Source License | Fair Source | Não OSI. CVE-2025-65098 HIGH. |
+| 202 | Directus | MSCL | Source-available | Não OSI. |
+| 203 | Strapi | Source-available | Source-available | Não OSI. |
+| 244 | AFFiNE | Dual-license | MIT + source-available | Backend é source-available. |
+| 130 | AUTOMATIC1111 | AGPL-3.0 | OSI | É OSS mas legada. |
+| 115 | Firecrawl | AGPL-3.0 | OSI | É OSS mas self-hosted requer AGPL compliance. |
+
+---
+
+> **Última validação**: 2026-09-15
+> **Fonte**: 5 agentes de pesquisa paralelos, websearch por ferramenta, verificação de repositórios GitHub
 > **Próxima revisão recomendada**: 2026-12-15 (trimestral)
-> **Fonte**: 5 agentes de pesquisa paralelos, websearch por ferramenta
-> **Cobertura**: 276 ferramentas, 15 categorias, ~90% validadas
