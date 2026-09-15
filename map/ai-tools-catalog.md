@@ -431,7 +431,6 @@ tools_reviewed: true
 |---|-----------|-------------------|----------------------|
 | 5 | AutoGen | Maintenance mode desde 2025. | Microsoft Agent Framework (MAF) 1.0 |
 | 6 | Semantic Kernel | Maintenance mode desde 2025. | Microsoft Agent Framework (MAF) 1.0 |
-| 18 | OpenAgents | Sem evidência de manutenção. | — |
 | 25 | Roo Code | Arquivado Mai 2026. | ZooCode (fork comunidade) ou Cline |
 | 26 | Tabby | GitHub "Archived" badge. | Continue.dev, Cline |
 | 28 | Devika | 1 star, experimental. | — |
