@@ -1,21 +1,27 @@
 ---
 pm-task: true
-projectId: "3lr4d144mu1rhrgp"
+projectId: 3lr4d144mu1rhrgp
 parentId:
-id: "fase-0-preparacao"
-title: "Fase 0 — Preparação"
-type: "task"
-status: "backlog"
-priority: "high"
-start: "2026-09-15"
+id: fase-0-preparacao
+title: Fase 0 — Preparação
+type: task
+status: backlog
+priority: high
+start: 2026-09-15
 due: ""
 progress: 0
-assignees: ["[[pedro cezar]]"]
+assignees:
+  - "[[pedro cezar]]"
 tags: []
-subtaskIds: ["t0101mu2v0201", "t0102mu2v0202", "t0103mu2v0203", "t0104mu2v0204", "t0105mu2v0205"]
+subtaskIds:
+  - t0101mu2v0201
+  - t0102mu2v0202
+  - t0103mu2v0203
+  - t0104mu2v0204
+  - t0105mu2v0205
 dependencies: []
-createdAt: "2026-09-15T00:00:00.000Z"
-updatedAt: "2026-09-15T16:27:20.731Z"
+createdAt: 2026-09-15T00:00:00.000Z
+updatedAt: 2026-09-15T16:50:55.508Z
 ---
 
 # Fase 0 — Preparação
