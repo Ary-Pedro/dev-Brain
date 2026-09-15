@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-3-implementacao"
 id: "t0132mu2v0232"
-title: "fase-3-implementacao — 3C.2 Rate limiting — throttling + bloqueio de IP"
+title: "3C.2 — Limite de requisições"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-3-implementacao — 3C.2
+# 3C.2 — Limite de requisições
 
-Rate limiting — throttling + bloqueio de IP
+Subtask do projeto TCC — Engenharia Criptográfica

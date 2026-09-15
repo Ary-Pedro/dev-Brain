@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-1-fundamentacao"
 id: "t0107mu2v0207"
-title: "fase-1-fundamentacao — 1.2 Security by Design — filosofia + 3 exemplos do projeto"
+title: "1.2 — Segurança desde o design"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-1-fundamentacao — 1.2
+# 1.2 — Segurança desde o design
 
-Security by Design — filosofia + 3 exemplos do projeto
+Subtask do projeto TCC — Engenharia Criptográfica

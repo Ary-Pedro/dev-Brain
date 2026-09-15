@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-3-implementacao"
 id: "t0134mu2v0234"
-title: "fase-3-implementacao — 3C.4 HTTPS obrigatório — TLS + HSTS + redirect"
+title: "3C.4 — Certificado HTTPS"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-3-implementacao — 3C.4
+# 3C.4 — Certificado HTTPS
 
-HTTPS obrigatório — TLS + HSTS + redirect
+Subtask do projeto TCC — Engenharia Criptográfica

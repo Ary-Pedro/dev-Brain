@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-1-fundamentacao"
 id: "t0112mu2v0212"
-title: "fase-1-fundamentacao — 1.7 Estado da arte — 5-10 TCCs relacionados + inovação"
+title: "1.7 — Estado da arte"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-1-fundamentacao — 1.7
+# 1.7 — Estado da arte
 
-Estado da arte — 5-10 TCCs relacionados + inovação
+Subtask do projeto TCC — Engenharia Criptográfica

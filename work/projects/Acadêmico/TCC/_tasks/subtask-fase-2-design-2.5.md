@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-2-design"
 id: "t0117mu2v0217"
-title: "fase-2-design — 2.5 Design de UX/UI — wireframes validados com usuários"
+title: "2.5 — Design de interface"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-2-design — 2.5
+# 2.5 — Design de interface
 
-Design de UX/UI — wireframes validados com usuários
+Subtask do projeto TCC — Engenharia Criptográfica

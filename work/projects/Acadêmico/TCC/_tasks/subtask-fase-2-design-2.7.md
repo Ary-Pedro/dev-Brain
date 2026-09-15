@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-2-design"
 id: "t0119mu2v0219"
-title: "fase-2-design — 2.7 Definição de APIs — endpoints, parâmetros, respostas, roles"
+title: "2.7 — Contratos de API"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-2-design — 2.7
+# 2.7 — Contratos de API
 
-Definição de APIs — endpoints, parâmetros, respostas, roles
+Subtask do projeto TCC — Engenharia Criptográfica

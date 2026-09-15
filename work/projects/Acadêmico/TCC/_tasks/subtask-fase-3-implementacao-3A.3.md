@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-3-implementacao"
 id: "t0122mu2v0222"
-title: "fase-3-implementacao — 3A.3 Autenticação — bcrypt + JWT + refresh tokens + todos cenários"
+title: "3A.3 — Sistema de login e tokens"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-3-implementacao — 3A.3
+# 3A.3 — Sistema de login e tokens
 
-Autenticação — bcrypt + JWT + refresh tokens + todos cenários
+Subtask do projeto TCC — Engenharia Criptográfica

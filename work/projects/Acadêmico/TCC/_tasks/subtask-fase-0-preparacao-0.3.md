@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-0-preparacao"
 id: "t0103mu2v0203"
-title: "fase-0-preparacao — 0.3 Priorização do MVP — essencial vs. legal"
+title: "0.3 — Funcionalidades do MVP"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-0-preparacao — 0.3
+# 0.3 — Funcionalidades do MVP
 
-Priorização do MVP — essencial vs. legal
+Subtask do projeto TCC — Engenharia Criptográfica

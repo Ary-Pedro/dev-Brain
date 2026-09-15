@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-3-implementacao"
 id: "t0135mu2v0235"
-title: "fase-3-implementacao — 3C.5 Testes de penetração — OWASP ZAP + correção"
+title: "3C.5 — Testes de invasão"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-3-implementacao — 3C.5
+# 3C.5 — Testes de invasão
 
-Testes de penetração — OWASP ZAP + correção
+Subtask do projeto TCC — Engenharia Criptográfica

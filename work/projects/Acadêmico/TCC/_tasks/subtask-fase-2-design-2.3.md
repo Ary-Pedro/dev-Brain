@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-2-design"
 id: "t0115mu2v0215"
-title: "fase-2-design — 2.3 Protocolos de segurança — TLS, HSTS, CSP, CORS, rate limiting"
+title: "2.3 — Protocolos de segurança web"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-2-design — 2.3
+# 2.3 — Protocolos de segurança web
 
-Protocolos de segurança — TLS, HSTS, CSP, CORS, rate limiting
+Subtask do projeto TCC — Engenharia Criptográfica

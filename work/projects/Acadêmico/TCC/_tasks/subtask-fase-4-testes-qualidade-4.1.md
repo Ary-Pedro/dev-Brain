@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-4-testes-qualidade"
 id: "t0136mu2v0236"
-title: "fase-4-testes-qualidade — 4.1 Testes unitários — backend + frontend + cobertura > 80%"
+title: "4.1 — Testes unitários"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-4-testes-qualidade — 4.1
+# 4.1 — Testes unitários
 
-Testes unitários — backend + frontend + cobertura > 80%
+Subtask do projeto TCC — Engenharia Criptográfica

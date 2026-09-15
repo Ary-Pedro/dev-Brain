@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-4-testes-qualidade"
 id: "t0141mu2v0241"
-title: "fase-4-testes-qualidade — 4.6 Code review — código legível + funções pequenas + sem duplicação"
+title: "4.6 — Revisão de código"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-4-testes-qualidade — 4.6
+# 4.6 — Revisão de código
 
-Code review — código legível + funções pequenas + sem duplicação
+Subtask do projeto TCC — Engenharia Criptográfica

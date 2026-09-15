@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-3-implementacao"
 id: "t0125mu2v0225"
-title: "fase-3-implementacao — 3A.6 Criptografia de dados — dados sensíveis encryptados em repouso"
+title: "3A.6 — Dados sensíveis criptografados"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-3-implementacao — 3A.6
+# 3A.6 — Dados sensíveis criptografados
 
-Criptografia de dados — dados sensíveis encryptados em repouso
+Subtask do projeto TCC — Engenharia Criptográfica

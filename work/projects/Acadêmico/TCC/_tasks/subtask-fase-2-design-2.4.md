@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-2-design"
 id: "t0116mu2v0216"
-title: "fase-2-design — 2.4 Autenticação e autorização — login, registro, roles, JWT"
+title: "2.4 — Fluxo de autenticação"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-2-design — 2.4
+# 2.4 — Fluxo de autenticação
 
-Autenticação e autorização — login, registro, roles, JWT
+Subtask do projeto TCC — Engenharia Criptográfica

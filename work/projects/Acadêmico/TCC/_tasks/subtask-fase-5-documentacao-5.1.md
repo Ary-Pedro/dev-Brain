@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-5-documentacao"
 id: "t0143mu2v0243"
-title: "fase-5-documentacao — 5.1 Introdução + fundamentação — problema + SDLC + Security by Design + DevSecOps + Shift-Left"
+title: "5.1 — Introdução e fundamentação"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-5-documentacao — 5.1
+# 5.1 — Introdução e fundamentação
 
-Introdução + fundamentação — problema + SDLC + Security by Design + DevSecOps + Shift-Left
+Subtask do projeto TCC — Engenharia Criptográfica

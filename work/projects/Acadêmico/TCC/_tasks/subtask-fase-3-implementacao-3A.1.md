@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-3-implementacao"
 id: "t0120mu2v0220"
-title: "fase-3-implementacao — 3A.1 Setup do projeto — framework + dependências + linter + headers"
+title: "3A.1 — Configuração do backend"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-3-implementacao — 3A.1
+# 3A.1 — Configuração do backend
 
-Setup do projeto — framework + dependências + linter + headers
+Subtask do projeto TCC — Engenharia Criptográfica

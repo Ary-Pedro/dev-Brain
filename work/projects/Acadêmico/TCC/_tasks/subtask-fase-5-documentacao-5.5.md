@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-5-documentacao"
 id: "t0147mu2v0247"
-title: "fase-5-documentacao — 5.5 Revisão e formatação — ABNT + referências + consistência"
+title: "5.5 — Revisão e formatação ABNT"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-5-documentacao — 5.5
+# 5.5 — Revisão e formatação ABNT
 
-Revisão e formatação — ABNT + referências + consistência
+Subtask do projeto TCC — Engenharia Criptográfica

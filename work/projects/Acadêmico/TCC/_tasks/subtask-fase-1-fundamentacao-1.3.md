@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-1-fundamentacao"
 id: "t0108mu2v0208"
-title: "fase-1-fundamentacao — 1.3 DevSecOps — evolução DevOps, quem faz o quê"
+title: "1.3 — DevSecOps"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-1-fundamentacao — 1.3
+# 1.3 — DevSecOps
 
-DevSecOps — evolução DevOps, quem faz o quê
+Subtask do projeto TCC — Engenharia Criptográfica

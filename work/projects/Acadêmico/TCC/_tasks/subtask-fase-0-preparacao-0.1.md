@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-0-preparacao"
 id: "t0101mu2v0201"
-title: "fase-0-preparacao — 0.1 Definição do problema — parágrafo sem jargão sobre o que a app resolve pro cliente"
+title: "0.1 — Problema da aplicação"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-0-preparacao — 0.1
+# 0.1 — Problema da aplicação
 
-Definição do problema — parágrafo sem jargão sobre o que a app resolve pro cliente
+Subtask do projeto TCC — Engenharia Criptográfica

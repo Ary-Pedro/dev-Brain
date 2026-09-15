@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-4-testes-qualidade"
 id: "t0138mu2v0238"
-title: "fase-4-testes-qualidade — 4.3 Testes de segurança — SAST (Semgrep) + Trivy + correção"
+title: "4.3 — Testes de segurança automatizados"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-4-testes-qualidade — 4.3
+# 4.3 — Testes de segurança automatizados
 
-Testes de segurança — SAST (Semgrep) + Trivy + correção
+Subtask do projeto TCC — Engenharia Criptográfica

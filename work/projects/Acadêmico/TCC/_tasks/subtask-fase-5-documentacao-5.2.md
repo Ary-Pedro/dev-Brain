@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-5-documentacao"
 id: "t0144mu2v0244"
-title: "fase-5-documentacao — 5.2 Metodologia + implementação — design, arquitetura, código, testes"
+title: "5.2 — Metodologia e implementação"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-5-documentacao — 5.2
+# 5.2 — Metodologia e implementação
 
-Metodologia + implementação — design, arquitetura, código, testes
+Subtask do projeto TCC — Engenharia Criptográfica

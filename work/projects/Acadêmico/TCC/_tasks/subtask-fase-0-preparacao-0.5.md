@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-0-preparacao"
 id: "t0105mu2v0205"
-title: "fase-0-preparacao — 0.5 Escolha da stack — justificativa técnica"
+title: "0.5 — Stack tecnológica"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-0-preparacao — 0.5
+# 0.5 — Stack tecnológica
 
-Escolha da stack — justificativa técnica
+Subtask do projeto TCC — Engenharia Criptográfica

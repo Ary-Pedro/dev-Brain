@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-5-documentacao"
 id: "t0145mu2v0245"
-title: "fase-5-documentacao — 5.3 Resultados + conclusão — dados objetivos + lições aprendidas + inovação"
+title: "5.3 — Resultados e conclusão"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-5-documentacao — 5.3
+# 5.3 — Resultados e conclusão
 
-Resultados + conclusão — dados objetivos + lições aprendidas + inovação
+Subtask do projeto TCC — Engenharia Criptográfica

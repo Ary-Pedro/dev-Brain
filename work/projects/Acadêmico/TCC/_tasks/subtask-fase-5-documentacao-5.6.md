@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-5-documentacao"
 id: "t0148mu2v0248"
-title: "fase-5-documentacao — 5.6 Apresentação oral — slides Problema → Solução → Resultados → Inovação"
+title: "5.6 — Apresentação oral"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-5-documentacao — 5.6
+# 5.6 — Apresentação oral
 
-Apresentação oral — slides Problema → Solução → Resultados → Inovação
+Subtask do projeto TCC — Engenharia Criptográfica

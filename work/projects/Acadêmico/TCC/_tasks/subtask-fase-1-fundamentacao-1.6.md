@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-1-fundamentacao"
 id: "t0111mu2v0211"
-title: "fase-1-fundamentacao — 1.6 UX + segurança — 5 conflitos e como resolver cada"
+title: "1.6 — Segurança e usabilidade"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-1-fundamentacao — 1.6
+# 1.6 — Segurança e usabilidade
 
-UX + segurança — 5 conflitos e como resolver cada
+Subtask do projeto TCC — Engenharia Criptográfica

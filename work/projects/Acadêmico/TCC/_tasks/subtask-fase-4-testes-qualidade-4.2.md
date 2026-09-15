@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-4-testes-qualidade"
 id: "t0137mu2v0237"
-title: "fase-4-testes-qualidade — 4.2 Testes de integração — fluxo completo login → ação → logout"
+title: "4.2 — Testes de integração"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-4-testes-qualidade — 4.2
+# 4.2 — Testes de integração
 
-Testes de integração — fluxo completo login → ação → logout
+Subtask do projeto TCC — Engenharia Criptográfica

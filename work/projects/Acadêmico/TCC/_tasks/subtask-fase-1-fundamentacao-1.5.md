@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-1-fundamentacao"
 id: "t0110mu2v0210"
-title: "fase-1-fundamentacao — 1.5 Criptografia aplicada — TLS, hash, JWT, OAuth2"
+title: "1.5 — Criptografia para web"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-1-fundamentacao — 1.5
+# 1.5 — Criptografia para web
 
-Criptografia aplicada — TLS, hash, JWT, OAuth2
+Subtask do projeto TCC — Engenharia Criptográfica

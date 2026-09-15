@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-5-documentacao"
 id: "t0146mu2v0246"
-title: "fase-5-documentacao — 5.4 Diagramas e figuras — arquitetura, fluxo de segurança, resultados"
+title: "5.4 — Diagramas e figuras"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-5-documentacao — 5.4
+# 5.4 — Diagramas e figuras
 
-Diagramas e figuras — arquitetura, fluxo de segurança, resultados
+Subtask do projeto TCC — Engenharia Criptográfica

@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-1-fundamentacao"
 id: "t0109mu2v0209"
-title: "fase-1-fundamentacao — 1.4 Shift-Left — segurança no início vs. no final"
+title: "1.4 — Shift-left"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-1-fundamentacao — 1.4
+# 1.4 — Shift-left
 
-Shift-Left — segurança no início vs. no final
+Subtask do projeto TCC — Engenharia Criptográfica

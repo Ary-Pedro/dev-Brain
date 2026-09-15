@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-4-testes-qualidade"
 id: "t0140mu2v0240"
-title: "fase-4-testes-qualidade — 4.5 Testes de UX — 3-5 pessoas sem instrução + documentar problemas"
+title: "4.5 — Testes de usabilidade"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-4-testes-qualidade — 4.5
+# 4.5 — Testes de usabilidade
 
-Testes de UX — 3-5 pessoas sem instrução + documentar problemas
+Subtask do projeto TCC — Engenharia Criptográfica

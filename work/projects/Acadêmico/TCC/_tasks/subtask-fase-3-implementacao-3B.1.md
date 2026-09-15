@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-3-implementacao"
 id: "t0126mu2v0226"
-title: "fase-3-implementacao — 3B.1 Setup frontend — projeto + componentes + design system"
+title: "3B.1 — Configuração do frontend"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-3-implementacao — 3B.1
+# 3B.1 — Configuração do frontend
 
-Setup frontend — projeto + componentes + design system
+Subtask do projeto TCC — Engenharia Criptográfica

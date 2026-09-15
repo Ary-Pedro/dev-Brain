@@ -3,7 +3,7 @@ pm-task: true
 projectId: "3lr4d144mu1rhrgp"
 parentId: "fase-4-testes-qualidade"
 id: "t0139mu2v0239"
-title: "fase-4-testes-qualidade — 4.4 Testes de performance — carga crescente + sem degradação"
+title: "4.4 — Testes de carga"
 type: subtask
 status: backlog
 priority: medium
@@ -19,6 +19,6 @@ updatedAt: "2026-09-15T00:00:00.000Z"
 completed: ""
 ---
 
-# fase-4-testes-qualidade — 4.4
+# 4.4 — Testes de carga
 
-Testes de performance — carga crescente + sem degradação
+Subtask do projeto TCC — Engenharia Criptográfica
