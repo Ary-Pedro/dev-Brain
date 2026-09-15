@@ -183,23 +183,23 @@ tools_reviewed: true
 
 ## 6. Scraping, Crawling, Busca Web e Automação de Navegador
 
-| # | Ferramenta | Resumo | Status | Licença |
-|---|-----------|--------|--------|---------|
-| 114 | Crawl4AI | Crawler open-source otimizado para gerar Markdown e dados estruturados para LLM e agentes. | 🟢 ATIVA | MIT |
-| 115 | Firecrawl | Crawling e scraping que extrai dados estruturados de páginas web para apps de IA. | 🟢 ATIVA | AGPL-3.0 |
-| 116 | browser-use | Permite agentes controlarem navegador de forma autônoma com Playwright e LLM. | 🟢 ATIVA | MIT |
-| 117 | Stagehand | Automação browser com comandos naturais em linguagem humana sobre Playwright. | 🟢 ATIVA | MIT |
-| 118 | Scrapy | Framework Python clássico para crawling e scraping robusto e estruturado. | 🟢 ATIVA | BSD |
-| 119 | Crawlee | Framework JS/TS para crawling e scraping moderno. Apify ecosystem. | 🟢 ATIVA | Apache 2.0 |
-| 120 | Apache Nutch | Crawler web extensível e escalável baseado em Hadoop para processamento distribuído. | 🟡 ATENÇÃO | Apache 2.0 |
-| 121 | StormCrawler | Crawler distribuído baseado em Apache Storm para processamento em Java. | 🟡 ATENÇÃO | Apache 2.0 |
-| 122 | Playwright | Automação cross-browser para testes E2E e scraping. Chromium, Firefox, WebKit. | 🟢 ATIVA | Apache 2.0 |
-| 123 | Puppeteer | Controle de Chrome/Chromium via Node.js para automação de navegador. | 🟢 ATIVA | Apache 2.0 |
-| 124 | Selenium | Automação browser clássica multi-language para testes e scraping. Industry standard. | 🟢 ATIVA | Apache 2.0 |
-| 125 | SearxNG | Motor de busca metasearch self-hosted que agrega resultados de múltiplas fontes. Privado. | 🟢 ATIVA | AGPL |
-| 126 | YaCy | Motor de busca distribuído/p2p. Pouca atividade. | ⬜ IRRELEVANTE | GPL |
-| 127 | ArchiveBox | Arquiva páginas web localmente para preservação offline com busca. Markdown-native. | 🟢 ATIVA | MIT |
-| 128 | Linkwarden | Gerenciador self-hosted de links e arquivos web com preservação e busca. | 🟢 ATIVA | MIT |
+| #   | Ferramenta   | Resumo                                                                                     | Status        | Licença    |
+| --- | ------------ | ------------------------------------------------------------------------------------------ | ------------- | ---------- |
+| 114 | Crawl4AI     | Crawler open-source otimizado para gerar Markdown e dados estruturados para LLM e agentes. | 🟢 ATIVA      | MIT        |
+| 115 | Firecrawl    | Crawling e scraping que extrai dados estruturados de páginas web para apps de IA.          | 🟢 ATIVA      | AGPL-3.0   |
+| 116 | browser-use  | Permite agentes controlarem navegador de forma autônoma com Playwright e LLM.              | 🟢 ATIVA      | MIT        |
+| 117 | Stagehand    | Automação browser com comandos naturais em linguagem humana sobre Playwright.              | 🟢 ATIVA      | MIT        |
+| 118 | Scrapy       | Framework Python clássico para crawling e scraping robusto e estruturado.                  | 🟢 ATIVA      | BSD        |
+| 119 | Crawlee      | Framework JS/TS para crawling e scraping moderno. Apify ecosystem.                         | 🟢 ATIVA      | Apache 2.0 |
+| 120 | Apache Nutch | Crawler web extensível e escalável baseado em Hadoop para processamento distribuído.       | 🟡 ATENÇÃO    | Apache 2.0 |
+| 121 | StormCrawler | Crawler distribuído baseado em Apache Storm para processamento em Java.                    | 🟡 ATENÇÃO    | Apache 2.0 |
+| 122 | Playwright   | Automação cross-browser para testes E2E e scraping. Chromium, Firefox, WebKit.             | 🟢 ATIVA      | Apache 2.0 |
+| 123 | Puppeteer    | Controle de Chrome/Chromium via Node.js para automação de navegador.                       | 🟢 ATIVA      | Apache 2.0 |
+| 124 | Selenium     | Automação browser clássica multi-language para testes e scraping. Industry standard.       | 🟢 ATIVA      | Apache 2.0 |
+| 125 | SearxNG      | Motor de busca metasearch self-hosted que agrega resultados de múltiplas fontes. Privado.  | 🟢 ATIVA      | AGPL       |
+| 126 | YaCy         | Motor de busca distribuído/p2p. Pouca atividade.                                           | ⬜ IRRELEVANTE | GPL        |
+| 127 | ArchiveBox   | Arquiva páginas web localmente para preservação offline com busca. Markdown-native.        | 🟢 ATIVA      | MIT        |
+| 128 | Linkwarden   | Gerenciador self-hosted de links e arquivos web com preservação e busca.                   | 🟢 ATIVA      | MIT        |
 
 ---
 
