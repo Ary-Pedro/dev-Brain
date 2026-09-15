@@ -20,31 +20,14 @@ completed: ""
 
 # Fase 5 — Documentação e Apresentação
 
-## Afazeres
+## Afazeres (processos → virarão tasks depois)
 
-- [ ] 5.1 Redação: introdução do problema + revisão teórica (SDLC, Security by Design, DevSecOps, Shift-Left) — escrever para leigo
-- [ ] 5.2 Redação: design, arquitetura, implementação, testes + incluir diagramas, tabelas, capturas
-- [ ] 5.3 Redação: resultados dos testes, análise de segurança, lições aprendidas, conclusão — dados objetivos
-- [ ] 5.4 Diagramas: arquitetura, fluxo de segurança, resultados + cada diagrama explicado em texto
-- [ ] 5.5 Revisão: formatação ABNT + referências + ler o documento completo sem pular nada
-- [ ] 5.6 Slides: Problema → Solução → Resultados → Inovação + apresentar para 2-3 pessoas
-- [ ] 5.7 VALIDAÇÃO: leigo entende? conceitos aplicados ao projeto? diagramas existem? dados sustentam conclusões? inovação clara? ABNT correto? slides funcionam?
+- [ ] **5.1** Introdução + fundamentação — problema + SDLC + Security by Design + DevSecOps + Shift-Left → *entrega: texto acadêmico*
+- [ ] **5.2** Metodologia + implementação — design, arquitetura, código, testes → *entrega: texto + diagramas + screenshots*
+- [ ] **5.3** Resultados + conclusão — dados objetivos + lições aprendidas + inovação → *entrega: conclusão com dados*
+- [ ] **5.4** Diagramas e figuras — arquitetura, fluxo de segurança, resultados → *entrega: figuras explicadas*
+- [ ] **5.5** Revisão e formatação — ABNT + referências + consistência → *entrega: documento revisado*
+- [ ] **5.6** Apresentação oral — slides Problema → Solução → Resultados → Inovação → *entrega: apresentação*
 
-## Ponto de Revisão
-
-- [ ] Introdução: alguém que não conhece entende o problema e solução?
-- [ ] Fundamentação: conceitos aplicados ao projeto (não genéricos)?
-- [ ] Metodologia: design e implementação documentados com diagramas?
-- [ ] Resultados: dados objetivos sustentam as conclusões?
-- [ ] Conclusão: lições aprendidas reais? inovação clara?
-- [ ] Referências: todas citadas? formato ABNT correto?
-- [ ] Apresentação: alguém que ouviu uma vez entende o projeto?
-
-**Se não → refazer o que falhar.**
-
-## Entregáveis
-- TCC completo em formato ABNT
-- Apresentação de slides
-- Código fonte organizado
-- Todos os relatórios de testes e segurança
-- Portfólio do projeto (README, screenshots, demo)
+## Validação
+Leigo entende? Conceitos aplicados ao projeto? Dados sustentam conclusões? Inovação clara? ABNT correto?

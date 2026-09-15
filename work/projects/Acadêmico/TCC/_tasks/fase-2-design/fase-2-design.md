@@ -20,34 +20,15 @@ completed: ""
 
 # Fase 2 — Design e Arquitetura
 
-## Afazeres
+## Afazeres (processos → virarão tasks depois)
 
-- [ ] 2.1 Desenhar diagrama ER: entidades, atributos, relações + dados sensíveis identificados
-- [ ] 2.2 Desenhar diagrama de camadas: frontend → backend → banco → segurança
-- [ ] 2.3 Definir protocolos de segurança: TLS, HSTS, CSP, CORS, rate limiting
-- [ ] 2.4 Desenhar fluxo de autenticação: login, registro, reset de senha, roles/permissions
-- [ ] 2.5 Fazer wireframes: login, dashboard, perfil, configurações — testar com 2-3 pessoas
-- [ ] 2.6 Documentar plano de criptografia: onde hash, onde encrypt, onde JWT, onde TLS
-- [ ] 2.7 Listar endpoints: método, URL, parâmetros, resposta + roles de acesso + validações
-- [ ] 2.8 Validar: todos os 7 checkpoints passam?
+- [ ] **2.1** Modelagem de dados — diagrama ER + entidades sensíveis → *entrega: diagrama ER*
+- [ ] **2.2** Arquitetura do sistema — camadas frontend/backend/banco/segurança → *entrega: diagrama de camadas*
+- [ ] **2.3** Protocolos de segurança — TLS, HSTS, CSP, CORS, rate limiting → *entrega: checklist de headers*
+- [ ] **2.4** Autenticação e autorização — login, registro, roles, JWT → *entrega: fluxos + código*
+- [ ] **2.5** Design de UX/UI — wireframes validados com usuários → *entrega: wireframes + testes*
+- [ ] **2.6** Plano de criptografia — onde hash, encrypt, JWT, TLS → *entrega: documento de criptografia*
+- [ ] **2.7** Definição de APIs — endpoints, parâmetros, respostas, roles → *entrega: Swagger/OpenAPI*
 
-## Ponto de Revisão
-
-- [ ] Modelagem: diagrama reflete tudo que o usuário precisa? Dados sensíveis protegidos?
-- [ ] Arquitetura: cada camada tem fronteira clara? Segurança em cada camada?
-- [ ] Protocolos: todos os headers listados? HTTPS obrigatório?
-- [ ] Autenticação: login funciona? Senhas hasheadas? Tokens com expiração?
-- [ ] UX: telas intuitivas? Segurança visível sem ser assustadora?
-- [ ] Criptografia: cada tipo de dado tem proteção correta? Chaves seguras?
-- [ ] APIs: todos endpoints têm validação de input? Roles definidas?
-
-**Se algo estiver vago → volta à task e refaça ANTES de implementar.**
-
-## Entregáveis
-- Diagrama ER
-- Diagrama de arquitetura
-- Checklist de protocolos de segurança
-- Fluxos de autenticação (papel + código)
-- Wireframes validados com usuários
-- Plano de criptografia
-- Contratos de API (Swagger/OpenAPI)
+## Validação
+Todos os 7 checkpoints passam? Se não → volta e refaça antes de implementar.

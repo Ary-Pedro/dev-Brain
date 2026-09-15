@@ -20,33 +20,15 @@ completed: ""
 
 # Fase 4 — Testes e Qualidade
 
-## Afazeres
+## Afazeres (processos → virarão tasks depois)
 
-- [ ] 4.1 Testes unitários: backend + frontend + cobertura > 80% + login com cenário correto/incorreto
-- [ ] 4.2 Testes de integração: fluxo completo login → ação → logout
-- [ ] 4.3 Testes de segurança: SAST (Semgrep) + Trivy + analisar cada alerta: ignorar ou corrigir
-- [ ] 4.4 Testes de performance: carga crescente + app não degrada com 50+ usuários
-- [ ] 4.5 Testes de UX: 3-5 pessoas usam o app sem instrução + documentar cada problema
-- [ ] 4.6 Code review: todo o código + código legível? funções pequenas? sem duplicação?
-- [ ] 4.7 CI/CD: pipeline push → testes → deploy + todo commit roda tudo sozinho
-- [ ] 4.8 VALIDAÇÃO: cobertura >80%? fluxo funciona? sem vulnerabilidades? sem degradação? UX ok? código limpo? pipeline funciona?
+- [ ] **4.1** Testes unitários — backend + frontend + cobertura > 80% → *entrega: suíte de testes*
+- [ ] **4.2** Testes de integração — fluxo completo login → ação → logout → *entrega: fluxos validados*
+- [ ] **4.3** Testes de segurança — SAST (Semgrep) + Trivy + correção → *entrega: código seguro*
+- [ ] **4.4** Testes de performance — carga crescente + sem degradação → *entrega: app escalável*
+- [ ] **4.5** Testes de UX — 3-5 pessoas sem instrução + documentar problemas → *entrega: relatório de usabilidade*
+- [ ] **4.6** Code review — código legível + funções pequenas + sem duplicação → *entrega: código limpo*
+- [ ] **4.7** CI/CD pipeline — push → testes → deploy automático → *entrega: pipeline funcionando*
 
-## Ponto de Revisão
-
-- [ ] Testes unitários: cobertura >80%? testes passando?
-- [ ] Testes de integração: fluxo inteiro funciona do início ao fim?
-- [ ] Testes de segurança: nenhuma vulnerabilidade crítica? dependencies atualizadas?
-- [ ] Performance: app não degrada com carga razoável?
-- [ ] UX: usuários reais conseguem usar sem ajuda?
-- [ ] Code review: código legível? sem duplicação? funções pequenas?
-- [ ] CI/CD: todo push roda testes automaticamente?
-
-**Se algo falhar → corrigir antes da documentação.**
-
-## Entregáveis
-- Resultados de testes (screenshots, relatórios)
-- Relatório de cobertura
-- Resultados SAST/Trivy + correções
-- Relatório de usabilidade com usuários reais
-- Configuração do CI/CD
-- Lista de lições aprendidas durante os testes
+## Validação
+Cobertura >80%? Fluxo funciona? Sem vulnerabilidades? UX com usuários reais? Pipeline automático?

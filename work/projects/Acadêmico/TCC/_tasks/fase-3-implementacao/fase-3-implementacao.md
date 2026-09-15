@@ -20,40 +20,29 @@ completed: ""
 
 # Fase 3 — Implementação
 
-## Afazeres
+## Afazeres (processos → virarão tasks depois)
 
 ### 3A — Backend
-- [ ] 3A.1 Setup: framework + dependências + linter/formatter + headers de segurança
-- [ ] 3A.2 Banco: schema com migrations + dados sensíveis com encrypt
-- [ ] 3A.3 Autenticação: login, registro, JWT + bcrypt + refresh tokens + todos os cenários testados
-- [ ] 3A.4 Autorização: middleware de permissões + role verificada + acesso negado quando errado
-- [ ] 3A.5 APIs CRUD: todo input validado + XSS/SQLi prevenido + mensagens de erro informativas
-- [ ] 3A.6 Criptografia: dados pessoais encryptados em repouso + chaves gerenciadas
-- [ ] 3A CHECKPOINT: linter funciona? banco ok? login funciona? auth nega role errada? inputs validados? dados encrypt?
+- [ ] **3A.1** Setup do projeto — framework + dependências + linter + headers → *entrega: projeto inicial*
+- [ ] **3A.2** Banco de dados — schema + migrations + encrypt de dados sensíveis → *entrega: banco funcional*
+- [ ] **3A.3** Autenticação — bcrypt + JWT + refresh tokens + todos cenários → *entrega: auth funcional*
+- [ ] **3A.4** Autorização — middleware de permissões + roles → *entrega: roles ativas*
+- [ ] **3A.5** APIs CRUD — validação de input + XSS/SQLi prevenido → *entrega: endpoints funcionais*
+- [ ] **3A.6** Criptografia de dados — dados sensíveis encryptados em repouso → *entrega: dados protegidos*
 
 ### 3B — Frontend e UX
-- [ ] 3B.1 Setup: projeto frontend + componentes consistentes + design system
-- [ ] 3B.2 Telas de autenticação: login/registro + validação frontend+backend + feedback visual claro
-- [ ] 3B.3 Dashboard: navegação intuitiva + actions críticas com confirmação + UX fluida
-- [ ] 3B.4 Feedback de segurança: mensagens claras quando segurança é exigida + não assustar, informar
-- [ ] 3B.5 Acessibilidade: funciona sem mouse + teclado + leitor de tela + contraste
-- [ ] 3B CHECKPOINT: projeto funcional? login funciona? navegação intuitiva? feedback claro? a11y ok?
+- [ ] **3B.1** Setup frontend — projeto + componentes + design system → *entrega: frontend inicial*
+- [ ] **3B.2** Telas de autenticação — login/registro + validação + feedback → *entrega: telas funcionais*
+- [ ] **3B.3** Dashboard — navegação intuitiva + confirmações + UX fluida → *entrega: interface principal*
+- [ ] **3B.4** Feedback de segurança — mensagens claras + não assustar → *entrega: UX de segurança*
+- [ ] **3B.5** Acessibilidade — teclado + leitor de tela + contraste → *entrega: app acessível*
 
 ### 3C — Segurança Avançada
-- [ ] 3C.1 Validação: todos inputs validados + XSS, SQLi, CSRF prevenidos
-- [ ] 3C.2 Rate limiting: throttling + bloqueio de IP + login com erros limitado
-- [ ] 3C.3 Logging: logs de ações sensíveis + tentativas de login falhas + logs imutáveis
-- [ ] 3C.4 HTTPS: TLS em toda app + HSTS + redirect HTTP→HTTPS
-- [ ] 3C.5 Pentest: OWASP ZAP scan + vulnerabilidades encontradas/corrigidas
-- [ ] 3C CHECKPOINT: inputs validados? rate limit funciona? logs existem? HTTPS obrigatório? ZAP sem vulnerabilidades críticas?
+- [ ] **3C.1** Validação de input — XSS, SQLi, CSRF prevenidos → *entrega: inputs seguros*
+- [ ] **3C.2** Rate limiting — throttling + bloqueio de IP → *entrega: proteção de abuso*
+- [ ] **3C.3** Logging — logs de ações sensíveis + tentativas falhas → *entrega: auditoria ativa*
+- [ ] **3C.4** HTTPS obrigatório — TLS + HSTS + redirect → *entrega: tráfego criptografado*
+- [ ] **3C.5** Testes de penetração — OWASP ZAP + correção → *entrega: app seguro*
 
-**⚠️ Se backend não passar no CHECKPOINT → corrigir ANTES de frontend.**
-**⚠️ Se UX falhar → refazer wireframes antes de avançar.**
-**⚠️ Se vulnerabilidades críticas → corrigir ANTES de testes.**
-
-## Entregáveis
-- Código funcional (backend + frontend)
-- Log de decisões técnicas
-- Results do OWASP ZAP + correções
-- Screenshots de testes funcionando
-- Logs de segurança gerados
+## Validação
+Backend funcional? Frontend intuitivo? Segurança sem vulnerabilidades críticas?
