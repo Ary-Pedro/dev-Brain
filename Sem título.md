@@ -15,3 +15,7 @@ uma aplicação web, onde o usuario final seja o cliente. com isso em mente a bu
 18:27
 
 uma aplicação web, onde o usuario final seja o cliente. com isso em mente a busca pelo equilibrio dos pilares segurança qualidade e ux. sempre visando em manter a maior segurança sem a perca dos demais pilares
+
+
+
+2199857750
