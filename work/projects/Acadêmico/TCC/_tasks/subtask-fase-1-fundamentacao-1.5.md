@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-Criptografia aplicada a web (notas.txt): **TLS/HTTPS** para dados em trânsito, **hashing (bcrypt)** para senhas, **JWT** para autenticação stateless, **OAuth2** para autorização, **encrypt simétrica/assimétrica** para dados sensíveis. Cada tipo de dado → proteção correta.
+A criptografia aplicada a aplicações web é um campo amplo que exige compreensão de quando usar cada técnica. TLS e HTTPS protegem os dados enquanto viajam entre o cliente e o servidor. Hashing com bcrypt é a forma correta de armazenar senhas — nunca em texto puro — pois é irreversível e resistente a ataques de força bruta. JWT (JSON Web Tokens) permite autenticação stateless, onde o servidor não precisa armazenar sessões. OAuth2 padroniza a autorização de aplicações de terceiros. Criptografia simétrica e assimétrica protegem dados sensíveis em repouso. O ponto fundamental é que cada tipo de dado exige uma proteção específica, e essa escolha é feita na fase de design, não como um acréscimo posterior. A tabela que mapeia tipo de dado → tipo de proteção é a materialização dessa decisão.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Caddy (TLS automático), bcrypt (hashing), JWT (tokens), Semgrep (validação)
+Caddy (TLS/HTTPS automático), bcrypt (hashing de senhas), JWT (autenticação stateless), Semgrep (validação de uso correto de criptografia no código)

@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-3 pilares: 🔒 Segurança (Security by Design + Shift-Left + DevSecOps), ✅ Qualidade (SDLC completo + testes + código limpo), 🎨 UX (usabilidade + acessibilidade + performance). **DevSecOps** (notas.txt): segurança como responsabilidade de todos, em todas as etapas.
+Os três pilares que sustentam este TCC são interdependentes e devem ser tratados como um sistema único. Segurança significa aplicar a filosofia de Security by Design — prevenir vulnerabilidades no design é infinitamente mais barato e eficaz do que corrigi-las depois que o sistema já está em produção. Significa também adotar o DevSecOps, onde a segurança é responsabilidade de todos em todas as etapas do ciclo, não apenas de uma equipe especializada que intervém no final. Qualidade de software exige um ciclo de vida completo com testes automatizados, código limpo e revisão sistemática. UX engloba usabilidade, acessibilidade e performance — a interface deve ser intuitiva, funcional para todos e rápida. O equilíbrio entre esses pilares é o cerne do trabalho: segurança máxima sem sacrificar qualidade ou experiência do usuário.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Semgrep (code quality + security), Vitest (testes), Ruff/Biome (linter), Grafana (observabilidade)
+Semgrep (verificação de qualidade e segurança no código), Vitest (executor de testes moderno), Ruff ou Biome (formatação e linting), Grafana (monitoramento e observabilidade)

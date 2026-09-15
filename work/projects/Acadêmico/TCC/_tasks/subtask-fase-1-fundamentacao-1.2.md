@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Security by Design** (notas.txt): segurança projetada desde o primeiro momento — desde a modelagem de dados até a arquitetura. É muito mais barato prevenir uma vulnerabilidade no design do que corrigi-la depois. Não é um teste de penetração antes do lançamento.
+Security by Design é uma filosofia fundamental para o desenvolvimento de sistemas modernos. Em vez de tratar a segurança como algo que se 'adiciona' ao final do processo — como um teste de penetração realizado pouco antes do lançamento —, o sistema é projetado pensando em segurança desde o primeiro momento. Isso significa que a modelagem de dados já considera quais informações são sensíveis e precisam de proteção, que a arquitetura já define fronteiras de segurança entre camadas, e que cada decisão de design é avaliada sob a perspectiva de vulnerabilidade. A ideia central é que é muito mais barato e eficaz prevenir uma vulnerabilidade no design do que corrigi-la depois que o sistema já está pronto ou em produção. Aplicar essa filosofia à aplicação web significa que a segurança não é uma fase do projeto — é a base sobre a qual tudo mais é construído.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Trivy, Semgrep, OWASP ZAP, Gitleaks — todas ferramentas de prevenção, não correção
+Trivy (scan de vulnerabilidades em dependências), Semgrep (análise de segurança no código), OWASP ZAP (teste dinâmico de segurança), Gitleaks (detecção de segredos no código)

@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-Segurança + UX juntos (notas.txt): login social (seguro + fácil), feedback informativo em vez de alertas assustadores, autenticação suave. Segurança **invisível** — o usuário sente que o app é fácil mas está protegido. Security by Design aplicado ao UX.
+Um dos maiores desafios do desenvolvimento web contemporâneo é implementar segurança sem degradar a experiência do usuário. O cenário ideal é aquele onde o usuário não percebe que está sendo protegido — a segurança é invisível, integrada de forma natural ao fluxo da aplicação. Exemplos práticos incluem login social, que combina conveniência com autenticação segura, e feedback visual que informa ao usuário por que uma ação de segurança é necessária, em vez de exibir alertas assustadores. Quando o sistema pede autenticação de dois fatores, o pedido deve ser claro e educativo, não ameaçador. O objetivo é que a segurança fortaleça a confiança do usuário em vez de criar barreiras frustrantes. Esse equilíbrio é testado e validado com usuários reais, não apenas com suposições de design.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Playwright (usabilidade), Penpot (prototipagem), PostHog (analytics), Grafana (métricas)
+Playwright (testes de usabilidade com usuários reais), Penpot (prototipagem de interfaces seguras e acessíveis), PostHog (análise de comportamento), Grafana (métricas de experiência do usuário)

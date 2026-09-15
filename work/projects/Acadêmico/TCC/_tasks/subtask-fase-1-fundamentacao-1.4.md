@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Shift-Left** (notas.txt): verificações de segurança 'empurradas' para o início do processo. Não é teste de penetração antes do lançamento — é segurança desde o design, modelagem de dados, arquitetura. Mais barato prevenir que corrigir.
+Shift-Left é o conceito operacional que traduz a filosofia Security by Design em prática concreta. A metáfora é simples: as verificações de segurança devem ser 'empurradas' para o início do processo, ao invés de ficarem restritas ao final. Na prática, isso significa que segurança não é um teste de penetração realizado na véspera do lançamento — é algo que começa na modelagem de dados, na definição da arquitetura, na escrita do primeiro endpoint. É muito mais barato prevenir uma vulnerabilidade no design do que corrigi-la depois que o sistema já está em produção. Aplicado ao projeto, Shift-Left transforma cada fase do desenvolvimento em uma oportunidade de identificar e eliminar riscos de segurança, desde o design até a implementação e os testes.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Semgrep (SAST), Trivy (deps), OWASP ZAP (DAST), Caddy (headers de segurança)
+Semgrep (SAST integrado ao código), Trivy (scan de dependências no início), OWASP ZAP (DAST para validação), Caddy (configuração de headers de segurança desde o setup)

@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**DevSecOps** (notas.txt): Development + Security + Operations. Evolução do DevOps adicionando Segurança como responsabilidade de todo mundo, em todas as etapas. Segurança não é de uma equipe separada que entra no final — é de todos em todo lugar.
+DevSecOps é a aplicação prática da filosofia Security by Design dentro do fluxo de desenvolvimento moderno. O nome já expressa a ideia: Development + Security + Operations. É a evolução do DevOps, que já integrava quem desenvolve com quem coloca o sistema em produção, agora adicionando a Segurança como uma responsabilidade intrínseca de todo o time, em todas as etapas do processo. Não existe mais uma equipe de segurança separada que intervém apenas no final do ciclo. Em vez disso, a segurança é verificada automaticamente no código, nos testes, no deploy e na produção. Essa mentalidade transforma a segurança de um gargalo em uma faceta contínua do desenvolvimento, onde cada commit é uma oportunidade de verificar e garantir a integridade do sistema.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-CI/CD pipeline, Semgrep (checks automáticos), Trivy (scan de deps), Coolify (deploy)
+Pipeline de CI/CD com verificações automáticas, Semgrep (security checks integrados), Trivy (scan de dependências), Coolify (deploy automatizado)

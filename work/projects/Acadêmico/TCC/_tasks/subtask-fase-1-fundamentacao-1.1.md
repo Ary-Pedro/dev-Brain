@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**SDLC** (notas.txt) — 6 fases: 1) Levantamento de requisitos, 2) Modelagem/Design, 3) Implementação, 4) Testes, 5) Deploy, 6) Manutenção. Independente da metodologia (ágil, cascata). Cada fase aplicada ao projeto web específico.
+O ciclo de vida do desenvolvimento de software é o modelo que descreve as fases pelas quais qualquer sistema passa, independentemente da metodologia utilizada — seja ágil, cascata ou híbrida. As seis fases clássicas são: levantamento de requisitos (o que o sistema precisa fazer), modelagem e design (como o sistema será estruturado), implementação (a escrita do código), testes (validação de funcionamento e correção), deploy (colocação em produção) e manutenção (correção de bugs e evolução). Cada uma dessas fases deve ser aplicada de forma concreta ao projeto da aplicação web, com entregáveis claros e pontos de verificação. O SDLC não é um conceito abstrato — é a estrutura que garante que nenhum aspecto do desenvolvimento seja negligenciado.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Semgrep (SAST), Playwright (testes), Grafana (métricas), Ruff (code quality)
+Semgrep (análise estática), Playwright (testes automatizados), Grafana (observabilidade), Ruff (code quality)
