@@ -22,3 +22,11 @@ completed: ""
 # 0.5 — Stack tecnológica
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+Stack justificada pelo SDLC (notas.txt) — 6 fases: Levantamento → Modelagem → Implementação → Testes → Deploy → Manutenção. Arquitetura de 4 camadas: frontend, backend, banco, segurança. Cada camada precisa de ferramentas adequadas.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Ruff/Biome (linter), Playwright (E2E), Testcontainers (integração), Caddy (HTTPS)

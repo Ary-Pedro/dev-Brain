@@ -22,3 +22,11 @@ completed: ""
 # 1.5 — Criptografia para web
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+Criptografia aplicada a web (notas.txt): **TLS/HTTPS** para dados em trânsito, **hashing (bcrypt)** para senhas, **JWT** para autenticação stateless, **OAuth2** para autorização, **encrypt simétrica/assimétrica** para dados sensíveis. Cada tipo de dado → proteção correta.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Caddy (TLS automático), bcrypt (hashing), JWT (tokens), Semgrep (validação)

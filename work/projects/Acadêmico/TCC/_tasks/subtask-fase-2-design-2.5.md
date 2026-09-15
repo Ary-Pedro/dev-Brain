@@ -22,3 +22,11 @@ completed: ""
 # 2.5 — Design de interface
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Design de UX/UI**: wireframes de login, dashboard, perfil, configurações. **Security by Design** (notas.txt): cada tela deve ser intuitiva sem sacrificar segurança. UX invisível — segurança presente sem ser assustadora. Validado com usuários reais.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Penpot (prototipagem), Playwright (testes de usabilidade), PostHog (analytics)

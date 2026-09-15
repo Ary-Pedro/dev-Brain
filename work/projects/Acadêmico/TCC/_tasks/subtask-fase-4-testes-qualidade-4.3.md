@@ -22,3 +22,11 @@ completed: ""
 # 4.3 — Testes de segurança automatizados
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Testes de segurança automatizados**: SAST (Semgrep), análise de dependências (Trivy). Nenhuma vulnerabilidade crítica. Dependencies atualizadas. O **Shift-Left** (notas.txt) significa que vulnerabilidades são encontradas no código, não em produção.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Semgrep (SAST), Trivy (dependency scan), OWASP ZAP (DAST), Gitleaks (secrets)

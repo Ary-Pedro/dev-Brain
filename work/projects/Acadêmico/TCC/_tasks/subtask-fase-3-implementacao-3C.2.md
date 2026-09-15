@@ -22,3 +22,11 @@ completed: ""
 # 3C.2 — Limite de requisições
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Rate limiting**: throttling de requisições, bloqueio de IP após tentativas excessivas, CAPTCHA quando necessário. Login com erros limitado. O **DevSecOps** (notas.txt) exige proteção contra abuso desde o deployment.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Caddy (rate limiting built-in), OWASP ZAP (testes), Semgrep (SAST)

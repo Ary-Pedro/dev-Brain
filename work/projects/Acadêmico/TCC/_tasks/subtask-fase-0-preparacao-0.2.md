@@ -22,3 +22,11 @@ completed: ""
 # 0.2 — Perfil dos usuários
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+Usuários são clientes finais. **Shift-Left** (notas.txt): verificações de segurança desde o design, não no final. UX invisível — o usuário sente que o app é fácil mas está protegido. O equilíbrio entre segurança e UX é o coração do TCC.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Playwright (testes de usabilidade), Penpot (prototipagem), PostHog (analytics)

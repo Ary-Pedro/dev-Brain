@@ -22,3 +22,11 @@ completed: ""
 # 3C.4 — Certificado HTTPS
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**HTTPS obrigatório**: TLS em toda a aplicação, HSTS, redirect HTTP→HTTPS. Sem exceções. O **Shift-Left** (notas.txt) exige que TLS seja configurado desde o primeiro dia, não como 'acréscimo' final.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Caddy (TLS automático + HSTS), OWASP ZAP (validação), Semgrep (SAST)

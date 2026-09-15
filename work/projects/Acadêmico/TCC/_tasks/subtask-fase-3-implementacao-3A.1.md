@@ -22,3 +22,11 @@ completed: ""
 # 3A.1 — Configuração do backend
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Setup do backend**: framework + dependências + linter/formatter + headers de segurança desde o primeiro dia. O **DevSecOps** (notas.txt) exige que segurança comece na configuração. O **SDLC** (notas.txt) coloca Implementação como fase 3.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Ruff/Biome (linter + formatter), Caddy (headers de segurança), Semgrep (SAST setup)

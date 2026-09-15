@@ -22,3 +22,11 @@ completed: ""
 # 3A.4 — Permissões e roles
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Autorização**: middleware de permissões + roles. Acesso negado quando role errada. O **DevSecOps** (notas.txt) exige que autorização seja responsabilidade de todos, não só de um endpoint. O **SDLC** (notas.txt) coloca Implementação como fase 3.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Semgrep (SAST), OWASP ZAP (validação de permissões), Trivy (scan)

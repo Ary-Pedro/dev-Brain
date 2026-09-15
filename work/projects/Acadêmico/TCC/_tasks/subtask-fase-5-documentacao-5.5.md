@@ -22,3 +22,11 @@ completed: ""
 # 5.5 — Revisão e formatação ABNT
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Revisão e formatação ABNT**: formatação adequada, todas as referências citadas, consistência do documento. O **SDLC** (notas.txt) define Manutenção como fase 6 — a documentação é parte da manutenção do conhecimento.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Ruff (code quality), Semgrep (SAST), Trivy (scan) — para consistência de dados técnicos

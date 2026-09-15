@@ -22,3 +22,11 @@ completed: ""
 # 4.6 — Revisão de código
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Code review**: código legível, funções pequenas, sem duplicação. Revisar cada arquivo: 'alguém que não conhece o projeto entende?'. O **DevSecOps** (notas.txt) exige code review como prática de todos, não só de uma equipe.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Ruff/Biome (code quality), Semgrep (SAST), Playwright (E2E)

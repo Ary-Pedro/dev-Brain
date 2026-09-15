@@ -22,3 +22,11 @@ completed: ""
 # 2.2 — Arquitetura do sistema
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Arquitetura de camadas**: frontend → backend → banco → segurança. Cada camada tem responsabilidade definida. O **DevSecOps** (notas.txt) exige que segurança esteja em cada camada, não só no final. O **SDLC** define Modelagem/Design como fase 2.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Grafana (observabilidade por camada), Semgrep (SAST por camada), Coolify (deploy)

@@ -22,3 +22,11 @@ completed: ""
 # 3B.4 — Mensagens de segurança
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Feedback de segurança**: mensagens claras quando segurança é exigida (2FA, senha forte). Não assustar — informar. O **UX** (notas.txt) exige que a segurança seja comunicada de forma amigável. Security by Design aplicado à interface.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Playwright (testes de feedback), Penpot (prototipagem), PostHog (analytics)

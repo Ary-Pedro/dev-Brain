@@ -22,3 +22,11 @@ completed: ""
 # 3A.3 — Sistema de login e tokens
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Sistema de autenticação**: bcrypt + JWT + refresh tokens + todos os cenários testados. Senhas nunca em plaintext. Tokens com expiração. O **Security by Design** (notas.txt) exige que a autenticação seja projetada desde o design, não adicionada depois.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Caddy (TLS), bcrypt (hashing), JWT (tokens), Semgrep (validação de auth)

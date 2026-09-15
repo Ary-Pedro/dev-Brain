@@ -22,3 +22,11 @@ completed: ""
 # 3A.6 — Dados sensíveis criptografados
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Dados sensíveis encryptados em repouso**: dados pessoais protegidos no banco. Chaves gerenciadas corretamente (não hardcoded). O **Security by Design** (notas.txt) exige que a criptografia seja planejada no design, não adicionada depois.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Caddy (TLS), bcrypt (hash), Semgrep (validação), Trivy (scan de secrets)

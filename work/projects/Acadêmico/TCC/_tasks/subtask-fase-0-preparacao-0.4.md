@@ -22,3 +22,11 @@ completed: ""
 # 0.4 — Definição dos pilares
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+3 pilares: 🔒 Segurança (Security by Design + Shift-Left + DevSecOps), ✅ Qualidade (SDLC completo + testes + código limpo), 🎨 UX (usabilidade + acessibilidade + performance). **DevSecOps** (notas.txt): segurança como responsabilidade de todos, em todas as etapas.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Semgrep (code quality + security), Vitest (testes), Ruff/Biome (linter), Grafana (observabilidade)

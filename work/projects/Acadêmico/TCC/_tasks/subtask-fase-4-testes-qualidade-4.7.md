@@ -22,3 +22,11 @@ completed: ""
 # 4.7 — Pipeline automático
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**CI/CD pipeline**: push → testes → deploy automático. Toda mudança passa por testes automáticos. O **DevSecOps** (notas.txt) exige automação em todas as etapas. Pipeline é a implementação prática de Shift-Left.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+GitHub Actions/GitLab CI, Semgrep (SAST), Trivy (scan), Coolify (deploy)

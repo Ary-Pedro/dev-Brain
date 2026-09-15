@@ -22,3 +22,11 @@ completed: ""
 # 1.7 — Estado da arte
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+Estado da arte: pesquisa de 5-10 TCCs relacionados. Inovação do projeto: aplicar **Security by Design**, **Shift-Left** e **DevSecOps** de forma prática em web app para cliente final, equilibrando os 3 pilares. Identificar o que outros fizeram de certo/errado.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Trivy, Semgrep, OWASP ZAP (ferramentas que validam a abordagem do TCC)

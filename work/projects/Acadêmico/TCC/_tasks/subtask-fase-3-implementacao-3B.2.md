@@ -22,3 +22,11 @@ completed: ""
 # 3B.2 — Telas de login e registro
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Telas de autenticação**: login/registro com validação frontend + backend. Feedback visual claro. O **Security by Design** (notas.txt) exige que a segurança esteja presente na interface desde o design. UX invisível — segurança que não assusta.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Playwright (testes de autenticação), Penpot (prototipagem), Caddy (TLS)

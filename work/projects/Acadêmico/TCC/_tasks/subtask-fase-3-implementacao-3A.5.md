@@ -22,3 +22,11 @@ completed: ""
 # 3A.5 — Endpoints com validação
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**APIs CRUD com validação**: todo input validado, XSS/SQLi prevenidos. Mensagens de erro informativas. O **Shift-Left** (notas.txt) exige que validação de input seja definida no design da API, não na implementação.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Semgrep (SAST), OWASP ZAP (DAST), Ruff/Biome (code quality)

@@ -22,3 +22,11 @@ completed: ""
 # 3B.3 — Dashboard e páginas
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Dashboard**: navegação intuitiva + confirmações em ações críticas + UX fluida. O **DevSecOps** (notas.txt) exige que ações perigosas tenham confirmação. O equilíbrio segurança-UX está aqui: ações críticas são seguras sem serem frustrantes.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Playwright (testes de navegação), PostHog (analytics), Grafana (métricas)

@@ -22,3 +22,11 @@ completed: ""
 # 5.2 — Metodologia e implementação
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Metodologia + implementação**: design, arquitetura, implementação, testes. Com diagramas, tabelas, capturas de tela. O **SDLC** (notas.txt) estrutura toda a documentação. O **DevSecOps** e **Shift-Left** são apresentados como prática aplicada.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Playwright (screenshots), Grafana (métricas), Caddy (configuração), Penpot (diagramas)

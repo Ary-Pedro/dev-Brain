@@ -22,3 +22,11 @@ completed: ""
 # 5.6 — Apresentação oral
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Apresentação oral**: slides Problema → Solução → Resultados → Inovação. Apresentar para 2-3 pessoas antes da defesa. O equilíbrio entre segurança, qualidade e UX é o grande diferencial. O TCC defende que segurança máxima não sacrifica qualidade nem UX.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Penpot (slides), Playwright (demonstração), Grafana (métricas para mostrar)

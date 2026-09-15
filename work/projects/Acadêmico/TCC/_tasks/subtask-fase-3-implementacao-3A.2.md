@@ -22,3 +22,11 @@ completed: ""
 # 3A.2 — Banco de dados e migrations
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Banco de dados**: schema + migrations + encrypt de dados sensíveis. O **Security by Design** (notas.txt) exige que dados sensíveis tenham proteção desde o schema. O **SDLC** (notas.txt) define Modelagem/Design como base para a implementação.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Testcontainers (banco real), Caddy (TLS), Trivy (scan de deps do banco)

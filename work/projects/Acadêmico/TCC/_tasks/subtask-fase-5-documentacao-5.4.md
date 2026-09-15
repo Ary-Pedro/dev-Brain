@@ -22,3 +22,11 @@ completed: ""
 # 5.4 — Diagramas e figuras
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Diagramas e figuras**: arquitetura (4 camadas), fluxo de segurança, resultados dos testes. Cada diagrama explicado em texto. O **Security by Design** (notas.txt) é visualizado nos diagramas de arquitetura e fluxo.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Penpot (diagramas), Grafana (métricas visuais), Playwright (screenshots)

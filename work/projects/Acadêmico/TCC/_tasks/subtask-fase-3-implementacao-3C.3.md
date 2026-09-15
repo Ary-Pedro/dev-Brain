@@ -22,3 +22,11 @@ completed: ""
 # 3C.3 — Logs de segurança
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Logging de segurança**: logs de ações sensíveis + tentativas de login falhas. Logs imutáveis e acesso controlado. O **Security by Design** (notas.txt) exige auditoria desde o design. O **SDLC** (notas.txt) coloca isso na fase de Implementação.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Grafana (visualização de logs), Trivy (scan), Semgrep (SAST)

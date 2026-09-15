@@ -22,3 +22,11 @@ completed: ""
 # 5.3 — Resultados e conclusão
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Resultados + conclusão**: dados objetivos (cobertura de testes, vulnerabilidades encontradas/corrigidas, feedback de usuários). Lições aprendidas. Inovação do TCC: aplicar Security by Design + Shift-Left + DevSecOps em web app para cliente final.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Grafana (dados de métricas), Trivy (vulnerabilidades), OWASP ZAP (resultados de pentest)

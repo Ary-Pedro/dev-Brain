@@ -22,3 +22,11 @@ completed: ""
 # 2.4 — Fluxo de autenticação
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Fluxo de autenticação**: login, registro, reset de senha, roles/permissions. Senhas com **bcrypt** (hash, nunca plaintext). Tokens **JWT** com expiração. O **Security by Design** (notas.txt) exige que a autenticação seja projetada desde o início, não adicionada depois.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Caddy (TLS), bcrypt (hashing), JWT (tokens), Semgrep (validação de auth)

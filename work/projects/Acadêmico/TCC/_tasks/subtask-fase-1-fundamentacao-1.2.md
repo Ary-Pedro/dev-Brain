@@ -22,3 +22,11 @@ completed: ""
 # 1.2 — Segurança desde o design
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Security by Design** (notas.txt): segurança projetada desde o primeiro momento — desde a modelagem de dados até a arquitetura. É muito mais barato prevenir uma vulnerabilidade no design do que corrigi-la depois. Não é um teste de penetração antes do lançamento.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Trivy, Semgrep, OWASP ZAP, Gitleaks — todas ferramentas de prevenção, não correção

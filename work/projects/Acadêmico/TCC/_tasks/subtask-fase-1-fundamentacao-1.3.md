@@ -22,3 +22,11 @@ completed: ""
 # 1.3 — DevSecOps
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**DevSecOps** (notas.txt): Development + Security + Operations. Evolução do DevOps adicionando Segurança como responsabilidade de todo mundo, em todas as etapas. Segurança não é de uma equipe separada que entra no final — é de todos em todo lugar.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+CI/CD pipeline, Semgrep (checks automáticos), Trivy (scan de deps), Coolify (deploy)

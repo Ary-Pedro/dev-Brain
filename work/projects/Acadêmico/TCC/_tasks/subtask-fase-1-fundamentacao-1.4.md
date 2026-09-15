@@ -22,3 +22,11 @@ completed: ""
 # 1.4 — Shift-left
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Shift-Left** (notas.txt): verificações de segurança 'empurradas' para o início do processo. Não é teste de penetração antes do lançamento — é segurança desde o design, modelagem de dados, arquitetura. Mais barato prevenir que corrigir.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Semgrep (SAST), Trivy (deps), OWASP ZAP (DAST), Caddy (headers de segurança)

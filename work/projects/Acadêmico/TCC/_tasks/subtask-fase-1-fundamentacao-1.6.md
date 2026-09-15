@@ -22,3 +22,11 @@ completed: ""
 # 1.6 — Segurança e usabilidade
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+Segurança + UX juntos (notas.txt): login social (seguro + fácil), feedback informativo em vez de alertas assustadores, autenticação suave. Segurança **invisível** — o usuário sente que o app é fácil mas está protegido. Security by Design aplicado ao UX.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Playwright (usabilidade), Penpot (prototipagem), PostHog (analytics), Grafana (métricas)

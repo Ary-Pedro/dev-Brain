@@ -22,3 +22,11 @@ completed: ""
 # 1.1 — Ciclo de vida do software
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**SDLC** (notas.txt) — 6 fases: 1) Levantamento de requisitos, 2) Modelagem/Design, 3) Implementação, 4) Testes, 5) Deploy, 6) Manutenção. Independente da metodologia (ágil, cascata). Cada fase aplicada ao projeto web específico.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Semgrep (SAST), Playwright (testes), Grafana (métricas), Ruff (code quality)

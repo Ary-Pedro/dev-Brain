@@ -22,3 +22,11 @@ completed: ""
 # 5.1 — Introdução e fundamentação
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Introdução + fundamentação**: problema da aplicação web + revisão teórica (SDLC 6 fases, Security by Design, DevSecOps, Shift-Left). Escrito para leigo entender. O **Security by Design** e **Shift-Left** (notas.txt) são os conceitos centrais.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Ruff (code quality), Semgrep (SAST), Trivy (scan) — ferramentas que fundamentam o texto

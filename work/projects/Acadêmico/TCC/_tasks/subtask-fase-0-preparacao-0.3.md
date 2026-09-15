@@ -22,3 +22,11 @@ completed: ""
 # 0.3 — Funcionalidades do MVP
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+MVP = funcionalidades essenciais que validam o conceito. **SDLC** (notas.txt) define 6 fases: Levantamento → Modelagem → Implementação → Testes → Deploy → Manutenção. O MVP foca no levantamento de requisitos e modelagem.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Coolify/Dokploy (deploy rápido), Caddy (HTTPS automático), Grafana (métricas iniciais)

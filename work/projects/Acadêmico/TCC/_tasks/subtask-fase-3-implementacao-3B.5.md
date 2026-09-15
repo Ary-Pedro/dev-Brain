@@ -22,3 +22,11 @@ completed: ""
 # 3B.5 — Acessibilidade da interface
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Acessibilidade**: funciona sem mouse, teclado, leitor de tela, contraste adequado. O **UX** (notas.txt) define acessibilidade como pilar. O **SDLC** (notas.txt) coloca Implementação como fase 3 onde a a11y é validada.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Playwright (testes a11y), Penpot (design acessível), Semgrep (code quality)

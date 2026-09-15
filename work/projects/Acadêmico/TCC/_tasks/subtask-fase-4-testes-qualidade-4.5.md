@@ -22,3 +22,11 @@ completed: ""
 # 4.5 — Testes de usabilidade
 
 Subtask do projeto TCC — Engenharia Criptográfica
+
+## 📚 Pesquisa (estado atual)
+
+**Testes de UX**: 3-5 pessoas usam o app sem instrução. Observar onde travam. O **UX** (notas.txt) é pilar central. Security by Design significa que a segurança não piora a usabilidade — validado com usuários reais.
+
+## 🔧 Ferramentas relevantes do catálogo
+
+Playwright (testes de usabilidade), Penpot (prototipagem), PostHog (analytics)
