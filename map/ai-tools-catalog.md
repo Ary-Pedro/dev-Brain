@@ -407,20 +407,20 @@ tools_reviewed: true
 
 > Excelente coesão. Sub-grupos: vulnerability scanning, secrets detection, web security, network security, runtime security, policy.
 
-| # | Ferramenta | Resumo | Status | Licença |
-|---|-----------|--------|--------|---------|
-| 265 | Trivy | Scanner de vulnerabilidades em containers, IaC e dependências. CNCF. Industry standard. | 🟢 ATIVA | Apache 2.0 |
-| 266 | Grype | Scanner de CVEs em imagens de containers e SBOMs. | 🟢 ATIVA | Apache 2.0 |
-| 267 | Syft | Gera SBOM (lista de componentes) de imagens de containers e projetos. | 🟢 ATIVA | Apache 2.0 |
-| 268 | Gitleaks | Detecta segredos (API keys, tokens) commitados em repositórios Git. | 🟢 ATIVA | MIT |
-| 269 | TruffleHog | Busca secrets em repositórios Git com validação de comprometimento. | 🟢 ATIVA | MIT |
-| 270 | OWASP ZAP | Scanner de segurança para aplicações web (DAST). Encontra vulnerabilidades como SQL injection. | 🟢 ATIVA | Apache 2.0 |
-| 271 | Nuclei | Scanner de vulnerabilidades baseado em templates reutilizáveis. Rápido e configurável. | 🟢 ATIVA | MIT |
-| 272 | Wazuh | Monitoramento de segurança, logs e compliance (SIEM/XDR). | 🟢 ATIVA | GPL v2 |
-| 273 | Suricata | Detecção e prevenção de intrusão na rede (IDS/IPS). Analisa tráfego de rede. | 🟢 ATIVA | GPL v2 |
-| 274 | Falco | Detecção de comportamentos suspeitos em containers e Kubernetes em tempo real. | 🟢 ATIVA | Apache 2.0 |
-| 275 | Open Policy Agent | Política como código para controle de acesso e autorização em infra e aplicações. | 🟢 ATIVA | Apache 2.0 |
-| 276 | Kyverno | Engine de políticas para Kubernetes. Valida e modifica resources do cluster automaticamente. | 🟢 ATIVA | Apache 2.0 |
+| #   | Ferramenta        | Resumo                                                                                         | Status   | Licença    |
+| --- | ----------------- | ---------------------------------------------------------------------------------------------- | -------- | ---------- |
+| 265 | Trivy             | Scanner de vulnerabilidades em containers, IaC e dependências. CNCF. Industry standard.        | 🟢 ATIVA | Apache 2.0 |
+| 266 | Grype             | Scanner de CVEs em imagens de containers e SBOMs.                                              | 🟢 ATIVA | Apache 2.0 |
+| 267 | Syft              | Gera SBOM (lista de componentes) de imagens de containers e projetos.                          | 🟢 ATIVA | Apache 2.0 |
+| 268 | Gitleaks          | Detecta segredos (API keys, tokens) commitados em repositórios Git.                            | 🟢 ATIVA | MIT        |
+| 269 | TruffleHog        | Busca secrets em repositórios Git com validação de comprometimento.                            | 🟢 ATIVA | MIT        |
+| 270 | OWASP ZAP         | Scanner de segurança para aplicações web (DAST). Encontra vulnerabilidades como SQL injection. | 🟢 ATIVA | Apache 2.0 |
+| 271 | Nuclei            | Scanner de vulnerabilidades baseado em templates reutilizáveis. Rápido e configurável.         | 🟢 ATIVA | MIT        |
+| 272 | Wazuh             | Monitoramento de segurança, logs e compliance (SIEM/XDR).                                      | 🟢 ATIVA | GPL v2     |
+| 273 | Suricata          | Detecção e prevenção de intrusão na rede (IDS/IPS). Analisa tráfego de rede.                   | 🟢 ATIVA | GPL v2     |
+| 274 | Falco             | Detecção de comportamentos suspeitos em containers e Kubernetes em tempo real.                 | 🟢 ATIVA | Apache 2.0 |
+| 275 | Open Policy Agent | Política como código para controle de acesso e autorização em infra e aplicações.              | 🟢 ATIVA | Apache 2.0 |
+| 276 | Kyverno           | Engine de políticas para Kubernetes. Valida e modifica resources do cluster automaticamente.   | 🟢 ATIVA | Apache 2.0 |
 
 ---
 
