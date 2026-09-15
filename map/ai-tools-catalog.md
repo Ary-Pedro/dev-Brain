@@ -27,9 +27,9 @@ tools_reviewed: true
 
 ## Legenda de Status
 
-| Símbolo | Significado |
-|---------|-------------|
-| 🟢 **ATIVA** | Manutenção ativa, última atualização < 6 meses, comunidade viva |
+| Símbolo        | Significado                                                                 |
+| -------------- | --------------------------------------------------------------------------- |
+| 🟢 **ATIVA**   | Manutenção ativa, última atualização < 6 meses, comunidade viva             |
 | 🟡 **ATENÇÃO** | Ativa mas com ressalva: licença não-OSI, aquisição, baixa atividade recente |
 | ⬜ **REMOVIDA** | Deprecada, abandonada, ou substituída — não recomendada para novos projetos |
 
