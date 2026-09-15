@@ -30,4 +30,4 @@ O problema que esta aplicação web pretende resolver é central para o TCC. Uma
 
 Trivy (scan de vulnerabilidades), OWASP ZAP (teste de segurança DAST), Semgrep (análise estática de código), Gitleaks (detecção de secrets acidentais)
 
-Parent: [[fase-0-—-preparação|Fase 0 — Preparação]]
+Parent: [[fase-0-preparacao|Fase 0 — Preparação]]
