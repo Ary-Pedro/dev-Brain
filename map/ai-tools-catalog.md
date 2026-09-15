@@ -65,35 +65,33 @@ tools_reviewed: true
 
 ## 2. Coding Agents, Engenharia de Código e dev-Brain
 
-| # | Ferramenta | Resumo | Status | Licença |
-|---|-----------|--------|--------|---------|
-| 21 | OpenHands | Agente open source para editar código, executar testes e completar tarefas em repositórios com sandbox isolado. Top-tier. | 🟢 ATIVA | MIT |
-| 22 | Aider | Edita código via terminal com contexto de arquivos e Git. Rápido e barato por feature. | 🟢 ATIVA | MIT |
-| 23 | Continue.dev | Assistente open source para VS Code/JetBrains que usa modelos locais ou remotos para completar código. | 🟢 ATIVA | MIT |
-| 24 | Cline | Agente autônomo no VS Code que edita arquivos, roda comandos de terminal e usa ferramentas MCP. | 🟢 ATIVA | MIT |
-| 25 | Roo Code | Fork do Cline com modos por papel (Code, Architect, Debug, Ask). Projeto arquivado Mai 2026. Comunidade migrou para ZooCode. | ⬜ IRRELEVANTE | Apache 2.0 |
-| 26 | Tabby | Autocomplete open source self-hosted para código. GitHub marca como Archived. | ⬜ IRRELEVANTE | Apache 2.0 |
-| 27 | Plandex | Planeja e aplica mudanças grandes em codebases via terminal. Go-based. Emergente. | 🟡 ATENÇÃO | Apache 2.0 |
-| 28 | Devika | Agente experimental para criar apps a partir de objetivos. 1 star, explicitamente early-stage. | ⬜ IRRELEVANTE | MIT |
-| 29 | Goose | Agente open source para automação de tarefas dev e tarefas locais. MCP-native, Linux Foundation/AAIF. | 🟢 ATIVA | Apache 2.0 |
-| 30 | OpenCode | Alternativa CLI/terminal para fluxo de código com LLM. 14k+ commits. | 🟢 ATIVA | MIT |
-| 31 | Repomix | Empacota repositório inteiro em um arquivo otimizado para contexto de LLM. | 🟢 ATIVA | MIT |
-| 32 | gitingest | Transforma repositórios Git em texto ingerível por IA para análise de código. | 🟡 ATENÇÃO | MIT |
-| 33 | Graphify | Gera grafo de dependências e visualização de código para entender estrutura de repositórios. | 🟢 ATIVA | MIT |
-| 34 | Sourcebot | Busca self-hosted em repositórios para contexto, auditoria e análise de código. | 🟡 ATENÇÃO | MIT |
-| 35 | Semgrep | SAST rápido com regras customizáveis para encontrar bugs e padrões de segurança no código. $193M funding. | 🟢 ATIVA | AGPL |
-| 36 | SonarQube Community | Análise de qualidade de código: métricas, bugs, code smells e cobertura. Community Build ativo. | 🟢 ATIVA | LGPL |
-| 37 | Ruff | Linter e formatter Python extremamente rápido. Substitui flake8 + black combinados. | 🟢 ATIVA | MIT |
-| 38 | Biome | Formatter e linter para JS/TS com 500 regras. Alternativa moderna e rápida ao ESLint+Prettier. | 🟢 ATIVA | MIT |
-| 39 | ESLint | Linter padrão de fato para JavaScript/TypeScript. Regras customizáveis. | 🟢 ATIVA | MIT |
-| 40 | Prettier | Formatação automática de código para eliminar debates de estilo. | 🟢 ATIVA | MIT |
-| 41 | Vitest | Test runner moderno para Vite/JS/TS com suporte nativo a ESM e jest compatibility. | 🟢 ATIVA | MIT |
-| 42 | Playwright | Automação cross-browser para testes E2E e scraping. Suporta Chromium, Firefox e WebKit. | 🟢 ATIVA | Apache 2.0 |
-| 43 | Cypress | Testes end-to-end com foco em frontend e recarga automática. | 🟢 ATIVA | MIT |
-| 44 | Storybook | Ambiente para desenvolver, documentar e testar componentes UI isoladamente. | 🟢 ATIVA | MIT |
-| 45 | Testcontainers | Sobe bancos, filas e serviços reais em containers temporários para testes de integração. | 🟢 ATIVA | Apache 2.0 |
-| 46 | Stryker | Testa a qualidade dos testes por mutação de código. Se o teste não quebra com mudança, o teste é fraco. | 🟢 ATIVA | MIT |
-| 47 | CodeQL | Análise semântica de código para encontrar vulnerabilidades via queries declarativas. GitHub-maintained. | 🟢 ATIVA | Apache 2.0 |
+| #   | Ferramenta          | Resumo                                                                                                                       | Status        | Licença    |
+| --- | ------------------- | ---------------------------------------------------------------------------------------------------------------------------- | ------------- | ---------- |
+| 21  | OpenHands           | Agente open source para editar código, executar testes e completar tarefas em repositórios com sandbox isolado. Top-tier.    | 🟢 ATIVA      | MIT        |
+| 22  | Aider               | Edita código via terminal com contexto de arquivos e Git. Rápido e barato por feature.                                       | 🟢 ATIVA      | MIT        |
+| 23  | Continue.dev        | Assistente open source para VS Code/JetBrains que usa modelos locais ou remotos para completar código.                       | 🟢 ATIVA      | MIT        |
+| 26  | Tabby               | Autocomplete open source self-hosted para código. GitHub marca como Archived.                                                | ⬜ IRRELEVANTE | Apache 2.0 |
+| 27  | Plandex             | Planeja e aplica mudanças grandes em codebases via terminal. Go-based. Emergente.                                            | 🟡 ATENÇÃO    | Apache 2.0 |
+| 28  | Devika              | Agente experimental para criar apps a partir de objetivos. 1 star, explicitamente early-stage.                               | ⬜ IRRELEVANTE | MIT        |
+| 29  | Goose               | Agente open source para automação de tarefas dev e tarefas locais. MCP-native, Linux Foundation/AAIF.                        | 🟢 ATIVA      | Apache 2.0 |
+| 30  | OpenCode            | Alternativa CLI/terminal para fluxo de código com LLM. 14k+ commits.                                                         | 🟢 ATIVA      | MIT        |
+| 31  | Repomix             | Empacota repositório inteiro em um arquivo otimizado para contexto de LLM.                                                   | 🟢 ATIVA      | MIT        |
+| 32  | gitingest           | Transforma repositórios Git em texto ingerível por IA para análise de código.                                                | 🟡 ATENÇÃO    | MIT        |
+| 33  | Graphify            | Gera grafo de dependências e visualização de código para entender estrutura de repositórios.                                 | 🟢 ATIVA      | MIT        |
+| 34  | Sourcebot           | Busca self-hosted em repositórios para contexto, auditoria e análise de código.                                              | 🟡 ATENÇÃO    | MIT        |
+| 35  | Semgrep             | SAST rápido com regras customizáveis para encontrar bugs e padrões de segurança no código. $193M funding.                    | 🟢 ATIVA      | AGPL       |
+| 36  | SonarQube Community | Análise de qualidade de código: métricas, bugs, code smells e cobertura. Community Build ativo.                              | 🟢 ATIVA      | LGPL       |
+| 37  | Ruff                | Linter e formatter Python extremamente rápido. Substitui flake8 + black combinados.                                          | 🟢 ATIVA      | MIT        |
+| 38  | Biome               | Formatter e linter para JS/TS com 500 regras. Alternativa moderna e rápida ao ESLint+Prettier.                               | 🟢 ATIVA      | MIT        |
+| 39  | ESLint              | Linter padrão de fato para JavaScript/TypeScript. Regras customizáveis.                                                      | 🟢 ATIVA      | MIT        |
+| 40  | Prettier            | Formatação automática de código para eliminar debates de estilo.                                                             | 🟢 ATIVA      | MIT        |
+| 41  | Vitest              | Test runner moderno para Vite/JS/TS com suporte nativo a ESM e jest compatibility.                                           | 🟢 ATIVA      | MIT        |
+| 42  | Playwright          | Automação cross-browser para testes E2E e scraping. Suporta Chromium, Firefox e WebKit.                                      | 🟢 ATIVA      | Apache 2.0 |
+| 43  | Cypress             | Testes end-to-end com foco em frontend e recarga automática.                                                                 | 🟢 ATIVA      | MIT        |
+| 44  | Storybook           | Ambiente para desenvolver, documentar e testar componentes UI isoladamente.                                                  | 🟢 ATIVA      | MIT        |
+| 45  | Testcontainers      | Sobe bancos, filas e serviços reais em containers temporários para testes de integração.                                     | 🟢 ATIVA      | Apache 2.0 |
+| 46  | Stryker             | Testa a qualidade dos testes por mutação de código. Se o teste não quebra com mudança, o teste é fraco.                      | 🟢 ATIVA      | MIT        |
+| 47  | CodeQL              | Análise semântica de código para encontrar vulnerabilidades via queries declarativas. GitHub-maintained.                     | 🟢 ATIVA      | Apache 2.0 |
 
 ---
 
