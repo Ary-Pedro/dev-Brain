@@ -14,7 +14,6 @@ banner: "[[assets/banners/home.svg]]"
 banner-y: 48
 cssclasses: [dashboard, wide-page]
 ---
-
 # dev-Brain
 
 > Entrada operacional. O mapa técnico completo continua em [[00-index]].
