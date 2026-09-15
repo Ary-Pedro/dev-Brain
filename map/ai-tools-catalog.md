@@ -205,33 +205,33 @@ tools_reviewed: true
 
 ## 7. Imagem, Vídeo, Animação, 3D e Edição
 
-| # | Ferramenta | Resumo | Status | Licença |
-|---|-----------|--------|--------|---------|
-| 129 | ComfyUI | Interface em nós para fluxos de geração de imagem/vídeo com Stable Diffusion, Flux, ControlNet. Pipeline visual. | 🟢 ATIVA | MIT |
-| 130 | AUTOMATIC1111 | Interface web para Stable Diffusion que popularizou geração local. Último release Feb 2025. Sem suporte a Flux. Substituído por Forge ou ComfyUI. | ⬜ SUBSTITUÍDO | AGPL |
-| 131 | Stable Diffusion WebUI Forge | Fork otimizado do A1111 com melhor gerenciamento de VRAM, suporte a Flux e mesma interface. | 🟢 ATIVA | AGPL |
-| 132 | InvokeAI | Plataforma para criação visual com IA. Interface organizada com suporte a Flux, Wan 2.2, Qwen Image. | 🟢 ATIVA | MIT |
-| 133 | Fooocus | Interface simples para SDXL com resultados rápidos. Em LTS desde 2023. Substituído por InvokeAI ou ComfyUI. | ⬜ SUBSTITUÍDO | MIT |
-| 134 | Krita AI Diffusion | Plugin para usar Stable Diffusion dentro do Krita (paint digital) para artistas. | 🟡 ATENÇÃO | GPL |
-| 135 | ControlNet | Controla pose, depth, edges e composição em geração por difusão. Extension para SD UIs. | 🟢 ATIVA | MIT |
-| 136 | IP-Adapter | Usa imagem de referência para guiar estilo e composição em modelos de difusão. Extension. | 🟢 ATIVA | MIT |
-| 137 | InstantID | Preserva identidade facial em geração de imagens. Extension para SD UIs. | 🟢 ATIVA | MIT |
-| 138 | AnimateDiff | Anima imagens geradas por modelos Stable Diffusion. Extension para SD UIs. | 🟢 ATIVA | MIT |
-| 139 | Open-Sora | Modelo/pipeline open-source para text-to-video e image-to-video. Menos proeminente que CogVideoX/Wan2GP. | 🟡 ATENÇÃO | MIT |
-| 140 | CogVideoX | Modelo open-source para geração de vídeo a partir de texto. Zhipu AI. | 🟢 ATIVA | MIT |
-| 141 | Wan2GP | Implementações otimizadas para geração de vídeo local. Alibaba. | 🟢 ATIVA | MIT |
-| 142 | LTX-Video | Modelo para vídeo generativo real-time com DiT. Lightricks. | 🟢 ATIVA | MIT |
-| 143 | Mochi | Modelo open-source de text-to-video da Genmo. | 🟢 ATIVA | MIT |
-| 144 | FramePack | Pipeline para geração de vídeo com menor consumo de VRAM. | 🟡 ATENÇÃO | MIT |
-| 145 | Blender | Suíte completa para 3D, render, animação, VFX e pipeline visual. Industry standard. | 🟢 ATIVA | GPL |
-| 146 | Three.js | Biblioteca para renderizar 3D no navegador com WebGL/WebGPU. | 🟢 ATIVA | MIT |
-| 147 | Manim | Geração programática de animações explicativas, geralmente matemáticas. | 🟡 ATENÇÃO | MIT |
-| 148 | Remotion | Criação de vídeos programáticos usando React. Code-driven video. | 🟡 ATENÇÃO | MIT |
-| 149 | FFmpeg | Ferramenta padrão para conversão, corte, filtros e encoding de vídeo/audio. Subjacente a todos os editores. | 🟢 ATIVA | LGPL |
-| 150 | MoviePy | Edição de vídeo por Python. Wrapper sobre FFmpeg. | 🟡 ATENÇÃO | MIT |
-| 151 | Kdenlive | Editor de vídeo não-linear open source com interface amigável. | 🟢 ATIVA | GPL |
-| 152 | Shotcut | Editor de vídeo open source multiplataforma baseado em MLT/FFmpeg. | 🟢 ATIVA | GPL |
-| 153 | OpenShot | Editor de vídeo simples para cortes, títulos e trilhas. Qt6 rewrite em v4.0. | 🟡 ATENÇÃO | GPL |
+| #   | Ferramenta                   | Resumo                                                                                                                                            | Status        | Licença |
+| --- | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ------------- | ------- |
+| 129 | ComfyUI                      | Interface em nós para fluxos de geração de imagem/vídeo com Stable Diffusion, Flux, ControlNet. Pipeline visual.                                  | 🟢 ATIVA      | MIT     |
+| 130 | AUTOMATIC1111                | Interface web para Stable Diffusion que popularizou geração local. Último release Feb 2025. Sem suporte a Flux. Substituído por Forge ou ComfyUI. | ⬜ SUBSTITUÍDO | AGPL    |
+| 131 | Stable Diffusion WebUI Forge | Fork otimizado do A1111 com melhor gerenciamento de VRAM, suporte a Flux e mesma interface.                                                       | 🟢 ATIVA      | AGPL    |
+| 132 | InvokeAI                     | Plataforma para criação visual com IA. Interface organizada com suporte a Flux, Wan 2.2, Qwen Image.                                              | 🟢 ATIVA      | MIT     |
+| 133 | Fooocus                      | Interface simples para SDXL com resultados rápidos. Em LTS desde 2023. Substituído por InvokeAI ou ComfyUI.                                       | ⬜ SUBSTITUÍDO | MIT     |
+| 134 | Krita AI Diffusion           | Plugin para usar Stable Diffusion dentro do Krita (paint digital) para artistas.                                                                  | 🟡 ATENÇÃO    | GPL     |
+| 135 | ControlNet                   | Controla pose, depth, edges e composição em geração por difusão. Extension para SD UIs.                                                           | 🟢 ATIVA      | MIT     |
+| 136 | IP-Adapter                   | Usa imagem de referência para guiar estilo e composição em modelos de difusão. Extension.                                                         | 🟢 ATIVA      | MIT     |
+| 137 | InstantID                    | Preserva identidade facial em geração de imagens. Extension para SD UIs.                                                                          | 🟢 ATIVA      | MIT     |
+| 138 | AnimateDiff                  | Anima imagens geradas por modelos Stable Diffusion. Extension para SD UIs.                                                                        | 🟢 ATIVA      | MIT     |
+| 139 | Open-Sora                    | Modelo/pipeline open-source para text-to-video e image-to-video. Menos proeminente que CogVideoX/Wan2GP.                                          | 🟡 ATENÇÃO    | MIT     |
+| 140 | CogVideoX                    | Modelo open-source para geração de vídeo a partir de texto. Zhipu AI.                                                                             | 🟢 ATIVA      | MIT     |
+| 141 | Wan2GP                       | Implementações otimizadas para geração de vídeo local. Alibaba.                                                                                   | 🟢 ATIVA      | MIT     |
+| 142 | LTX-Video                    | Modelo para vídeo generativo real-time com DiT. Lightricks.                                                                                       | 🟢 ATIVA      | MIT     |
+| 143 | Mochi                        | Modelo open-source de text-to-video da Genmo.                                                                                                     | 🟢 ATIVA      | MIT     |
+| 144 | FramePack                    | Pipeline para geração de vídeo com menor consumo de VRAM.                                                                                         | 🟡 ATENÇÃO    | MIT     |
+| 145 | Blender                      | Suíte completa para 3D, render, animação, VFX e pipeline visual. Industry standard.                                                               | 🟢 ATIVA      | GPL     |
+| 146 | Three.js                     | Biblioteca para renderizar 3D no navegador com WebGL/WebGPU.                                                                                      | 🟢 ATIVA      | MIT     |
+| 147 | Manim                        | Geração programática de animações explicativas, geralmente matemáticas.                                                                           | 🟡 ATENÇÃO    | MIT     |
+| 148 | Remotion                     | Criação de vídeos programáticos usando React. Code-driven video.                                                                                  | 🟡 ATENÇÃO    | MIT     |
+| 149 | FFmpeg                       | Ferramenta padrão para conversão, corte, filtros e encoding de vídeo/audio. Subjacente a todos os editores.                                       | 🟢 ATIVA      | LGPL    |
+| 150 | MoviePy                      | Edição de vídeo por Python. Wrapper sobre FFmpeg.                                                                                                 | 🟡 ATENÇÃO    | MIT     |
+| 151 | Kdenlive                     | Editor de vídeo não-linear open source com interface amigável.                                                                                    | 🟢 ATIVA      | GPL     |
+| 152 | Shotcut                      | Editor de vídeo open source multiplataforma baseado em MLT/FFmpeg.                                                                                | 🟢 ATIVA      | GPL     |
+| 153 | OpenShot                     | Editor de vídeo simples para cortes, títulos e trilhas. Qt6 rewrite em v4.0.                                                                      | 🟡 ATENÇÃO    | GPL     |
 
 ---
 
