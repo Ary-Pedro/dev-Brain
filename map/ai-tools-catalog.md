@@ -12,7 +12,7 @@ last_verified: 2026-09-15
 token_policy: summary-first
 categories: 15
 tools_total: 276
-tools_removed: 5
+tools_removed: 21
 tools_reviewed: true
 ---
 
