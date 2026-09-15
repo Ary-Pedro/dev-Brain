@@ -37,28 +37,28 @@ tools_reviewed: true
 
 ## 1. Agentes, Frameworks e Orquestração
 
-| # | Ferramenta | Resumo | Status | Licença |
-|---|-----------|--------|--------|---------|
-| 1 | LangGraph | Motor de orquestração para agentes com estado, ciclos, branches e controle de execução. Parte do ecossistema LangChain. | 🟢 ATIVA | MIT |
-| 2 | LangChain | Plataforma base para construir chains, tools, RAG e agentes com LLMs. Ecossistema amplo de integrações. | 🟢 ATIVA | MIT |
-| 3 | LlamaIndex | Indexação, recuperação e agentes sobre dados próprios. Conectores para bancos, APIs e documentos. | 🟡 ATENÇÃO | Apache 2.0 |
-| 4 | CrewAI | Cria "crews" com papéis, tarefas e colaboração entre agentes. Cada agente tem função específica. | 🟢 ATIVA | MIT |
-| 5 | AutoGen | Framework para orquestração de múltiplos agentes conversacionais que trocam mensagens e delegam tarefas entre si. | 🟡 ATENÇÃO | MIT |
-| 6 | Semantic Kernel | Framework enterprise para orquestrar plugins, memória e integrações em .NET/Python/TypeScript. | 🟡 ATENÇÃO | MIT |
-| 7 | Agno | Framework leve para agentes com ferramentas, memória e suporte multimodal em Python. | 🟡 ATENÇÃO | Apache 2.0 |
-| 8 | PydanticAI | Agentes Python com tipagem forte e validação de dados via Pydantic. | 🟢 ATIVA | MIT |
-| 9 | Mastra | Framework TypeScript para agentes, workflows, memória e avaliação com workspace e sandbox. | 🟢 ATIVA | MIT |
-| 10 | OpenAI Agents SDK | SDK oficial da OpenAI para construir agentes com handoffs, tracing, tools e workflows. | 🟢 ATIVA | MIT |
-| 11 | smolagents | Framework minimalista da Hugging Face para agentes com execução de código Python e ferramentas. | 🟢 ATIVA | Apache 2.0 |
-| 12 | MetaGPT | Simula equipe de software com papéis (PM, arquiteto, engenheiro, QA) para automatizar desenvolvimento. | 🟡 ATENÇÃO | MIT |
-| 13 | AutoGPT | Agente autônomo que quebra um objetivo em subtasks e executa em loop usando ferramentas e internet. Pioneiro do padrão. | 🟡 ATENÇÃO | MIT |
-| 14 | BabyAGI | Sistema que cria, prioriza e executa tarefas automaticamente com base em um objetivo. Evoluiu para framework de agentes funcionais. | 🟡 ATENÇÃO | MIT |
-| 15 | SuperAGI | Plataforma para agentes autônomos com UI e ferramentas. Comunidade moderada. | 🟡 ATENÇÃO | MIT |
-| 16 | CAMEL-AI | Framework para simulações, role-playing e colaboração entre agentes com research acadêmico (ICLR 2026). | 🟢 ATIVA | MIT |
-| 17 | Langroid | Framework Python para agentes conversacionais com foco em uso de LLMs locais e tool use. | 🟡 ATENÇÃO | MIT |
-| 18 | OpenAgents | ⬜ REMOVIDA. Plataforma com agentes para dados e navegação web, mas sem evidência de manutenção ativa. | ⬜ IRRELEVANTE | ? |
-| 19 | Haystack Agents | Pipelines de busca, RAG e agentes para produção, mantidos pela deepset.ai. Mais focado em RAG que orquestração pura. | 🟢 ATIVA | Apache 2.0 |
-| 20 | DSPy | Otimiza prompts e pipelines LLM tratando-os como programas, não como texto markdown. Stanford/NLP. | 🟢 ATIVA | Apache 2.0 |
+| #   | Ferramenta        | Resumo                                                                                                                              | Status        | Licença    |
+| --- | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------- | ------------- | ---------- |
+| 1   | LangGraph         | Motor de orquestração para agentes com estado, ciclos, branches e controle de execução. Parte do ecossistema LangChain.             | 🟢 ATIVA      | MIT        |
+| 2   | LangChain         | Plataforma base para construir chains, tools, RAG e agentes com LLMs. Ecossistema amplo de integrações.                             | 🟢 ATIVA      | MIT        |
+| 3   | LlamaIndex        | Indexação, recuperação e agentes sobre dados próprios. Conectores para bancos, APIs e documentos.                                   | 🟡 ATENÇÃO    | Apache 2.0 |
+| 4   | CrewAI            | Cria "crews" com papéis, tarefas e colaboração entre agentes. Cada agente tem função específica.                                    | 🟢 ATIVA      | MIT        |
+| 5   | AutoGen           | Framework para orquestração de múltiplos agentes conversacionais que trocam mensagens e delegam tarefas entre si.                   | 🟡 ATENÇÃO    | MIT        |
+| 6   | Semantic Kernel   | Framework enterprise para orquestrar plugins, memória e integrações em .NET/Python/TypeScript.                                      | 🟡 ATENÇÃO    | MIT        |
+| 7   | Agno              | Framework leve para agentes com ferramentas, memória e suporte multimodal em Python.                                                | 🟡 ATENÇÃO    | Apache 2.0 |
+| 8   | PydanticAI        | Agentes Python com tipagem forte e validação de dados via Pydantic.                                                                 | 🟢 ATIVA      | MIT        |
+| 9   | Mastra            | Framework TypeScript para agentes, workflows, memória e avaliação com workspace e sandbox.                                          | 🟢 ATIVA      | MIT        |
+| 10  | OpenAI Agents SDK | SDK oficial da OpenAI para construir agentes com handoffs, tracing, tools e workflows.                                              | 🟢 ATIVA      | MIT        |
+| 11  | smolagents        | Framework minimalista da Hugging Face para agentes com execução de código Python e ferramentas.                                     | 🟢 ATIVA      | Apache 2.0 |
+| 12  | MetaGPT           | Simula equipe de software com papéis (PM, arquiteto, engenheiro, QA) para automatizar desenvolvimento.                              | 🟡 ATENÇÃO    | MIT        |
+| 13  | AutoGPT           | Agente autônomo que quebra um objetivo em subtasks e executa em loop usando ferramentas e internet. Pioneiro do padrão.             | 🟡 ATENÇÃO    | MIT        |
+| 14  | BabyAGI           | Sistema que cria, prioriza e executa tarefas automaticamente com base em um objetivo. Evoluiu para framework de agentes funcionais. | 🟡 ATENÇÃO    | MIT        |
+| 15  | SuperAGI          | Plataforma para agentes autônomos com UI e ferramentas. Comunidade moderada.                                                        | 🟡 ATENÇÃO    | MIT        |
+| 16  | CAMEL-AI          | Framework para simulações, role-playing e colaboração entre agentes com research acadêmico (ICLR 2026).                             | 🟢 ATIVA      | MIT        |
+| 17  | Langroid          | Framework Python para agentes conversacionais com foco em uso de LLMs locais e tool use.                                            | 🟡 ATENÇÃO    | MIT        |
+| 18  | OpenAgents        | ⬜ REMOVIDA. Plataforma com agentes para dados e navegação web, mas sem evidência de manutenção ativa.                               | ⬜ IRRELEVANTE | ?          |
+| 19  | Haystack Agents   | Pipelines de busca, RAG e agentes para produção, mantidos pela deepset.ai. Mais focado em RAG que orquestração pura.                | 🟢 ATIVA      | Apache 2.0 |
+| 20  | DSPy              | Otimiza prompts e pipelines LLM tratando-os como programas, não como texto markdown. Stanford/NLP.                                  | 🟢 ATIVA      | Apache 2.0 |
 
 ---
 
