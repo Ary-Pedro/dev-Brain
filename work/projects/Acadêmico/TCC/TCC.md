@@ -11,7 +11,7 @@ customFields: []
 teamMembers: ["[[pedro cezar]]", "pedro vinicius"]
 savedViews: []
 createdAt: "2026-09-14T21:35:24.745Z"
-updatedAt: "2026-09-15T17:20:51.062Z"
+updatedAt: "2026-09-15T17:35:14.610Z"
 ---
 
 # lucide-shield-check TCC — Engenharia Criptográfica
@@ -21,7 +21,7 @@ Aplicação web para cliente final equilibrando Segurança, Qualidade de Softwar
 ## Tasks
 - [ ] [[fase-0-preparacao|Fase 0 — Preparação]]
 - [ ] [[fase-1-fundamentacao|Fase 1 — Fundamentação Teórica]]
-- [ ] [[fase-2-design|Fase 2 — Design e Arquitetura]]
-- [ ] [[fase-3-implementacao|Fase 3 — Implementação]]
+- [ ] [[fase-2-—-design-e-arquitetura|Fase 2 — Design e Arquitetura]]
+- [ ] [[fase-3-—-implementação|Fase 3 — Implementação]]
 - [ ] [[fase-4-testes|Fase 4 — Testes e Qualidade]]
 - [ ] [[fase-5-documentacao|Fase 5 — Documentação e Apresentação]]
