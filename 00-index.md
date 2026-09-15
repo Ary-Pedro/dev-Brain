@@ -75,6 +75,7 @@ Escolha estrutural datada e **imutável** (o POR QUÊ). Ver [[decisions/README\|
 - [[faculdade-alessandro]] — Java/Spring
 - [[faculdade-atvdd]] — integradora
 - [[meudinheiro-v2]] — Next.js/TS
+- [[tcc]] — Engenharia Criptográfica (Security by Design + Shift-Left + DevSecOps, 6 fases, 7 pontos de revisão)
 
 ## 🕸️ graph/ — graphify + camada semântica
 
