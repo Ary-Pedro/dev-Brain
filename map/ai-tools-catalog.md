@@ -56,7 +56,7 @@ tools_reviewed: true
 | 15  | SuperAGI          | Plataforma para agentes autônomos com UI e ferramentas. Comunidade moderada.                                                        | 🟡 ATENÇÃO    | MIT        |
 | 16  | CAMEL-AI          | Framework para simulações, role-playing e colaboração entre agentes com research acadêmico (ICLR 2026).                             | 🟢 ATIVA      | MIT        |
 | 17  | Langroid          | Framework Python para agentes conversacionais com foco em uso de LLMs locais e tool use.                                            | 🟡 ATENÇÃO    | MIT        |
-| 18  | OpenAgents        | ⬜ REMOVIDA. Plataforma com agentes para dados e navegação web, mas sem evidência de manutenção ativa.                               | ⬜ IRRELEVANTE | ?          |
+| 18 | OpenAgents | Plataforma de colaboração para agentes de IA. Workspace unificada onde agentes compartilham arquivos, browser e contexto. Launcher para gerenciar agentes e Network SDK para desenvolvedores. openagents-org é muito ativo (4k stars, 86 releases, última release há 4 dias). | 🟢 ATIVA | Apache 2.0 |
 | 19  | Haystack Agents   | Pipelines de busca, RAG e agentes para produção, mantidos pela deepset.ai. Mais focado em RAG que orquestração pura.                | 🟢 ATIVA      | Apache 2.0 |
 | 20  | DSPy              | Otimiza prompts e pipelines LLM tratando-os como programas, não como texto markdown. Stanford/NLP.                                  | 🟢 ATIVA      | Apache 2.0 |
 
