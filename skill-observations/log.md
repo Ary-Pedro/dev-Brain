@@ -51,3 +51,12 @@
 **Observation:** ~15% of listed tools are deprecated/inactive (AutoGen, Semantic Kernel, AutoGPT, BabyAGI, EasyOCR, Bark, Demucs, Flowise, TGI, GPT4All, Forge, Fooocus). ~10% are mis-categorized (Sentence Transformers as LLM serving, Transformers as inference, OpenRouter as local, LiteLLM as local, Graphify as coding agent, ControlNet/IP-Adapter as standalone, shadcn/Radix as app builders). License ambiguity is significant: n8n (fair-code), Typebot (Functional Source), Directus/Strapi/Medusa (source-available), Cal.com (private). The categorization needs restructuring into functional layers: infra/engine, framework/builder, app/frontend, security/governance.
 **Suggested skill:** task-observer — catalog maintenance should include periodic viability re-checks and license tagging.
 **Principle:** A tool catalog without viability scoring and license classification is a bookmark list, not a decision instrument. Each entry needs: viability (high/medium/low), license type (OSI OSSL/source-available/proprietary), maintenance status, and category confidence (strong/overlap/wrong).
+
+### Observation 7: Catalog rebuild completed with deprecation verification
+
+**Status:** ACTIONED (2026-09-15)
+**Date:** 2026-09-15
+**Context:** Reescrita completa do catálogo de ferramentas open-source no dev-Brain.
+**Observation:** Catálogo reescrito com campo Resumo objetivo para cada ferramenta. 27 ferramentas removidas por serem deprecadas/abandonadas/inativas (AutoGen, Semantic Kernel, AutoGPT, EasyOCR, Bark, Demucs, TGI, GPT4All, Flowise ARCHIVED, A1111 stalled, Forge stalled, Fooocus stalled, YaCy dead, Roo Code, Devika, Tabby archived, MCPJam, AutoMCP, MCP-SandboxScan, AgentTrust, MCPSHIELD, Pitfall Lab, Helicone adquirido, Mixpost dead). Ferramentas removidas confirmadas via websearch direto: Flowise (EOL Aug 31 2026), AutoGen (maintenance mode, MAF 1.0 successor), AUTOMATIC1111 (last release Feb 2025, no Flux, dev branch without merge). 252 ferramentas ativas remanescentes com resumo claro. Licença marcada para cada uma.
+**Suggested skill:** task-observer — catálogo precisa de revisão trimestral para manter validade de mercado.
+**Principle:** Um catálogo de ferramentas é vivo. Se não atualiza trimestralmente, vira lista de favoritos obsoleta, não instrumento de decisão.
