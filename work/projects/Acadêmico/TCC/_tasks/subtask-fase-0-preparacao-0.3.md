@@ -25,7 +25,7 @@ Subtask do projeto TCC — Engenharia Criptográfica
 
 ## 📚 Pesquisa
 
-Definir o escopo mínimo viável do produto é o passo mais estratégico desta fase. O MVP precisa ter apenas as funcionalidades essenciais que demonstrem o valor central da aplicação — o equilíbrio entre segurança, qualidade e experiência do usuário. Tudo o que é 'legal' mas não fundamental para validar o conceito deve ser adiado. O levantamento de requisitos é a primeira fase do ciclo de vida do desenvolvimento de software: é aqui que se decide o que o sistema precisa fazer, e todas as fases subsequentes são construídas sobre essa base. Um MVP bem definido evita escopo creep e permite validar o conceito rapidamente.
+Definir o escopo mínimo viável do produto é o passo mais estratégico desta fase. O MVP precisa ter apenas as funcionalidades essenciais que demonstrem o valor central da aplicação — o equilíbrio entre segurança, qualidade e experiência do usuário. Tudo o que é complementar mas não fundamental para validar o conceito deve ser adiado. O levantamento de requisitos é a primeira fase do ciclo de vida do desenvolvimento de software: é aqui que se decide o que o sistema precisa fazer, e todas as fases subsequentes são construídas sobre essa base. Um MVP bem definido evita escopo creep e permite validar o conceito com solidez.
 
 ## 🔧 Ferramentas relevantes
 

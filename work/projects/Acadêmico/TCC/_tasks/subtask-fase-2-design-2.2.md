@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Arquitetura de camadas**: frontend → backend → banco → segurança. Cada camada tem responsabilidade definida. O **DevSecOps** (notas.txt) exige que segurança esteja em cada camada, não só no final. O **SDLC** define Modelagem/Design como fase 2.
+A arquitetura em camadas estabelece fronteiras claras entre apresentação, lógica de domínio e persistência. O isolamento de responsabilidades impede vazamentos de abstração e garante que as regras de segurança sejam aplicadas de forma uniforme nas interfaces de entrada e saída de dados.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Grafana (observabilidade por camada), Semgrep (SAST por camada), Coolify (deploy)
+Grafana (monitoramento por componente arquitetural), Semgrep (inspeção de integridade arquitetural), Coolify (isolamento de serviços em containers)

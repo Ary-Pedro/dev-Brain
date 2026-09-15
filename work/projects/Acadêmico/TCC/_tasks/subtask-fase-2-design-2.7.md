@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Contratos de API**: cada endpoint tem método, URL, parâmetros, resposta esperada. Roles de acesso definidas. Validação de input em cada endpoint. O **Shift-Left** (notas.txt) exige que essas regras sejam definidas no design, não na implementação.
+A especificação dos contratos de API formaliza os esquemas de entrada e saída, tipagem estrita de parâmetros, status de resposta padronizados e validações na borda da aplicação, assegurando que requisições inválidas ou maliciosas sejam rejeitadas antes de alcançarem a camada de negócio.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Semgrep (SAST), OWASP ZAP (validação de API), Ruff/Biome (code quality)
+OpenAPI / Swagger (especificação dos contratos), Semgrep (validação de schemas de endpoint), OWASP ZAP (testes automatizados de API)

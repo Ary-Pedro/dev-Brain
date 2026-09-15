@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**CI/CD pipeline**: push → testes → deploy automático. Toda mudança passa por testes automáticos. O **DevSecOps** (notas.txt) exige automação em todas as etapas. Pipeline é a implementação prática de Shift-Left.
+O pipeline de integração e entrega contínua (CI/CD) automatiza a execução de linting, testes de unidade e integração, verificações de segurança e deploy para ambiente de homologação, garantindo um processo de entrega repetível e auditável.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-GitHub Actions/GitLab CI, Semgrep (SAST), Trivy (scan), Coolify (deploy)
+GitHub Actions / GitLab CI (orquestração do pipeline), Semgrep (gate de segurança estática), Trivy (gate de dependências), Coolify (deploy contínuo)

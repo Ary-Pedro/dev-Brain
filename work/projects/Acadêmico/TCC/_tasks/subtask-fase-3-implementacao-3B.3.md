@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Dashboard**: navegação intuitiva + confirmações em ações críticas + UX fluida. O **DevSecOps** (notas.txt) exige que ações perigosas tenham confirmação. O equilíbrio segurança-UX está aqui: ações críticas são seguras sem serem frustrantes.
+A área logada e dashboard oferecem navegação clara, carregamento eficiente de dados e confirmações explícitas antes de ações críticas ou irreversíveis, proporcionando uma experiência segura e sem surpresas para o usuário.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Playwright (testes de navegação), PostHog (analytics), Grafana (métricas)
+Playwright (testes de navegação e fluxos autenticados), PostHog (análise de ergonomia e uso), Grafana (telemetria de performance da UI)

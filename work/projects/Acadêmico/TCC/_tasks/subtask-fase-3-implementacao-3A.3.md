@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Sistema de autenticação**: bcrypt + JWT + refresh tokens + todos os cenários testados. Senhas nunca em plaintext. Tokens com expiração. O **Security by Design** (notas.txt) exige que a autenticação seja projetada desde o design, não adicionada depois.
+A implementação do subsistema de autenticação contempla rotas de registro, verificação de credenciais com hashing robusto, emissão de tokens JWT com expiração curta e mecanismos de rotação de refresh tokens, tratando exceções de forma segura sem expor dados internos.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Caddy (TLS), bcrypt (hashing), JWT (tokens), Semgrep (validação de auth)
+Caddy (proteção do endpoint de auth), bcrypt (derivação de chave de senha), JWT (manipulação de tokens seguros), Semgrep (inspeção de rotas de login)

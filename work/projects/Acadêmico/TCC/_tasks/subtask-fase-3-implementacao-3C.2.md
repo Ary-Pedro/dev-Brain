@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Rate limiting**: throttling de requisições, bloqueio de IP após tentativas excessivas, CAPTCHA quando necessário. Login com erros limitado. O **DevSecOps** (notas.txt) exige proteção contra abuso desde o deployment.
+A proteção contra abusos implementa rate limiting granular por endereço IP e por conta de usuário em rotas sensíveis como login e reset de senha, bloqueando requisições repetitivas de força bruta de forma automática.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Caddy (rate limiting built-in), OWASP ZAP (testes), Semgrep (SAST)
+Caddy (módulos de rate limit e filtragem), OWASP ZAP (simulação de ataques de repetição), Semgrep (auditoria de regras de contenção)

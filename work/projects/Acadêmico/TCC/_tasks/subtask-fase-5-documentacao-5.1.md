@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Introdução + fundamentação**: problema da aplicação web + revisão teórica (SDLC 6 fases, Security by Design, DevSecOps, Shift-Left). Escrito para leigo entender. O **Security by Design** e **Shift-Left** (notas.txt) são os conceitos centrais.
+A elaboração da introdução e fundamentação teórica contextualiza o problema da segurança na web moderna, articulando os princípios de Security by Design, Shift-Left e DevSecOps com embasamento técnico e clareza acadêmica.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Ruff (code quality), Semgrep (SAST), Trivy (scan) — ferramentas que fundamentam o texto
+Ferramentas de escrita e documentação técnica, Semgrep e Trivy (suporte com dados práticos coletados)

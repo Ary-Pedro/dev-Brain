@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**APIs CRUD com validação**: todo input validado, XSS/SQLi prevenidos. Mensagens de erro informativas. O **Shift-Left** (notas.txt) exige que validação de input seja definida no design da API, não na implementação.
+O desenvolvimento dos endpoints de negócio implementa validação estrita de esquemas em todas as entradas de dados, tratamento consistente de erros e serialização segura de respostas, prevenindo injeções e vazamentos involuntários de metadados.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Semgrep (SAST), OWASP ZAP (DAST), Ruff/Biome (code quality)
+Semgrep (detecção de vulnerabilidades em handlers), OWASP ZAP (testes de injeção de payload), Ruff ou Biome (padronização de serializers)

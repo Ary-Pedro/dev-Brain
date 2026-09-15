@@ -25,8 +25,8 @@ Subtask do projeto TCC — Engenharia Criptográfica
 
 ## 📚 Pesquisa
 
-DevSecOps é a aplicação prática da filosofia Security by Design dentro do fluxo de desenvolvimento moderno. O nome já expressa a ideia: Development + Security + Operations. É a evolução do DevOps, que já integrava quem desenvolve com quem coloca o sistema em produção, agora adicionando a Segurança como uma responsabilidade intrínseca de todo o time, em todas as etapas do processo. Não existe mais uma equipe de segurança separada que intervém apenas no final do ciclo. Em vez disso, a segurança é verificada automaticamente no código, nos testes, no deploy e na produção. Essa mentalidade transforma a segurança de um gargalo em uma faceta contínua do desenvolvimento, onde cada commit é uma oportunidade de verificar e garantir a integridade do sistema.
+DevSecOps integra a segurança de forma automatizada e contínua dentro do pipeline de entrega contínua. Em vez de gargalos manuais no final do desenvolvimento, a segurança atua como guardiã em cada alteração de código. Políticas de verificação estática, auditoria de dependências e testes de conformidade rodam de maneira transparente, garantindo confiabilidade nas entregas.
 
 ## 🔧 Ferramentas relevantes
 
-Pipeline de CI/CD com verificações automáticas, Semgrep (security checks integrados), Trivy (scan de dependências), Coolify (deploy automatizado)
+Pipeline de CI/CD automatizado, Semgrep (regras de segurança no pipeline), Trivy (varredura contínua de pacotes), Coolify (orquestração e deploy seguro)

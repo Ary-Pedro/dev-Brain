@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Setup do backend**: framework + dependências + linter/formatter + headers de segurança desde o primeiro dia. O **DevSecOps** (notas.txt) exige que segurança comece na configuração. O **SDLC** (notas.txt) coloca Implementação como fase 3.
+A configuração do ambiente de backend padroniza a estrutura do projeto, ferramental de análise estática de código, tipagem estrita e middleware de cabeçalhos de segurança, garantindo que o desenvolvimento siga convenções rígidas de qualidade e proteção desde o primeiro módulo.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Ruff/Biome (linter + formatter), Caddy (headers de segurança), Semgrep (SAST setup)
+Ruff ou Biome (formatação e linting estrito), Caddy (gerenciamento de entrada e terminação segura), Semgrep (regras de conformidade de código)

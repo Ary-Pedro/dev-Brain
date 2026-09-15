@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Logging de segurança**: logs de ações sensíveis + tentativas de login falhas. Logs imutáveis e acesso controlado. O **Security by Design** (notas.txt) exige auditoria desde o design. O **SDLC** (notas.txt) coloca isso na fase de Implementação.
+A infraestrutura de auditoria registra eventos relevantes como autenticações bem-sucedidas, tentativas inválidas e alterações administrativas em logs estruturados, omitindo dados sensíveis e credenciais para proteger a privacidade.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Grafana (visualização de logs), Trivy (scan), Semgrep (SAST)
+Grafana / Loki (centralização e visualização de eventos), Trivy (segurança do agente de logs), Semgrep (prevenção de logging de senhas)

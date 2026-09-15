@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Telas de autenticação**: login/registro com validação frontend + backend. Feedback visual claro. O **Security by Design** (notas.txt) exige que a segurança esteja presente na interface desde o design. UX invisível — segurança que não assusta.
+A construção das telas de autenticação oferece fluxos intuitivos de entrada e cadastro com validação em tempo real no cliente, mantendo mensagens de erro genéricas o suficiente para não revelar a existência de contas específicas.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Playwright (testes de autenticação), Penpot (prototipagem), Caddy (TLS)
+Playwright (testes de fluxos de login e cadastro), Penpot (especificação visual), Caddy (transporte autenticado com HTTPS)

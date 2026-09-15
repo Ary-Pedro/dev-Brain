@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Feedback de segurança**: mensagens claras quando segurança é exigida (2FA, senha forte). Não assustar — informar. O **UX** (notas.txt) exige que a segurança seja comunicada de forma amigável. Security by Design aplicado à interface.
+A comunicação de eventos de segurança traduz status técnicos em orientações claras e acessíveis para o usuário final, incentivando boas práticas de senha e informando sobre bloqueios temporários de forma construtiva e segura.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Playwright (testes de feedback), Penpot (prototipagem), PostHog (analytics)
+Playwright (validação de mensagens contextuais), Penpot (padronização de alertas e estados visuais), PostHog (avaliação da compreensão do usuário)

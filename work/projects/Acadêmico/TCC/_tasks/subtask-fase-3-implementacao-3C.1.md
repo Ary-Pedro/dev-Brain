@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Validação de input**: XSS, SQLi, CSRF prevenidos. Todo input validado + output sanitizado. O **Shift-Left** (notas.txt) exige que a prevenção seja desde o design da API, não na correção. OWASP Top 10 é a referência.
+Mecanismos de sanitização e validação de entrada operam de forma redundante no cliente e no servidor, aplicando prepared statements para banco de dados, sanitização contextual contra XSS e verificação de tokens anti-CSRF em mutações de estado.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Semgrep (SAST), OWASP ZAP (DAST), Ruff/Biome (code quality)
+Semgrep (análise estática contra injeções), OWASP ZAP (testes dinâmicos de carga maliciosa), Ruff ou Biome (verificação de parsers)

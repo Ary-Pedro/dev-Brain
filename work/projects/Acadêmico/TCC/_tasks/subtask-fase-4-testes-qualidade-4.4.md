@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Testes de performance**: carga crescente, tempo de resposta. App não degrada com 50+ usuários simultâneos. O **SDLC** (notas.txt) define Testes como fase 4. Performance é parte da qualidade de software.
+Os testes de carga avaliam a resiliência do sistema sob múltiplos acessos simultâneos, medindo tempos de resposta, consumo de memória e taxa de sucesso nas requisições para identificar possíveis gargalos arquiteturais.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Playwright (testes de carga), Grafana (métricas), Caddy (performance)
+Grafana / K6 (geração de carga e telemetria), Caddy (avaliação de vazão de requisições), Playwright (medição de tempo de resposta da interface)

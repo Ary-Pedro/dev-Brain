@@ -25,7 +25,7 @@ Subtask do projeto TCC — Engenharia Criptográfica
 
 ## 📚 Pesquisa
 
-A escolha da stack tecnológica deve ser justificada pela adequação às seis fases do ciclo de vida do desenvolvimento de software: levantamento de requisitos, modelagem e design, implementação, testes, deploy e manutenção. Cada camada da arquitetura — frontend, backend, banco de dados e segurança — exige ferramentas específicas que suportem todas essas etapas. A stack não é uma coleção aleatória de tecnologias: ela é desenhada para garantir que a segurança seja implementada desde o primeiro commit, que os testes sejam automatizados em todas as fases, e que o deploy seja consistente e reproduzível. A justificativa técnica de cada ferramenta é tão importante quanto a ferramenta em si.
+A escolha da stack tecnológica deve ser justificada pela adequação às seis fases do ciclo de vida do desenvolvimento de software: levantamento de requisitos, modelagem e design, implementação, testes, deploy e manutenção. Cada camada da arquitetura — frontend, backend, banco de dados e segurança — exige ferramentas específicas que suportem todas essas etapas. A stack não é uma coleção aleatória de tecnologias: ela é desenhada para garantir que a segurança seja implementada desde o primeiro commit, que os testes sejam automatizados em todas as fases, e que o deploy seja consistente e reproduzível. A justificativa técnica de cada ferramenta consolida a coerência do projeto.
 
 ## 🔧 Ferramentas relevantes
 

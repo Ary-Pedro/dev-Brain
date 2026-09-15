@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Modelagem de dados** = definir entidades, atributos e relações. Dados sensíveis precisam de proteção especial (encrypt). O **Security by Design** (notas.txt) aplica-se aqui: a modelagem já pensa em segurança. O **SDLC** (notas.txt) define Modelagem/Design como fase 2.
+A modelagem de dados estrutura as entidades do domínio identificando explicitamente o grau de sensibilidade de cada atributo. A definição do esquema conceitual e lógico estabelece quais campos exigem criptografia em repouso, políticas de retenção e isolamento de acesso, garantindo que o banco de dados seja resiliente por concepção.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Testcontainers (banco real nos testes), Caddy (segurança na camada de dados)
+Testcontainers (validação de schema em banco de teste real), Caddy (criptografia de tráfego), Semgrep (auditoria de regras de persistência)

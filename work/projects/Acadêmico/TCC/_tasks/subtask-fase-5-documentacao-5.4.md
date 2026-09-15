@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Diagramas e figuras**: arquitetura (4 camadas), fluxo de segurança, resultados dos testes. Cada diagrama explicado em texto. O **Security by Design** (notas.txt) é visualizado nos diagramas de arquitetura e fluxo.
+A elaboração de diagramas técnicos inclui representações da arquitetura em camadas, fluxo de autenticação e ciclo de vida de dados sensíveis, acompanhados de legendas e explicações textuais detalhadas.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Penpot (diagramas), Grafana (métricas visuais), Playwright (screenshots)
+Penpot (criação e exportação de diagramas arquiteturais), Grafana (capturas de telemetria estruturada)

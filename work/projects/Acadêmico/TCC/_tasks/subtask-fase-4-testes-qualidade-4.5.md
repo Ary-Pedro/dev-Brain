@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Testes de UX**: 3-5 pessoas usam o app sem instrução. Observar onde travam. O **UX** (notas.txt) é pilar central. Security by Design significa que a segurança não piora a usabilidade — validado com usuários reais.
+Os testes de usabilidade avaliam a interação de usuários com fluxos reais da aplicação, coletando impressões sobre clareza das mensagens, facilidade na autenticação e eficácia visual dos controles de segurança implementados.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Playwright (testes de usabilidade), Penpot (prototipagem), PostHog (analytics)
+Playwright (gravação e reprodução de cenários de uso), Penpot (revisão de padrões de feedback), PostHog (métricas de conclusão de tarefas)

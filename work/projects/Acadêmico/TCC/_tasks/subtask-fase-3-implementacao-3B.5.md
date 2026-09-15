@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Acessibilidade**: funciona sem mouse, teclado, leitor de tela, contraste adequado. O **UX** (notas.txt) define acessibilidade como pilar. O **SDLC** (notas.txt) coloca Implementação como fase 3 onde a a11y é validada.
+A implementação de acessibilidade garante conformidade com critérios WCAG, incluindo navegação integral por teclado, contraste apropriado de cores, foco visível e compatibilidade com leitores de tela em todos os formulários e botões.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Playwright (testes a11y), Penpot (design acessível), Semgrep (code quality)
+Playwright (automação de auditoria de acessibilidade), Penpot (regras de contraste de design), Semgrep (regras de marcação semântica)

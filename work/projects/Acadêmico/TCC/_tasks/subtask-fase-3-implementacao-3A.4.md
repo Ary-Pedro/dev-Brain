@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Autorização**: middleware de permissões + roles. Acesso negado quando role errada. O **DevSecOps** (notas.txt) exige que autorização seja responsabilidade de todos, não só de um endpoint. O **SDLC** (notas.txt) coloca Implementação como fase 3.
+A camada de autorização aplica middlewares de interceptação que validam os privilégios e papéis do usuário antes da execução de qualquer rotina de domínio, garantindo o princípio do menor privilégio em todos os recursos do sistema.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Semgrep (SAST), OWASP ZAP (validação de permissões), Trivy (scan)
+Semgrep (verificação estática de controle de acesso), OWASP ZAP (testes de elevação de privilégio), Trivy (auditoria de dependências de autorização)

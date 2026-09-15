@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Metodologia + implementação**: design, arquitetura, implementação, testes. Com diagramas, tabelas, capturas de tela. O **SDLC** (notas.txt) estrutura toda a documentação. O **DevSecOps** e **Shift-Left** são apresentados como prática aplicada.
+A seção de metodologia e implementação documenta detalhadamente as decisões arquiteturais tomadas, os padrões de camadas adotados, as tecnologias empregadas e o modo como as medidas de segurança e qualidade foram materializadas.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Playwright (screenshots), Grafana (métricas), Caddy (configuração), Penpot (diagramas)
+Penpot (diagramas conceituais), Playwright (evidências de execução de testes), Caddy (documentação de topologia de rede)

@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**HTTPS obrigatório**: TLS em toda a aplicação, HSTS, redirect HTTP→HTTPS. Sem exceções. O **Shift-Left** (notas.txt) exige que TLS seja configurado desde o primeiro dia, não como 'acréscimo' final.
+A configuração do servidor web impõe HTTPS em todas as rotas com certificados TLS gerados e renovados automaticamente, ativando HSTS para impedir conexões inseguras e aplicando headers de isolamento de contexto no navegador.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Caddy (TLS automático + HSTS), OWASP ZAP (validação), Semgrep (SAST)
+Caddy (automação completa de certificados e HSTS), OWASP ZAP (auditoria de cifra e certificados), Semgrep (validação de headers de resposta)

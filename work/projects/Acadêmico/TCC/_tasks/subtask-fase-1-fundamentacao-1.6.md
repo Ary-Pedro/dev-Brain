@@ -25,8 +25,8 @@ Subtask do projeto TCC — Engenharia Criptográfica
 
 ## 📚 Pesquisa
 
-Um dos maiores desafios do desenvolvimento web contemporâneo é implementar segurança sem degradar a experiência do usuário. O cenário ideal é aquele onde o usuário não percebe que está sendo protegido — a segurança é invisível, integrada de forma natural ao fluxo da aplicação. Exemplos práticos incluem login social, que combina conveniência com autenticação segura, e feedback visual que informa ao usuário por que uma ação de segurança é necessária, em vez de exibir alertas assustadores. Quando o sistema pede autenticação de dois fatores, o pedido deve ser claro e educativo, não ameaçador. O objetivo é que a segurança fortaleça a confiança do usuário em vez de criar barreiras frustrantes. Esse equilíbrio é testado e validado com usuários reais, não apenas com suposições de design.
+A harmonia entre segurança e experiência do usuário é alcançada quando os mecanismos de proteção são projetados para serem transparentes e não obstrutivos. Validações claras, autenticação fluida e comunicação transparente sobre o estado de segurança constroem confiança no usuário final sem impor atritos desnecessários ao fluxo de uso.
 
 ## 🔧 Ferramentas relevantes
 
-Playwright (testes de usabilidade com usuários reais), Penpot (prototipagem de interfaces seguras e acessíveis), PostHog (análise de comportamento), Grafana (métricas de experiência do usuário)
+Playwright (validação de fluxos e usabilidade), Penpot (design de interfaces acessíveis e claras), PostHog (análise de atrito e comportamento), Grafana (telemetria de experiência)

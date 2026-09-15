@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Banco de dados**: schema + migrations + encrypt de dados sensíveis. O **Security by Design** (notas.txt) exige que dados sensíveis tenham proteção desde o schema. O **SDLC** (notas.txt) define Modelagem/Design como base para a implementação.
+A criação do banco de dados e execução de migrações estruturam as tabelas com integridade referencial, índices otimizados para consultas críticas e tipos de dados preparados para receber conteúdo criptografado quando necessário.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Testcontainers (banco real), Caddy (TLS), Trivy (scan de deps do banco)
+Testcontainers (execução de migrações contra instâncias reais em testes), Caddy (conexões seguras ao banco), Trivy (varredura de drivers e conectores)

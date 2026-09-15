@@ -25,7 +25,7 @@ Subtask do projeto TCC — Engenharia Criptográfica
 
 ## 📚 Pesquisa
 
-Os três pilares que sustentam este TCC são interdependentes e devem ser tratados como um sistema único. Segurança significa aplicar a filosofia de Security by Design — prevenir vulnerabilidades no design é infinitamente mais barato e eficaz do que corrigi-las depois que o sistema já está em produção. Significa também adotar o DevSecOps, onde a segurança é responsabilidade de todos em todas as etapas do ciclo, não apenas de uma equipe especializada que intervém no final. Qualidade de software exige um ciclo de vida completo com testes automatizados, código limpo e revisão sistemática. UX engloba usabilidade, acessibilidade e performance — a interface deve ser intuitiva, funcional para todos e rápida. O equilíbrio entre esses pilares é o cerne do trabalho: segurança máxima sem sacrificar qualidade ou experiência do usuário.
+Os três pilares que sustentam este TCC são interdependentes e devem ser tratados como um sistema único. Segurança significa aplicar a filosofia de Security by Design — prevenir vulnerabilidades no design é infinitamente mais barato e eficaz do que corrigi-las depois que o sistema já está em produção. Significa também adotar o DevSecOps, onde a segurança é responsabilidade contínua em todas as etapas do ciclo, não apenas de uma auditoria isolada no final. Qualidade de software exige um ciclo de vida completo com testes automatizados, código limpo e revisão sistemática. UX engloba usabilidade, acessibilidade e performance — a interface deve ser intuitiva, funcional para todos e responsiva. O equilíbrio entre esses pilares é o cerne do trabalho: segurança máxima sem sacrificar a usabilidade.
 
 ## 🔧 Ferramentas relevantes
 

@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Testes unitários**: backend + frontend + cobertura > 80%. Testar login (correto/incorreto, usuário existe/não existe). O **SDLC** (notas.txt) define Testes como fase 4. O **DevSecOps** exige testes automáticos em toda a pipeline.
+A suíte de testes unitários isola funções de utilidade, cálculos de domínio, regras de negócio e validações de esquema, assegurando cobertura abrangente e detecção imediata de regressões comportamentais no código.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Vitest (test runner), Ruff (code quality), Semgrep (SAST), Playwright (E2E)
+Vitest (execução veloz de suítes de testes), Ruff (conformidade de código de testes), Semgrep (auditoria de cobertura e asserts)

@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Plano de criptografia**: onde usar hash (senhas), onde usar encrypt (dados sensíveis), onde usar JWT (autenticação), onde usar TLS (comunicação). O **SDLC** (notas.txt) planeja isso na fase de Design. Chaves gerenciadas com segurança, não hardcoded.
+O plano de criptografia especifica os algoritmos adequados para cada contexto: cifras simétricas modernas para dados sensíveis em repouso, funções de derivação para credenciais e protocolos de chave pública para assinaturas e transporte seguro. Inclui também o ciclo de vida e segregação das chaves criptográficas.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Caddy (TLS), bcrypt (hash), JWT (tokens), Semgrep (validação de criptografia)
+Caddy (gestão automatizada de certificados), bcrypt (hashing seguro), JWT (assinatura criptográfica de sessões), Semgrep (detecção de cifras obsoletas), Gitleaks (prevenção de vazamento de chaves)

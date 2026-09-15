@@ -25,8 +25,8 @@ Subtask do projeto TCC — Engenharia Criptográfica
 
 ## 📚 Pesquisa
 
-A pesquisa do estado da arte é o momento de posicionar este trabalho no contexto acadêmico e tecnológico mais amplo. Investigar TCCs e projetos relacionados sobre segurança em aplicações web permite identificar padrões, abordagens inovadoras e armadilhas comuns. O objetivo não é apenas listar o que já foi feito, mas entender o que funcionou, o que falhou e por quê. A inovação deste TCC reside na aplicação integrada dos conceitos de Security by Design, Shift-Left e DevSecOps em uma aplicação web voltada para o cliente final, com os três pilares — segurança, qualidade e UX — tratados como dimensões igualmente importantes. O diferencial é a abordagem holística: segurança não é um módulo separado, é a forma como todo o sistema é concebido.
+A análise do estado da arte examina como sistemas modernos conciliam arquiteturas resilientes, conformidade com padrões de segurança e interfaces intuitivas. O trabalho se diferencia ao aplicar de ponta a ponta os princípios de Security by Design, Shift-Left e DevSecOps em um ecossistema web completo com foco na experiência do cliente final.
 
 ## 🔧 Ferramentas relevantes
 
-Trivy, Semgrep, OWASP ZAP — ferramentas que validam a abordagem adotada e fundamentam os resultados práticos do projeto
+Trivy, Semgrep, OWASP ZAP — ferramental de suporte para validação empírica das práticas aplicadas

@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Protocolos de segurança web**: TLS (criptografia em trânsito), HSTS (forçar HTTPS), CSP (proteção contra XSS), CORS (controle de origem), rate limiting (proteção contra abuso). O **Shift-Left** (notas.txt) exige que esses protocolos sejam definidos no design, não na produção.
+O estabelecimento de protocolos de segurança web define a linha de defesa do tráfego: imposição de HTTPS com HSTS, políticas restritivas de Content Security Policy (CSP) contra injeções no cliente, controle estrito de CORS para APIs e limites de requisição para mitigar comportamentos abusivos.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Caddy (TLS + HSTS automático), OWASP ZAP (validação), Semgrep (CSP checks)
+Caddy (headers de segurança e TLS automático), OWASP ZAP (verificação de conformidade de cabeçalhos), Semgrep (regras de segurança de rede e transporte)

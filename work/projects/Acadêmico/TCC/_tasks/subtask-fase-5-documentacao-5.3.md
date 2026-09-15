@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Resultados + conclusão**: dados objetivos (cobertura de testes, vulnerabilidades encontradas/corrigidas, feedback de usuários). Lições aprendidas. Inovação do TCC: aplicar Security by Design + Shift-Left + DevSecOps em web app para cliente final.
+A análise de resultados consolida métricas objetivas de cobertura de testes, vulnerabilidades mitigadas, relatórios de varredura estática/dinâmica e observações de usabilidade, demonstrando o equilíbrio alcançado entre os pilares do projeto.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Grafana (dados de métricas), Trivy (vulnerabilidades), OWASP ZAP (resultados de pentest)
+Grafana (gráficos e métricas de desempenho), Trivy (relatórios finais de conformidade), OWASP ZAP (resultados de testes defensivos)

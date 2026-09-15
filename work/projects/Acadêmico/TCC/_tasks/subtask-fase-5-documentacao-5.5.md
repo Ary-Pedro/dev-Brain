@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Revisão e formatação ABNT**: formatação adequada, todas as referências citadas, consistência do documento. O **SDLC** (notas.txt) define Manutenção como fase 6 — a documentação é parte da manutenção do conhecimento.
+A revisão e normalização do texto final asseguram conformidade com normas técnicas, consistência terminológica, precisão de vocabulário e coesão entre os capítulos de fundamentação, desenvolvimento e conclusões.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Ruff (code quality), Semgrep (SAST), Trivy (scan) — para consistência de dados técnicos
+Ferramentas de revisão e análise textual, verificação de conformidade bibliográfica

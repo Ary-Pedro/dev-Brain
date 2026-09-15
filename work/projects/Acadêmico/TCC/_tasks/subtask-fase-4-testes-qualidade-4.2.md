@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Testes de integração**: fluxo completo login → ação → logout. O sistema como um todo, não função por função. O **SDLC** (notas.txt) coloca Testes como fase 4. O **Security by Design** exige que o fluxo inteiro seja seguro.
+Os testes de integração verificam a cooperação correta entre camadas: requisições HTTP disparadas a partir de clientes de teste, processamento por middlewares, interação com banco de dados real e validação de tokens retornados.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Playwright (E2E), Testcontainers (banco real), Caddy (TLS)
+Playwright (testes E2E de integração funcional), Testcontainers (instâncias reais de suporte), Caddy (validação de tráfego integrado)

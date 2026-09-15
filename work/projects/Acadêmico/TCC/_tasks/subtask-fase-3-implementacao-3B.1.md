@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Setup do frontend**: projeto + componentes consistentes + design system. O **DevSecOps** (notas.txt) exige que segurança comece no frontend também. O **SDLC** (notas.txt) coloca Implementação como fase 3.
+O setup do frontend organiza a árvore de componentes, bibliotecas de gerenciamento de estado e biblioteca visual padronizada, estabelecendo padrões seguros de renderização e escape de conteúdo dinâmico para evitar injeções no cliente.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Ruff/Biome (linter), Playwright (E2E), Semgrep (SAST frontend)
+Biome / ESLint (linting e segurança no frontend), Playwright (testes estruturais de interface), Semgrep (análise de dependências e componentes)

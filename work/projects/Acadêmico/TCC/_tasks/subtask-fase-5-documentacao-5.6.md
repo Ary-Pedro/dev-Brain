@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Apresentação oral**: slides Problema → Solução → Resultados → Inovação. Apresentar para 2-3 pessoas antes da defesa. O equilíbrio entre segurança, qualidade e UX é o grande diferencial. O TCC defende que segurança máxima não sacrifica qualidade nem UX.
+A estruturação da apresentação oral sintetiza o problema abordado, as premissas de engenharia aplicadas, os diferenciais da solução e os resultados obtidos, acompanhada de roteiro para demonstração prática do sistema.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Penpot (slides), Playwright (demonstração), Grafana (métricas para mostrar)
+Penpot (design de slides e materiais de apoio), Playwright (roteiro automatizado para demonstração ao vivo)

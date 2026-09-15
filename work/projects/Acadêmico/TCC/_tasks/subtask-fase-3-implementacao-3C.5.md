@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Testes de penetração**: OWASP ZAP scan, identificação e correção de vulnerabilidades. O **Security by Design** (notas.txt) exige que a prevenção seja contínua. O **Shift-Left** (notas.txt) significa que bugs são encontrados no código, não em produção.
+A execução de testes de intrusão e varreduras dinâmicas valida empiricamente a postura defensiva da aplicação, identificando possíveis desvios de configuração, vazamentos de cabeçalhos ou falhas de controle de acesso antes do deploy final.
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-OWASP ZAP (DAST principal), Trivy (scan de deps), Semgrep (SAST), Gitleaks (secrets)
+OWASP ZAP (DAST automatizado de ponta a ponta), Trivy (verificação de contêineres e imagens), Semgrep (inspeção complementar de código)

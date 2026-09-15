@@ -23,10 +23,10 @@ completed: ""
 
 Subtask do projeto TCC — Engenharia Criptográfica
 
-## 📚 Pesquisa (estado atual)
+## 📚 Pesquisa
 
-**Fluxo de autenticação**: login, registro, reset de senha, roles/permissions. Senhas com **bcrypt** (hash, nunca plaintext). Tokens **JWT** com expiração. O **Security by Design** (notas.txt) exige que a autenticação seja projetada desde o início, não adicionada depois.
+O fluxo de autenticação e autorização define o ciclo de vida da identidade do usuário: registro seguro, validação de credenciais com fator de custo apropriado, emissão de tokens de sessão efêmeros e renováveis, além do mapeamento de permissões granulares baseado em papéis (RBAC).
 
-## 🔧 Ferramentas relevantes do catálogo
+## 🔧 Ferramentas relevantes
 
-Caddy (TLS), bcrypt (hashing), JWT (tokens), Semgrep (validação de auth)
+Caddy (transporte protegido por TLS), bcrypt (hashing resiliente), JWT (padronização de claims e tokens), Semgrep (análise de controle de acesso)
