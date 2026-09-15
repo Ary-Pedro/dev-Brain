@@ -1,21 +1,30 @@
 ---
 pm-task: true
-projectId: "3lr4d144mu1rhrgp"
+projectId: 3lr4d144mu1rhrgp
 parentId:
-id: "fase-1-fundamentacao"
-title: "Fase 1 — Fundamentação Teórica"
-type: "task"
-status: "backlog"
-priority: "high"
-start: "2026-09-20"
+id: fase-1-fundamentacao
+title: Fase 1 — Fundamentação Teórica
+type: task
+status: backlog
+priority: high
+start: 2026-10-19
 due: ""
 progress: 0
-assignees: ["[[pedro cezar]]"]
+assignees:
+  - "[[pedro cezar]]"
 tags: []
-subtaskIds: ["t0106mu2v0206", "t0107mu2v0207", "t0108mu2v0208", "t0109mu2v0209", "t0110mu2v0210", "t0111mu2v0211", "t0112mu2v0212"]
-dependencies: ["fase-0-preparacao"]
-createdAt: "2026-09-15T00:00:00.000Z"
-updatedAt: "2026-09-15T17:54:16.845Z"
+subtaskIds:
+  - t0106mu2v0206
+  - t0107mu2v0207
+  - t0108mu2v0208
+  - t0109mu2v0209
+  - t0110mu2v0210
+  - t0111mu2v0211
+  - t0112mu2v0212
+dependencies:
+  - fase-0-preparacao
+createdAt: 2026-09-15T00:00:00.000Z
+updatedAt: 2026-09-15T22:16:16.850Z
 ---
 
 # Fase 1 — Fundamentação Teórica
