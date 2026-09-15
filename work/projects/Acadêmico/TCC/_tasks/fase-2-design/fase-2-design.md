@@ -11,7 +11,7 @@ start: "2026-09-25"
 due: ""
 progress: 0
 assignees: ["[[pedro cezar]]"]
-subtaskIds: ["2.1", "2.2", "2.3", "2.4", "2.5", "2.6", "2.7"]
+subtaskIds: ["t0113mu2v0213", "t0114mu2v0214", "t0115mu2v0215", "t0116mu2v0216", "t0117mu2v0217", "t0118mu2v0218", "t0119mu2v0219"]
 dependencies: ["fase-1-fundamentacao"]
 createdAt: "2026-09-15T00:00:00.000Z"
 updatedAt: "2026-09-15T00:00:00.000Z"

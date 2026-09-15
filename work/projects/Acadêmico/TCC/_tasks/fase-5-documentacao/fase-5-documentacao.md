@@ -11,7 +11,7 @@ start: "2026-10-25"
 due: ""
 progress: 0
 assignees: ["[[pedro cezar]]"]
-subtaskIds: ["5.1", "5.2", "5.3", "5.4", "5.5", "5.6"]
+subtaskIds: ["t0143mu2v0243", "t0144mu2v0244", "t0145mu2v0245", "t0146mu2v0246", "t0147mu2v0247", "t0148mu2v0248"]
 dependencies: ["fase-4-testes-qualidade"]
 createdAt: "2026-09-15T00:00:00.000Z"
 updatedAt: "2026-09-15T00:00:00.000Z"
