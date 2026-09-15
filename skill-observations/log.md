@@ -42,3 +42,12 @@
 **Context:** Sessão de revisão do PDF anotado do projeto a-naty (Microscópio Virtual EIC). Reposicionamento de marcadores em imagens 21 (osso-compacto) e 24-27 (esfregaço-sanguíneo) com base em anotações manuscritas do PDF.
 **Observation:** Quando o especialista (Naty) não está disponível para fornecer coordenadas exatas, a análise de densidade de bordas via PIL/Pillow em crops zoom 2x pode fornecer posições aproximadas viáveis para hotspots em imagens histológicas. A abordagem funciona bem para estruturas com alto contraste de textura (sistemas de Havers no osso compacto, células em esfregaço sanguíneo), mas pode falhar em regiões de baixo contraste ou textura homogênea.
 **Suggested skill:** task-observer — para futuras sessões de revisão de PDF anotado, automatizar a análise de coordenadas via edge-density detection.
+
+### Observation 6: Market validation reveals significant categorization and viability issues
+
+**Status:** OPEN
+**Date:** 2026-09-15
+**Context:** Validating 276 open-source tools across 15 categories for dev-Brain catalog. Parallel web research across all categories revealed viability, licensing, and cohesion problems.
+**Observation:** ~15% of listed tools are deprecated/inactive (AutoGen, Semantic Kernel, AutoGPT, BabyAGI, EasyOCR, Bark, Demucs, Flowise, TGI, GPT4All, Forge, Fooocus). ~10% are mis-categorized (Sentence Transformers as LLM serving, Transformers as inference, OpenRouter as local, LiteLLM as local, Graphify as coding agent, ControlNet/IP-Adapter as standalone, shadcn/Radix as app builders). License ambiguity is significant: n8n (fair-code), Typebot (Functional Source), Directus/Strapi/Medusa (source-available), Cal.com (private). The categorization needs restructuring into functional layers: infra/engine, framework/builder, app/frontend, security/governance.
+**Suggested skill:** task-observer — catalog maintenance should include periodic viability re-checks and license tagging.
+**Principle:** A tool catalog without viability scoring and license classification is a bookmark list, not a decision instrument. Each entry needs: viability (high/medium/low), license type (OSI OSSL/source-available/proprietary), maintenance status, and category confidence (strong/overlap/wrong).
