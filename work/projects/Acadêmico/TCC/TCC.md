@@ -5,13 +5,13 @@ title: "TCC — Engenharia Criptográfica"
 description: "Aplicação web para cliente final equilibrando Segurança, Qualidade de Software e UX. Security by Design + Shift-Left + DevSecOps."
 color: "#8b72be"
 icon: "lucide-shield-check"
-taskIds: ["fase-0-preparacao", "fase-1-fundamentacao", "fase-2-design", "fase-3-implementacao", "fase-4-testes-qualidade", "fase-5-documentacao"]
+taskIds: ["fase-0-preparacao", "fase-1-fundamentacao", "fase-2-design", "fase-3-implementacao", "fase-4-testes-qualidade", "fase-5-documentacao", "14dpldwemu2vb1sa"]
 parent: "[[work/projects/Acadêmico/Acadêmico]]"
 customFields: []
 teamMembers: ["[[pedro cezar]]", "pedro vinicius"]
 savedViews: []
 createdAt: "2026-09-14T21:35:24.745Z"
-updatedAt: "2026-09-15T16:01:14.485Z"
+updatedAt: "2026-09-15T16:10:37.510Z"
 ---
 
 # lucide-shield-check TCC — Engenharia Criptográfica
@@ -20,8 +20,9 @@ Aplicação web para cliente final equilibrando Segurança, Qualidade de Softwar
 
 ## Tasks
 - [ ] [[fase-0-—-preparação|Fase 0 — Preparação]]
-- [ ] [[fase-1-fundamentacao|Fase 1 — Fundamentação Teórica]]
+- [ ] [[fase-1-—-fundamentação-teórica|Fase 1 — Fundamentação Teórica]]
 - [ ] [[fase-2-design|Fase 2 — Design e Arquitetura]]
 - [ ] [[fase-3-implementacao|Fase 3 — Implementação]]
 - [ ] [[fase-4-testes|Fase 4 — Testes e Qualidade]]
 - [ ] [[fase-5-documentacao|Fase 5 — Documentação e Apresentação]]
+- [ ] [[new-task|New Task]]

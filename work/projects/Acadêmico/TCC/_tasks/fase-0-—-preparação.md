@@ -12,10 +12,10 @@ due: ""
 progress: 0
 assignees: ["[[pedro cezar]]"]
 tags: []
-subtaskIds: []
+subtaskIds: ["o17ra5m5mu2va56f"]
 dependencies: []
 createdAt: "2026-09-15T00:00:00.000Z"
-updatedAt: "2026-09-15T16:01:14.475Z"
+updatedAt: "2026-09-15T16:09:16.793Z"
 ---
 
 # Fase 0 — Preparação
@@ -61,3 +61,6 @@ Definir o que vai ser construído e por quê.
 - Lista de funcionalidades priorizadas
 
 Project: [[TCC|TCC — Engenharia Criptográfica]]
+
+## Subtasks
+- [ ] [[falta-subtask|falta subtask]]

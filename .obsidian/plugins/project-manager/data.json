@@ -10,6 +10,13 @@
   "ganttWeekLabel": "weekNumber",
   "statuses": [
     {
+      "id": "backlog",
+      "label": "Backlog",
+      "color": "#6b7280",
+      "icon": "",
+      "complete": false
+    },
+    {
       "id": "todo",
       "label": "To Do",
       "color": "#8a94a0",

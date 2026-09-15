@@ -1,21 +1,21 @@
 ---
 pm-task: true
 projectId: "3lr4d144mu1rhrgp"
-parentId: "3lr4d144mu1rhrgp"
+parentId:
 id: "fase-1-fundamentacao"
 title: "Fase 1 — Fundamentação Teórica"
-type: task
-status: backlog
-priority: high
+type: "task"
+status: "backlog"
+priority: "high"
 start: "2026-09-20"
 due: ""
 progress: 0
 assignees: ["[[pedro cezar]]"]
-subtaskIds: ["1.1", "1.2", "1.3", "1.4", "1.5", "1.6", "1.7"]
+tags: []
+subtaskIds: []
 dependencies: ["fase-0-preparacao"]
 createdAt: "2026-09-15T00:00:00.000Z"
-updatedAt: "2026-09-15T00:00:00.000Z"
-completed: ""
+updatedAt: "2026-09-15T16:09:27.529Z"
 ---
 
 # Fase 1 — Fundamentação Teórica
@@ -50,3 +50,5 @@ completed: ""
 - Tabela de dados × proteção
 - Estado da arte comparativo
 - Definição da inovação do TCC
+
+Project: [[TCC|TCC — Engenharia Criptográfica]]
