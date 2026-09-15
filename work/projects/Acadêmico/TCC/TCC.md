@@ -11,7 +11,7 @@ customFields: []
 teamMembers: ["[[pedro cezar]]", "pedro vinicius"]
 savedViews: []
 createdAt: "2026-09-14T21:35:24.745Z"
-updatedAt: "2026-09-15T16:50:55.523Z"
+updatedAt: "2026-09-15T17:20:51.062Z"
 ---
 
 # lucide-shield-check TCC — Engenharia Criptográfica
@@ -19,7 +19,7 @@ updatedAt: "2026-09-15T16:50:55.523Z"
 Aplicação web para cliente final equilibrando Segurança, Qualidade de Software e UX. Security by Design + Shift-Left + DevSecOps.
 
 ## Tasks
-- [ ] [[fase-0-—-preparação|Fase 0 — Preparação]]
+- [ ] [[fase-0-preparacao|Fase 0 — Preparação]]
 - [ ] [[fase-1-fundamentacao|Fase 1 — Fundamentação Teórica]]
 - [ ] [[fase-2-design|Fase 2 — Design e Arquitetura]]
 - [ ] [[fase-3-implementacao|Fase 3 — Implementação]]
