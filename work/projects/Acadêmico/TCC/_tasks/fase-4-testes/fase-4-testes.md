@@ -5,7 +5,7 @@ parentId: "3lr4d144mu1rhrgp"
 id: "fase-4-testes-qualidade"
 title: "Fase 4 — Testes e Qualidade"
 type: task
-status: pending
+status: backlog
 priority: high
 start: "2026-10-10"
 due: ""
@@ -20,59 +20,30 @@ completed: ""
 
 # Fase 4 — Testes e Qualidade
 
-## Objetivo
-Validar que a aplicação é segura, funciona bem e tem boa UX.
+## Afazeres
 
-## Tasks
+- [ ] 4.1 Testes unitários: backend + frontend + cobertura > 80% + login com cenário correto/incorreto
+- [ ] 4.2 Testes de integração: fluxo completo login → ação → logout
+- [ ] 4.3 Testes de segurança: SAST (Semgrep) + Trivy + analisar cada alerta: ignorar ou corrigir
+- [ ] 4.4 Testes de performance: carga crescente + app não degrada com 50+ usuários
+- [ ] 4.5 Testes de UX: 3-5 pessoas usam o app sem instrução + documentar cada problema
+- [ ] 4.6 Code review: todo o código + código legível? funções pequenas? sem duplicação?
+- [ ] 4.7 CI/CD: pipeline push → testes → deploy + todo commit roda tudo sozinho
+- [ ] 4.8 VALIDAÇÃO: cobertura >80%? fluxo funciona? sem vulnerabilidades? sem degradação? UX ok? código limpo? pipeline funciona?
 
-### 4.1 — Testes Unitários (5 dias)
-- **Fazer**: Testes unitários backend + frontend
-- **Qualidade**: Cobertura de código > 80%
-- **Prática**: Testar login (correto/incorreto, usuário existe/não existe)
+## Ponto de Revisão
 
-### 4.2 — Testes de Integração (3 dias)
-- **Fazer**: Fluxos completos: login → ação → logout
-- **Qualidade**: Fluxo inteiro funciona do início ao fim
-- **Prática**: Simular caminho de usuário real
-
-### 4.3 — Testes de Segurança Automatizados (3 dias)
-- **Fazer**: SAST (Semgrep), análise de dependências (Trivy)
-- **Segurança**: Nenhuma vulnerabilidade crítica? Dependencies atualizadas?
-- **Prática**: Analisar cada alerta: ignorar (justificado) ou corrigir
-
-### 4.4 — Testes de Performance (2 dias)
-- **Fazer**: Testar sob carga: usuários simultâneos, tempo de resposta
-- **Qualidade**: App não degrada com 50+ usuários simultâneos?
-- **Prática**: Testar com crescente número de usuários
-
-### 4.5 — Testes de UX / Usabilidade (2 dias)
-- **Fazer**: Teste com usuários reais: "use o app sem instrução"
-- **UX**: Observar onde travam, anotar problemas
-- **Prática**: Testar com 3-5 pessoas, documentar cada problema
-
-### 4.6 — Code Review e Refatoração (2 dias)
-- **Fazer**: Revisar todo o código, corrigir problemas
-- **Qualidade**: Código legível, funções pequenas, sem duplicação
-- **Prática**: Revisar cada arquivo: "alguém que não conhece o projeto entende?"
-
-### 4.7 — CI/CD Pipeline (1 dia)
-- **Fazer**: Pipeline automático: push → testes → deploy
-- **Qualidade**: Toda mudança passa por testes automáticos?
-- **Prática**: Fazer um commit e verificar se o pipeline roda tudo sozinho
-
-## ✅ PONTO DE REVISÃO 4
-
-1. Testes unitários: Cobertura >80%? Testes passando?
-2. Testes de integração: Fluxo inteiro funciona?
-3. Testes de segurança: Nenhuma vulnerabilidade crítica? Dependencies atualizadas?
-4. Performance: App não degrada com carga razoável?
-5. UX: Usuários reais conseguem usar sem ajuda?
-6. Code review: Código legível? Sem duplicação? Funções pequenas?
-7. CI/CD: Todo push roda testes automaticamente?
+- [ ] Testes unitários: cobertura >80%? testes passando?
+- [ ] Testes de integração: fluxo inteiro funciona do início ao fim?
+- [ ] Testes de segurança: nenhuma vulnerabilidade crítica? dependencies atualizadas?
+- [ ] Performance: app não degrada com carga razoável?
+- [ ] UX: usuários reais conseguem usar sem ajuda?
+- [ ] Code review: código legível? sem duplicação? funções pequenas?
+- [ ] CI/CD: todo push roda testes automaticamente?
 
 **Se algo falhar → corrigir antes da documentação.**
 
-## Documentação Gerada
+## Entregáveis
 - Resultados de testes (screenshots, relatórios)
 - Relatório de cobertura
 - Resultados SAST/Trivy + correções

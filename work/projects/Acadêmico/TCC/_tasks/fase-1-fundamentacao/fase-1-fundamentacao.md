@@ -5,7 +5,7 @@ parentId: "3lr4d144mu1rhrgp"
 id: "fase-1-fundamentacao"
 title: "Fase 1 — Fundamentação Teórica"
 type: task
-status: pending
+status: backlog
 priority: high
 start: "2026-09-20"
 due: ""
@@ -20,66 +20,30 @@ completed: ""
 
 # Fase 1 — Fundamentação Teórica
 
-## Objetivo
-Base intelectual para justificar TODAS as decisões técnicas do TCC.
+## Afazeres
 
-## Tasks
+- [ ] 1.1 Estudar SDLC: 6 fases + escrever como cada se aplica ao MEU projeto
+- [ ] 1.2 Estudar Security by Design: texto + 3 exemplos de decisões do projeto que seguem essa filosofia
+- [ ] 1.3 Estudar DevSecOps: diagrama de quem faz o quê em cada etapa do fluxo
+- [ ] 1.4 Estudar Shift-Left: onde a segurança entrava antes vs. onde entra agora
+- [ ] 1.5 Estudar criptografia aplicada: TL, hashing, JWT, OAuth2 + tabela tipo de dado → proteção
+- [ ] 1.6 Estudar UX + segurança: 5 conflitos entre segurança e UX e como resolver cada
+- [ ] 1.7 Estado da arte: 5-10 TCCs relacionados + tabela comparativa + o que meu projeto faz diferente
+- [ ] 1.8 Validar: todos os 7 conceitos aplicáveis ao projeto? inovação clara?
 
-### 1.1 — SDLC e o Ciclo de Vida do Software (2 dias)
-- **Estudar**: 6 fases do SDLC: Levantamento → Design → Implementação → Testes → Deploy → Manutenção
-- **Aplicar**: Para cada fase, escrever como SE APLICA ao projeto
-- **Entregável**: Tabela: 6 fases × aplicação no projeto
-- **Prática**: Mapear onde cada fase entra no fluxo real
+## Ponto de Revisão
 
-### 1.2 — Security by Design (2 dias)
-- **Estudar**: Filosofia de projetar segurança desde o primeiro dia
-- **Aplicar**: Para cada decisão de design, perguntar: "é seguro por design?"
-- **Entregável**: Texto + 3 exemplos de decisões de design do projeto que seguem essa filosofia
-- **Prática**: Analisar 3 decisões de design: seguro por design ou segurança adicionada depois?
-
-### 1.3 — DevSecOps (2 dias)
-- **Estudar**: Evolução DevOps → DevSecOps. Segurança como responsabilidade de todos
-- **Aplicar**: Mapear quem faz o quê em cada etapa
-- **Entregável**: Diagrama: quem faz o quê em cada etapa
-- **Prática**: Diagrama mostrando onde a segurança entra em cada etapa
-
-### 1.4 — Shift-Left (2 dias)
-- **Estudar**: Mover verificações de segurança para o início do ciclo
-- **Aplicar**: Onde no projeto é possível "shiftar" verificações para o início?
-- **Entregável**: Texto + diagrama: onde era antes vs. onde é agora
-- **Prática**: Para cada fase do SDLC: marcar "verificação aqui?" ou "poderia ter verificado aqui?"
-
-### 1.5 — Criptografia Aplicada a Web (3 dias)
-- **Estudar**: TLS/HTTPS, hashing (bcrypt), JWT, OAuth2, simétrica vs. assimétrica
-- **Aplicar**: Para cada tipo de dado na app, definir: qual proteção usar?
-- **Entregável**: Tabela: tipo de dado → tipo de proteção → justificativa
-- **Prática**: Implementar login com bcrypt + JWT (mesmo que teste)
-
-### 1.6 — UX e Segurança Juntas (2 dias)
-- **Estudar**: Como implementar segurança sem frustrar o usuário
-- **Aplicar**: Exemplos: login social (seguro + fácil), feedback informativo
-- **Entregável**: Texto + 5 situações onde segurança e UX entram em conflito + solução para cada
-- **Prática**: Listar 5 conflitos segurança vs. UX e como resolver cada um
-
-### 1.7 — Estado da Arte (3 dias)
-- **Estudar**: 5-10 TCCs/projetos sobre segurança em web apps
-- **Aplicar**: O que cada um fez de certo/errado? O que seu projeto faz diferente?
-- **Entregável**: Tabela comparativa dos trabalhos relacionados
-- **Prática**: Escrever: "o que torna meu TCC diferente dos outros?"
-
-## ✅ PONTO DE REVISÃO 1
-
-1. SDLC: Consigo explicar cada fase aplicada ao MEU projeto?
-2. Security by Design: Consigo apontar 3 decisões que seguem essa filosofia?
-3. DevSecOps: Consigo desenhar quem faz o quê em cada etapa?
-4. Shift-Left: Consigo mostrar onde a segurança entrou ANTES do código?
-5. Criptografia: Consigo justificar por que uso hash vs encrypt para senhas?
-6. UX: Consigo listar 3 tradeoffs segurança vs. UX e como resolveu cada um?
-7. Inovação: Consigo responder "o que torna meu projeto diferente?"
+- [ ] SDLC: explicar cada fase aplicada ao projeto?
+- [ ] Security by Design: apontar 3 decisões que seguem essa filosofia?
+- [ ] DevSecOps: desenhar quem faz o quê?
+- [ ] Shift-Left: mostrar onde a segurança entrou ANTES do código?
+- [ ] Criptografia: justificar hash vs encrypt para senhas?
+- [ ] UX: listar 3 tradeoffs segurança vs. UX e como resolveu?
+- [ ] Inovação: responder "o que torna meu TCC diferente?"
 
 **Se qualquer resposta for "não" → volta à task correspondente, refaça, re-teste.**
 
-## Documentação Gerada
+## Entregáveis
 - Tabelas SDLC aplicadas ao projeto
 - Textos fundamentais (1.1-1.6)
 - Diagrama de fluxo de segurança

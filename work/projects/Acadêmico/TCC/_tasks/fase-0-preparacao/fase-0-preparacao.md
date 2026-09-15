@@ -5,7 +5,7 @@ parentId: "3lr4d144mu1rhrgp"
 id: "fase-0-preparacao"
 title: "Fase 0 — Preparação"
 type: task
-status: pending
+status: backlog
 priority: high
 start: "2026-09-15"
 due: ""
@@ -20,42 +20,26 @@ completed: ""
 
 # Fase 0 — Preparação
 
-## Objetivo
-Definir o que vai ser construído e por quê.
+## Afazeres
 
-## Tasks
+- [ ] 0.1 Escrever 1 parágrafo sem jargão: qual problema a app resolve pro cliente?
+- [ ] 0.2 Listar 3 perfis de usuários: quem são, o que precisam, o que têm medo
+- [ ] 0.3 Priorizar MVP: o que é essencial vs. o que é "legal"
+- [ ] 0.4 Definir o que segurança, qualidade e UX significam para ESTE projeto
+- [ ] 0.5 Escolher stack e justificar por que essa
+- [ ] 0.6 Validar: problema claro? usuários mapeados? MVP < 5 funções? stack faz sentido? pilares definidos?
 
-### 0.1 Definir o problema (1 dia)
-- Escrever 1 parágrafo sem jargão técnico sobre qual problema a app resolve para o cliente
-- **Prática**: ✍️ Escrita
+## Ponto de Revisão
 
-### 0.2 Mapear os usuários (1 dia)
-- Listar 3 perfis de usuários com: quem são, o que precisam, o que têm medo
-- **Prática**: 🧠 Análise de personas
+- [ ] Problema explicável a um leigo?
+- [ ] Usuários pensados com seus medos?
+- [ ] MVP tem menos de 5 funcionalidades?
+- [ ] Stack escolhida condiz com o que domina?
+- [ ] Os 3 pilares são específicos para este projeto?
 
-### 0.3 Listar funcionalidades mínimas — MVP (1 dia)
-- Priorizar: o que é essencial vs. o que é "legal"
-- **Prática**: 📋 Priorização
+**Se não → volta e refaça.**
 
-### 0.4 Definir os 3 pilares do projeto (1 dia)
-- Escrever: o que segurança significa AQUI, qualidade AQUI, UX AQUI
-- **Prática**: 🎯 Definição de escopo
-
-### 0.5 Escolher stack tecnológica (1 dia)
-- Justificar: por que essa framework/library/language
-- **Prática**: 🔍 Pesquisa comparativa
-
-## ✅ PONTO DE REVISÃO 0
-
-- [ ] Problema claro para explicar a um leigo?
-- [ ] Usuários mapeados com medos e frustrações?
-- [ ] MVP com menos de 5 funcionalidades?
-- [ ] Stack escolhida faz sentido com o que domina?
-- [ ] Os 3 pilares estão definidos para ESTE projeto?
-
-**Se não → volta à task e refaça.**
-
-## Documentação Gerada
-- Documento de visão (1-2 páginas)
+## Entregáveis
+- Documento de visão curto (1-2 páginas)
 - Lista de personas
 - Lista de funcionalidades priorizadas

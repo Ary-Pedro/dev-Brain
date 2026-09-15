@@ -5,7 +5,7 @@ parentId: "3lr4d144mu1rhrgp"
 id: "fase-5-documentacao"
 title: "Fase 5 — Documentação e Apresentação"
 type: task
-status: pending
+status: backlog
 priority: high
 start: "2026-10-25"
 due: ""
@@ -20,46 +20,29 @@ completed: ""
 
 # Fase 5 — Documentação e Apresentação
 
-## Objetivo
-Transformar todo o trabalho em documento acadêmico e apresentação.
+## Afazeres
 
-## Tasks
+- [ ] 5.1 Redação: introdução do problema + revisão teórica (SDLC, Security by Design, DevSecOps, Shift-Left) — escrever para leigo
+- [ ] 5.2 Redação: design, arquitetura, implementação, testes + incluir diagramas, tabelas, capturas
+- [ ] 5.3 Redação: resultados dos testes, análise de segurança, lições aprendidas, conclusão — dados objetivos
+- [ ] 5.4 Diagramas: arquitetura, fluxo de segurança, resultados + cada diagrama explicado em texto
+- [ ] 5.5 Revisão: formatação ABNT + referências + ler o documento completo sem pular nada
+- [ ] 5.6 Slides: Problema → Solução → Resultados → Inovação + apresentar para 2-3 pessoas
+- [ ] 5.7 VALIDAÇÃO: leigo entende? conceitos aplicados ao projeto? diagramas existem? dados sustentam conclusões? inovação clara? ABNT correto? slides funcionam?
 
-### 5.1 — Redação do TCC — Introdução + Fundamentação (3 dias)
-- **Fazer**: Texto acadêmico: introdução do problema + revisão teórica (SDLC, Security by Design, DevSecOps, Shift-Left)
-- **Prática**: Escrever para leitor que NÃO conhece o tema
+## Ponto de Revisão
 
-### 5.2 — Redação do TCC — Metodologia + Implementação (3 dias)
-- **Fazer**: Texto acadêmico: design, arquitetura, implementação, testes
-- **Prática**: Incluir diagramas, tabelas, capturas de tela
+- [ ] Introdução: alguém que não conhece entende o problema e solução?
+- [ ] Fundamentação: conceitos aplicados ao projeto (não genéricos)?
+- [ ] Metodologia: design e implementação documentados com diagramas?
+- [ ] Resultados: dados objetivos sustentam as conclusões?
+- [ ] Conclusão: lições aprendidas reais? inovação clara?
+- [ ] Referências: todas citadas? formato ABNT correto?
+- [ ] Apresentação: alguém que ouviu uma vez entende o projeto?
 
-### 5.3 — Redação do TCC — Resultados + Conclusão (2 dias)
-- **Fazer**: Resultados dos testes, análise de segurança, lições aprendidas, conclusão
-- **Prática**: Dados objetivos: cobertura, vulnerabilidades, feedback de usuários
+**Se não → refazer o que falhar.**
 
-### 5.4 — Diagramas e Figuras (2 dias)
-- **Fazer**: Diagramas de arquitetura, fluxo de segurança, resultados
-- **Prática**: Cada diagrama explicado em texto
-
-### 5.5 — Revisão e Formatação Final (2 dias)
-- **Fazer**: Formatação ABNT, referências, consistência do documento
-- **Prática**: Ler o documento completo do início ao fim sem pular nada
-
-### 5.6 — Apresentação Oral (1 dia)
-- **Fazer**: Slides: Problema → Solução → Resultados → Inovação
-- **Prática**: Apresentar para 2-3 pessoas antes da defesa
-
-## ✅ PONTO DE REVISÃO 5
-
-1. Introdução: Alguém que não conhece entende o problema e solução?
-2. Fundamentação: Conceitos aplicados ao projeto (não genéricos)?
-3. Metodologia: Design e implementação documentados com diagramas?
-4. Resultados: Dados objetivos sustentam as conclusões?
-5. Conclusão: Lições aprendidas reais? Inovação clara?
-6. Referências: Todas citadas? Formato ABNT correto?
-7. Apresentação: Alguém que ouviu uma vez entende o projeto?
-
-### 📌 Documentação Final
+## Entregáveis
 - TCC completo em formato ABNT
 - Apresentação de slides
 - Código fonte organizado
