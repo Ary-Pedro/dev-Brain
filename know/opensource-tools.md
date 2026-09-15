@@ -8,13 +8,14 @@ audience: both
 source: human
 status: active
 confidence: high
-last_verified: 2026-08-15
+last_verified: 2026-09-15
 token_policy: summary-first
 ---
 
 # Ferramentas Open Source
 
 > Catálogo de ferramentas open source versáteis para qualquer projeto.
+> **Versão completa e market-validada (276 ferramentas, 15 categorias)**: [[ai-tools-catalog]]
 
 ## Web Development
 
@@ -42,8 +43,11 @@ token_policy: summary-first
 ## AI/ML
 
 - **LangChain** - LLM apps
+- **LangGraph** - Agent orchestration (see catalog)
 - **LLama.cpp** - Local inference
+- **Ollama** - Local LLM runner
 - **Hugging Face** - Models
+- **vLLM** - LLM serving
 - **OpenAI** - API
 
 ## Tools
@@ -51,3 +55,7 @@ token_policy: summary-first
 - **Git** - Version control
 - **VS Code** - Editor
 - **Obsidian** - Knowledge base
+
+## See Also
+
+- [[ai-tools-catalog]] — Catálogo completo de 276 ferramentas open source validadas pelo mercado (2026-09-15)

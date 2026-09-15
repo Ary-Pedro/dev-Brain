@@ -63,6 +63,9 @@ Escolha estrutural datada e **imutável** (o POR QUÊ). Ver [[decisions/README\|
 
 ## 🗺️ map/ — Inventário do devSpace
 
+### catálogo — Ferramentas Open Source (market-validated)
+- [[ai-tools-catalog]] — **276 ferramentas** em 15 categorias, validadas via pesquisa de mercado 2026-09-15. Inclui viabilidade, licença, coesão e matriz de decisão.
+
 ### mailerWeb (universo — domínio em `mailerweb-brain`)
 - [[mailerweb-panel-v2]] — Django 5 multi-tenant (brain de domínio: `mailerweb-brain`)
 - [[mailerweb-portal]] · [[theds-panel]] · [[wiks]]
