@@ -1,11 +1,21 @@
 ---
+pm-task: true
+projectId: "3lr4d144mu1rhrgp"
+parentId: "3lr4d144mu1rhrgp"
+id: "fase-3-implementacao"
+title: "Fase 3 — Implementação"
 type: task
-parent: "[[work/projects/Acadêmico/TCC/TCC]]"
-phase: fase-3-implementacao
-tags: [tcc, implementacao, backend, frontend, segurança]
 status: pending
 priority: critical
-duration: "30+ dias"
+start: "2026-09-30"
+due: ""
+progress: 0
+assignees: ["[[pedro cezar]]"]
+subtaskIds: ["3A.1", "3A.2", "3A.3", "3A.4", "3A.5", "3A.6", "3B.1", "3B.2", "3B.3", "3B.4", "3B.5", "3C.1", "3C.2", "3C.3", "3C.4", "3C.5"]
+dependencies: ["fase-2-design"]
+createdAt: "2026-09-15T00:00:00.000Z"
+updatedAt: "2026-09-15T00:00:00.000Z"
+completed: ""
 ---
 
 # Fase 3 — Implementação

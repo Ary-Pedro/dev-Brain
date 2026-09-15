@@ -5,7 +5,7 @@ title: "TCC — Engenharia Criptográfica"
 description: "Aplicação web para cliente final equilibrando Segurança, Qualidade de Software e UX. Security by Design + Shift-Left + DevSecOps."
 color: "#8b72be"
 icon: "lucide-shield-check"
-taskIds: ["fase-0-preparacao", "fase-1-fundamentacao", "fase-2-design-arquitetura", "fase-3-implementacao", "fase-4-testes-qualidade", "fase-5-documentacao"]
+taskIds: ["fase-0-preparacao", "fase-1-fundamentacao", "fase-2-design", "fase-3-implementacao", "fase-4-testes-qualidade", "fase-5-documentacao"]
 parent: "[[work/projects/Acadêmico/Acadêmico]]"
 customFields:
   - name: "pilares"
