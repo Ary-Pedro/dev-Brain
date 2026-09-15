@@ -37,28 +37,28 @@ tools_reviewed: true
 
 ## 1. Agentes, Frameworks e Orquestração
 
-| # | Ferramenta | Resumo | Status | Licença |
-|---|-----------|--------|--------|---------|
-| 1 | LangGraph | Motor de orquestração de agentes com estado, ciclos e branches. Parte do ecossistema LangChain. | 🟢 ATIVA | MIT |
-| 2 | LangChain | Plataforma base para chains, tools, RAG e agentes. Canal de distribuição do LangGraph. | 🟢 ATIVA | MIT |
-| 3 | LlamaIndex | Indexação e retrieval sobre dados para RAG. Mais data framework que orquestração pura. | 🟡 ATENÇÃO | Apache 2.0 |
-| 4 | CrewAI | Framework para criar "crews" com papéis, tarefas e colaboração entre agentes. | 🟢 ATIVA | MIT |
-| 5 | AutoGen | ⬜ REMOVIDO. Framework multiagente da Microsoft agora em maintenance mode. Substituído por MAF 1.0 (abril 2026). | ⬜ LEGADO | MIT |
-| 6 | Semantic Kernel | ⬜ REMOVIDO. Framework enterprise da Microsoft substituído por MAF 1.0. | ⬜ LEGADO | MIT |
-| 7 | Agno | Framework leve para agentes com ferramentas, memória e suporte multimodal. | 🟡 ATENÇÃO | Apache 2.0 |
-| 8 | PydanticAI | Agentes Python com tipagem forte e validação via Pydantic. | 🟢 ATIVA | MIT |
-| 9 | Mastra | Framework TypeScript para agentes, workflows, memória e avaliação com sandbox. | 🟢 ATIVA | MIT |
-| 10 | OpenAI Agents SDK | SDK oficial da OpenAI para agentes, handoffs, tracing e tools. | 🟢 ATIVA | MIT |
-| 11 | smolagents | Framework minimalista da Hugging Face para agentes com execução de código. | 🟢 ATIVA | Apache 2.0 |
-| 12 | MetaGPT | Simula equipe de software (PM, arquiteto, engenheiro, QA) para desenvolvimento automatizado. | 🟡 ATENÇÃO | MIT |
-| 13 | AutoGPT | ⬜ REMOVIDO. Agente goal-driven pioneiro, mas abandonado. Não usar em projetos novos. | ⬜ DEAD | MIT |
-| 14 | BabyAGI | ⬜ REMOVIDO. Exemplo clássico de loop de tarefas, mas manutenção mínima. | ⬜ DEAD | MIT |
-| 15 | SuperAGI | Plataforma para agentes autônomos com UI e ferramentas. Comunidade moderada. | 🟡 ATENÇÃO | MIT |
-| 16 | CAMEL-AI | Framework para simulações, role-playing e colaboração entre agentes com backing acadêmico ICLR 2026. | 🟢 ATIVA | MIT |
-| 17 | Langroid | Framework Python para agentes conversacionais com foco em local LLM. Nicho. | 🟡 ATENÇÃO | MIT |
-| 18 | OpenAgents | ⬜ REMOVIDO. Sem evidência de manutenção ativa. | ⬜ DEAD | ? |
-| 19 | Haystack | Pipelines de busca, RAG e agentes para produção pela deepset.ai. Mais RAG que orquestração pura. | 🟢 ATIVA | Apache 2.0 |
-| 20 | DSPy | Otimiza prompts e pipelines LLM como programas, não como texto markdown. Stanford/NLP. | 🟢 ATIVA | Apache 2.0 |
+| #   | Ferramenta        | Resumo                                                                                                          | Status     | Licença    |
+| --- | ----------------- | --------------------------------------------------------------------------------------------------------------- | ---------- | ---------- |
+| 1   | LangGraph         | Motor de orquestração de agentes com estado, ciclos e branches. Parte do ecossistema LangChain.                 | 🟢 ATIVA   | MIT        |
+| 2   | LangChain         | Plataforma base para chains, tools, RAG e agentes. Canal de distribuição do LangGraph.                          | 🟢 ATIVA   | MIT        |
+| 3   | LlamaIndex        | Indexação e retrieval sobre dados para RAG. Mais data framework que orquestração pura.                          | 🟡 ATENÇÃO | Apache 2.0 |
+| 4   | CrewAI            | Framework para criar "crews" com papéis, tarefas e colaboração entre agentes.                                   | 🟢 ATIVA   | MIT        |
+| 5   | AutoGen           | ⬜ REMOVIDO. Framework multiagente da Microsoft agora em maintenance mode. Substituído por MAF 1.0 (abril 2026). | ⬜ LEGADO   | MIT        |
+| 6   | Semantic Kernel   | ⬜ REMOVIDO. Framework enterprise da Microsoft substituído por MAF 1.0.                                          | ⬜ LEGADO   | MIT        |
+| 7   | Agno              | Framework leve para agentes com ferramentas, memória e suporte multimodal.                                      | 🟡 ATENÇÃO | Apache 2.0 |
+| 8   | PydanticAI        | Agentes Python com tipagem forte e validação via Pydantic.                                                      | 🟢 ATIVA   | MIT        |
+| 9   | Mastra            | Framework TypeScript para agentes, workflows, memória e avaliação com sandbox.                                  | 🟢 ATIVA   | MIT        |
+| 10  | OpenAI Agents SDK | SDK oficial da OpenAI para agentes, handoffs, tracing e tools.                                                  | 🟢 ATIVA   | MIT        |
+| 11  | smolagents        | Framework minimalista da Hugging Face para agentes com execução de código.                                      | 🟢 ATIVA   | Apache 2.0 |
+| 12  | MetaGPT           | Simula equipe de software (PM, arquiteto, engenheiro, QA) para desenvolvimento automatizado.                    | 🟡 ATENÇÃO | MIT        |
+| 13  | AutoGPT           | ⬜ REMOVIDO. Agente goal-driven pioneiro, mas abandonado. Não usar em projetos novos.                            | ⬜ DEAD     | MIT        |
+| 14  | BabyAGI           | ⬜ REMOVIDO. Exemplo clássico de loop de tarefas, mas manutenção mínima.                                         | ⬜ DEAD     | MIT        |
+| 15  | SuperAGI          | Plataforma para agentes autônomos com UI e ferramentas. Comunidade moderada.                                    | 🟡 ATENÇÃO | MIT        |
+| 16  | CAMEL-AI          | Framework para simulações, role-playing e colaboração entre agentes com backing acadêmico ICLR 2026.            | 🟢 ATIVA   | MIT        |
+| 17  | Langroid          | Framework Python para agentes conversacionais com foco em local LLM. Nicho.                                     | 🟡 ATENÇÃO | MIT        |
+| 18  | OpenAgents        | ⬜ REMOVIDO. Sem evidência de manutenção ativa.                                                                  | ⬜ DEAD     | ?          |
+| 19  | Haystack          | Pipelines de busca, RAG e agentes para produção pela deepset.ai. Mais RAG que orquestração pura.                | 🟢 ATIVA   | Apache 2.0 |
+| 20  | DSPy              | Otimiza prompts e pipelines LLM como programas, não como texto markdown. Stanford/NLP.                          | 🟢 ATIVA   | Apache 2.0 |
 
 ---
 
