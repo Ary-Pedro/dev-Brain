@@ -25,3 +25,6 @@
 
 ## 2026-09-02T14:29:13.471Z
 - +skills: plannotator, plannotator-annotate, plannotator-last, plannotator-review
+
+## 2026-09-16T14:16:26.651Z
+- +skills: brainstorming, dispatching-parallel-agents, executing-plans, finishing-a-development-branch, receiving-code-review, requesting-code-review, subagent-driven-development, systematic-debugging, test-driven-development, using-git-worktrees, using-superpowers, verification-before-completion, writing-plans, writing-skills

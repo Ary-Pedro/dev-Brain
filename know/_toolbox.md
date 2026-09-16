@@ -17,7 +17,7 @@ tags: [meta, toolbox]
 >
 > dev-Brain usa esta lista para **sugerir** skill/plugin/agent certo por tarefa. Ver [[routing]].
 
-Última sync: 2026-09-16T12:52:36.312Z
+Última sync: 2026-09-16T14:16:26.643Z
 
 ## Índice de gatilhos (por fase)
 
@@ -74,7 +74,7 @@ tags: [meta, toolbox]
 - `agent-workbench` — gerar routing card (skill+agent+MCP)
 - `caveman` — comunicação comprimida, economizar token
 
-## Skills (34)
+## Skills (48)
 
 | Skill | Descrição | Origem |
 |-------|-----------|--------|
@@ -83,6 +83,7 @@ tags: [meta, toolbox]
 | `api-design` | Desenho de API/contrato — recursos REST, verbos/status corretos, formato de erro consistente, idempo | user |
 | `architecture-modeling` | Converte pedido ambíguo de arquitetura/modelagem em guia de design conceitual, lógico e físico — fro | user |
 | `backend-layering` | Revisa/modela backend em camadas com fronteiras explícitas — transport (controller), domínio (servic | user |
+| `brainstorming` | You MUST use this before any creative work - creating features, building components, adding function | plugin |
 | `code-audit` | Audita plano, diff ou branch em 6 dimensões — correção, segurança, concorrência, performance, observ | user |
 | `data-analysis` | Estrutura coleta de dados, métricas, gráficos e interpretação quantitativa com grão (grain) explícit | user |
 | `db-design` | Desenha schema e plano de migration a partir de processo de negócio, atores e padrões de acesso (sem | user |
@@ -90,6 +91,9 @@ tags: [meta, toolbox]
 | `dba-mcp` | Inspeciona schema de banco VIVO via MCP de banco de dados (read-only) e transforma os achados em gui | user |
 | `design-patterns` | Catálogo de padrões de projeto aplicado — quando USAR e quando EVITAR (GoF + arquiteturais como Repo | user |
 | `devops-delivery` | Modela/revisa CI/CD, containers, ambientes, secrets, rollout, rollback, observabilidade e validação  | user |
+| `dispatching-parallel-agents` | Use when facing 2+ independent tasks that can be worked on without shared state or sequential depend | plugin |
+| `executing-plans` | Use when you have a written implementation plan to execute in a separate session with review checkpo | plugin |
+| `finishing-a-development-branch` | Use when implementation is complete, all tests pass, and you need to decide how to integrate the wor | plugin |
 | `frontend-ui` | Implementa/revisa fluxos de UI com atenção a acessibilidade, responsividade, os 4 estados, copy, tip | user |
 | `fullstack-feature` | Estrutura ou revisa uma feature que cruza UI, backend, contratos, dados, validação e rollout — pra i | user |
 | `graphify` | Use for any question about a codebase, its architecture, file relationships, or project content — es | user |
@@ -106,12 +110,22 @@ tags: [meta, toolbox]
 | `prompt-library` | Transforma pedido vago em prompt curto e reutilizável com as skills certas, agents, testes e critéri | user |
 | `python-clean` | Implementa/refatora serviços Python com contratos fortes, funções pequenas, erros explícitos, type h | user |
 | `qa-review` | Gate de QA padronizado (ISO/IEC 25010) — valida prontidão de entrega nas 6 dimensões de qualidade (a | user |
+| `receiving-code-review` | Use when receiving code review feedback, before implementing suggestions, especially if feedback see | plugin |
 | `refactor` | Workflow de refatoração SEGURA — rede de testes de caracterização, passos pequenos reversíveis, verd | user |
 | `release-readiness` | Avalia se uma mudança está REALMENTE pronta p/ merge/release/deploy — cobertura de escopo, evidência | user |
+| `requesting-code-review` | Use when completing tasks, implementing major features, or before merging to verify work meets requi | plugin |
 | `solid` | Aplica e audita os 5 princípios SOLID em código OO (Python/Java/TypeScript). Use ao projetar uma cla | user |
+| `subagent-driven-development` | Use when executing implementation plans with independent tasks in the current session | plugin |
+| `systematic-debugging` | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes | plugin |
 | `task-observer` | Monitors task execution for skill improvement opportunities. Use this skill | user |
+| `test-driven-development` | Use when implementing any feature or bugfix, before writing implementation code | plugin |
 | `uiux-basic` | Análise de UX/UI sem ferramenta externa — qualidade de fluxo, avaliação heurística, carga cognitiva, | user |
 | `uiux-figma` | Extrai guia de UX/UI do Figma via MCP quando o arquivo de design é a fonte de verdade — tokens, layo | user |
+| `using-git-worktrees` | Use when starting feature work that needs isolation from current workspace or before executing imple | plugin |
+| `using-superpowers` | Use when starting any conversation - establishes how to find and use skills, requiring skill invocat | plugin |
+| `verification-before-completion` | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - req | plugin |
+| `writing-plans` | Use when you have a spec or requirements for a multi-step task, before touching code | plugin |
+| `writing-skills` | Use when creating new skills, editing existing skills, or verifying skills work before deployment | plugin |
 
 ## Agents (13)
 
