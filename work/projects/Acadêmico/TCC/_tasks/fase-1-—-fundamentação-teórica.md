@@ -24,7 +24,7 @@ subtaskIds:
 dependencies:
   - fase-0-preparacao
 createdAt: 2026-09-15T00:00:00.000Z
-updatedAt: 2026-09-15T22:16:16.850Z
+updatedAt: 2026-09-17T17:26:24.828Z
 ---
 
 # Fase 1 — Fundamentação Teórica
