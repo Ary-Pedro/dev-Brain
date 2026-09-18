@@ -114,6 +114,47 @@ Precedente de extensão: **L-SQUARE** (ALVA; YOUNG, 2014, IEEE ESPRE) — SQUARE
 
 SQUARE original já prova que dá pra tratar Segurança como requisito de qualidade. O U-SQUARE vai além: **matriz explícita de conflitos entre pilares, resolvida na fase de requisitos** — lacuna que nem SQUARE, nem threat modeling, nem os trabalhos de UX isolados cobrem sozinhos. Até onde a pesquisa identificou, não existe extensão do SQUARE voltada a UX.
 
+## Modelo de Engenharia Criptográfica Segura (anteprojeto formal — ver [[⚠️-conflito-de-escopo]])
+
+> Vem do anteprojeto já estruturado com orientador (`TCC_Pedro_Ferreira_Engenharia_Criptografica.docx`) — método diferente do U-SQUARE, ver nota de conflito de escopo antes de tratar como parte da mesma proposta.
+
+**Hipótese**: abordagem estruturada de engenharia criptográfica (requisitos verificáveis, modelagem de ameaças, padrões de projeto, gestão de ciclo de vida de chaves, boas práticas, critérios objetivos de validação) produz mais conformidade de segurança e menos falhas do que desenvolvimento sem essas diretrizes — inclusive com código gerado por IA.
+
+**Desenho experimental**: 2 grupos (controle = só requisito funcional; experimental = requisito + Modelo de Engenharia Criptográfica) — IA gera código nos dois; IA adversarial ataca em ambiente isolado; suíte externa de testes/análise estática julga, nunca a própria IA.
+
+### As 9 dimensões do modelo
+
+| Dimensão | Verificação principal |
+|---|---|
+| Requisitos | Ativos, propriedades de segurança, restrições, critérios de aceite |
+| Ameaças | Agentes, superfícies de ataque, fronteiras de confiança, impactos |
+| Seleção criptográfica | Finalidade, algoritmo, parâmetros, protocolo, biblioteca aprovados |
+| Arquitetura | Separação entre domínio, políticas e provedores criptográficos |
+| Gestão de chaves | Geração, armazenamento, acesso, rotação, revogação, destruição (NIST SP 800-57) |
+| Implementação | Uso seguro de APIs, aleatoriedade, tratamento de erros e segredos |
+| Validação | Testes, análise estática, inspeção, evidências de conformidade |
+| Agilidade criptográfica | Inventário, substituição, compatibilidade, plano de migração |
+| Uso de IA | Contexto mínimo, restrições, rastreabilidade, revisão independente |
+
+### 4 cenários experimentais (compatíveis com Fase 1.5 / 2.6 / 3A.6 do roadmap)
+
+- **A — dados sensíveis**: cifra autenticada, nonce, armazenamento de chave, controle de acesso.
+- **B — autenticação/integridade**: assinatura/MAC, validação, comparação segura, anti-replay.
+- **C — ciclo de vida de chaves**: criação, rotação, revogação, compatibilidade, recuperação.
+- **D — evolução pós-quântica**: RSA → ML-KEM (ex-CRYSTALS-Kyber), isolamento e coexistência durante migração.
+
+### Métricas previstas
+
+Conformidade (% requisitos/controles atendidos) · falhas criptográficas (quantidade/severidade) · robustez (testes negativos) · manutenibilidade (acoplamento, testabilidade) · agilidade criptográfica (esforço de troca de mecanismo) · rastreabilidade (ameaça→requisito→decisão→controle→teste) · reprodutibilidade (artefatos preservados).
+
+### Padrões pós-quânticos relevantes (NIST, 2024)
+
+| Sigla nova | Sigla antiga | Função |
+|---|---|---|
+| ML-KEM (FIPS 203) | CRYSTALS-Kyber | Encapsulamento de chaves, base em reticulados (LWE) |
+| ML-DSA (FIPS 204) | CRYSTALS-Dilithium | Assinatura digital, mesma família de reticulados |
+| SLH-DSA (FIPS 205) | SPHINCS+ | Assinatura digital, baseada em hash — mais conservadora, assinaturas maiores |
+
 ## Referências (ABNT) — já levantadas
 
 - SALTZER, J.; SCHROEDER, M. *The Protection of Information in Computer Systems*. 1975.
@@ -125,3 +166,15 @@ SQUARE original já prova que dá pra tratar Segurança como requisito de qualid
 - JEFFRIES, R.; MILLER, J.; WHARTON, C.; UYEDA, K. *User Interface Evaluation in the Real World: A Comparison of Four Techniques*. CHI, 1991.
 
 > Nota: "SQuaRE" da norma ISO/IEC 25010 ≠ método SQUARE (MEAD et al., 2005) — siglas parecidas, origens diferentes. Não confundir no texto.
+
+**Referências adicionais do anteprojeto formal (Modelo de Engenharia Criptográfica):**
+- FERGUSON, N.; SCHNEIER, B.; KOHNO, T. *Cryptography Engineering: Design Principles and Practical Applications*. Wiley, 2010.
+- SOUPPAYA, M.; SCARFONE, K.; DODSON, D. *Secure Software Development Framework (SSDF) v1.1*. NIST SP 800-218, 2022.
+- BARKER, E. *Recommendation for Key Management: Part 1 — General*. NIST SP 800-57 Part 1 Rev.5, 2020.
+- LAZAR, D. et al. *Why does cryptographic software fail? A case study and open problems*. APSys, 2014.
+- EGELE, M. et al. *An empirical study of cryptographic misuse in Android applications*. ACM CCS, 2013.
+- PEARCE, H. et al. *Asleep at the keyboard? Assessing the security of GitHub Copilot's code contributions*. IEEE S&P, 2022.
+- GAMMA, E. et al. *Design Patterns: Elements of Reusable Object-Oriented Software*. Addison-Wesley, 1995.
+- NIST. *FIPS 203 (ML-KEM)*, *FIPS 204 (ML-DSA)*, *FIPS 205 (SLH-DSA)*. 2024.
+- RIVEST, R.; SHAMIR, A.; ADLEMAN, L. *A method for obtaining digital signatures and public-key cryptosystems*. Comm. ACM, 1978.
+- SHOR, P. *Algorithms for quantum computation: discrete logarithms and factoring*. FOCS, 1994.
