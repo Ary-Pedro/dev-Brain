@@ -114,9 +114,9 @@ Precedente de extensão: **L-SQUARE** (ALVA; YOUNG, 2014, IEEE ESPRE) — SQUARE
 
 SQUARE original já prova que dá pra tratar Segurança como requisito de qualidade. O U-SQUARE vai além: **matriz explícita de conflitos entre pilares, resolvida na fase de requisitos** — lacuna que nem SQUARE, nem threat modeling, nem os trabalhos de UX isolados cobrem sozinhos. Até onde a pesquisa identificou, não existe extensão do SQUARE voltada a UX.
 
-## Modelo de Engenharia Criptográfica Segura (anteprojeto formal — ver [[⚠️-conflito-de-escopo]])
+## Modelo de Engenharia Criptográfica Segura (aprofundamento do pilar Segurança)
 
-> Vem do anteprojeto já estruturado com orientador (`TCC_Pedro_Ferreira_Engenharia_Criptografica.docx`) — método diferente do U-SQUARE, ver nota de conflito de escopo antes de tratar como parte da mesma proposta.
+> Vem do anteprojeto já estruturado com orientador (`TCC_Pedro_Ferreira_Engenharia_Criptografica.docx`) — ver [[fontes-de-referencia-seguranca]]. Não é método concorrente ao U-SQUARE: é a camada técnica que dá profundidade ao pilar 🔒 Segurança dentro do caso prático Segurança×Arquitetura.
 
 **Hipótese**: abordagem estruturada de engenharia criptográfica (requisitos verificáveis, modelagem de ameaças, padrões de projeto, gestão de ciclo de vida de chaves, boas práticas, critérios objetivos de validação) produz mais conformidade de segurança e menos falhas do que desenvolvimento sem essas diretrizes — inclusive com código gerado por IA.
 
