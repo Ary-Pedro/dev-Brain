@@ -14,6 +14,9 @@ last_verified: 2026-09-15
 
 # TCC — Planejamento de Execução
 
+> ⚠️ **DESATUALIZADO — não seguir sem reescrever.** Este roadmap descreve *construir uma aplicação web genérica* (login, dashboard, roles, a11y). O objeto real do TCC é outro: arquitetura de um pipeline que lê evidência de teste com IA — ver [[00-tese-e-escopo]].
+> O que ainda vale aqui: a **disciplina de execução** (fases com gate obrigatório, prática > teoria, documentar decisão no dia). O que precisa mudar: as fases devem seguir o ciclo **DSR** (identificar problema → definir objetivos → projetar artefato → demonstrar → avaliar → comunicar), não o SDLC de um app comercial.
+
 > **Projeto**: Aplicação web para cliente final
 > **Pilares**: 🔒 Segurança · ✅ Qualidade · 🎨 UX
 > **Filosofia**: Security by Design · Shift-Left · DevSecOps

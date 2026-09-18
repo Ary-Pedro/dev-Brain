@@ -18,11 +18,17 @@ updatedAt: "2026-09-17T22:58:29.415Z"
 
 Aplicação web para cliente final equilibrando Segurança, Qualidade de Software e UX. Security by Design + Shift-Left + DevSecOps.
 
-## Referências do projeto
-- [[tcc-plan|Plano de execução (roadmap + pontos de revisão)]]
-- [[fontes-de-referencia-seguranca|Fontes de referência acadêmica pro pilar Segurança]]
-- [[pesquisa-fundamentacao-teorica|Fundamentação teórica consolidada (SDLC, Security by Design, DevSecOps, U-SQUARE)]]
-- [[manual-do-orientando-mapeamento|Manual do Orientando — mapeamento pro TCC]] ⚠️ regra máxima de escrita, precedência sobre tudo abaixo
+## 📍 Comece por aqui
+- **[[00-tese-e-escopo|00 — Tese e escopo]]** ← fonte da verdade: o que o TCC é, onde as duas pesquisas se juntam, o que fica de fora, o que está em aberto
+
+## Pesquisa (insumo)
+- [[pesquisa-evidencia-teste-ia|Dossiê — Evidência de teste lida por IA]] (Pedro Cézar, 20/08/2026 · lacuna confirmada, 33/33 citações verificadas)
+- [[fontes-de-referencia-seguranca|Engenharia criptográfica — modelo de 9 dimensões]] (Pedro Vinicius, anteprojeto formal)
+- [[pesquisa-fundamentacao-teorica|Fundamentação — SDLC, Security by Design, DevSecOps, U-SQUARE]]
+
+## Escrita e execução
+- [[manual-do-orientando-mapeamento|Manual do Orientando — mapeamento pro TCC]] ⚠️ regra máxima de escrita, precedência sobre todo o resto
+- [[tcc-plan|Plano de execução]] ⚠️ desatualizado — descreve construir app web genérica, não o objeto real (ver [[00-tese-e-escopo]] §6)
 
 ## Tasks
 - [ ] [[fase-0-—-preparação|Fase 0 — Preparação]]
