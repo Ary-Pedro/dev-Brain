@@ -1,21 +1,39 @@
 ---
 pm-task: true
-projectId: "3lr4d144mu1rhrgp"
+projectId: 3lr4d144mu1rhrgp
 parentId:
-id: "fase-3-implementacao"
-title: "Fase 3 — Implementação"
-type: "task"
-status: "backlog"
-priority: "critical"
-start: "2026-09-30"
+id: fase-3-implementacao
+title: Fase 3 — Implementação
+type: task
+status: backlog
+priority: critical
+start: 2026-09-30
 due: ""
 progress: 0
-assignees: ["[[pedro cezar]]"]
+assignees:
+  - "[[pedro cezar]]"
 tags: []
-subtaskIds: ["t0120mu2v0220", "t0121mu2v0221", "t0122mu2v0222", "t0123mu2v0223", "t0124mu2v0224", "t0125mu2v0225", "t0126mu2v0226", "t0127mu2v0227", "t0128mu2v0228", "t0129mu2v0229", "t0130mu2v0230", "t0131mu2v0231", "t0132mu2v0232", "t0133mu2v0233", "t0134mu2v0234", "t0135mu2v0235"]
-dependencies: ["fase-2-design"]
-createdAt: "2026-09-15T00:00:00.000Z"
-updatedAt: "2026-09-15T22:15:02.416Z"
+subtaskIds:
+  - t0120mu2v0220
+  - t0121mu2v0221
+  - t0122mu2v0222
+  - t0123mu2v0223
+  - t0124mu2v0224
+  - t0125mu2v0225
+  - t0126mu2v0226
+  - t0127mu2v0227
+  - t0128mu2v0228
+  - t0129mu2v0229
+  - t0130mu2v0230
+  - t0131mu2v0231
+  - t0132mu2v0232
+  - t0133mu2v0233
+  - t0134mu2v0234
+  - t0135mu2v0235
+dependencies:
+  - fase-2-design
+createdAt: 2026-09-15T00:00:00.000Z
+updatedAt: 2026-09-17T22:58:29.357Z
 ---
 
 # Fase 3 — Implementação

@@ -1,21 +1,30 @@
 ---
 pm-task: true
-projectId: "3lr4d144mu1rhrgp"
+projectId: 3lr4d144mu1rhrgp
 parentId:
-id: "fase-2-design"
-title: "Fase 2 — Design e Arquitetura"
-type: "task"
-status: "backlog"
-priority: "high"
-start: "2026-09-25"
+id: fase-2-design
+title: Fase 2 — Design e Arquitetura
+type: task
+status: backlog
+priority: high
+start: 2026-09-25
 due: ""
 progress: 0
-assignees: ["[[pedro cezar]]"]
+assignees:
+  - "[[pedro cezar]]"
 tags: []
-subtaskIds: ["t0113mu2v0213", "t0114mu2v0214", "t0115mu2v0215", "t0116mu2v0216", "t0117mu2v0217", "t0118mu2v0218", "t0119mu2v0219"]
-dependencies: ["fase-1-fundamentacao"]
-createdAt: "2026-09-15T00:00:00.000Z"
-updatedAt: "2026-09-15T17:53:02.050Z"
+subtaskIds:
+  - t0113mu2v0213
+  - t0114mu2v0214
+  - t0115mu2v0215
+  - t0116mu2v0216
+  - t0117mu2v0217
+  - t0118mu2v0218
+  - t0119mu2v0219
+dependencies:
+  - fase-1-fundamentacao
+createdAt: 2026-09-15T00:00:00.000Z
+updatedAt: 2026-09-17T22:58:02.682Z
 ---
 
 # Fase 2 — Design e Arquitetura
