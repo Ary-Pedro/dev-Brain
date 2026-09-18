@@ -18,6 +18,11 @@ updatedAt: "2026-09-17T22:58:29.415Z"
 
 Aplicação web para cliente final equilibrando Segurança, Qualidade de Software e UX. Security by Design + Shift-Left + DevSecOps.
 
+## Referências do projeto
+- [[tcc-plan|Plano de execução (roadmap + pontos de revisão)]]
+- [[pesquisa-fundamentacao-teorica|Fundamentação teórica consolidada (SDLC, Security by Design, DevSecOps, U-SQUARE)]]
+- [[manual-do-orientando-mapeamento|Manual do Orientando — mapeamento pro TCC]] ⚠️ regra máxima de escrita, precedência sobre tudo abaixo
+
 ## Tasks
 - [ ] [[fase-0-—-preparação|Fase 0 — Preparação]]
 - [ ] [[fase-1-—-fundamentação-teórica|Fase 1 — Fundamentação Teórica]]

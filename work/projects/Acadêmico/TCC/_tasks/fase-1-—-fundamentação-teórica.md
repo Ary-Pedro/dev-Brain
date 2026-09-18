@@ -42,6 +42,8 @@ updatedAt: 2026-09-17T22:57:52.534Z
 ## Validação
 Todos os subprocessos concluídos? Segurança validada? UX com usuários reais? Pipeline funcionando?
 
+Pesquisa consolidada: [[pesquisa-fundamentacao-teorica]]
+
 Project: [[TCC|TCC — Engenharia Criptográfica]]
 
 ## Subtasks
