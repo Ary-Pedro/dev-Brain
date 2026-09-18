@@ -218,24 +218,108 @@ Referências: dívida técnica → Kruchten, Nord e Ozkaya (IEEE Software, 2012)
 - **Skyvern é AGPL-3.0** — copyleft forte, restritivo para uso comercial embutido. Dado relevante se discutir adoção.
 - **MCP do Currents.dev** dá acesso a dados históricos para agentes externos → o mercado **reconhece a demanda** de "uma IA lendo meus dados de teste", mas **terceiriza a leitura**. Evidência mais concreta de que a lacuna é percebida e não preenchida.
 
-## 10. ⚠️ O que checar à mão antes de entregar
+## 10. Pendências do dossiê — RESOLVIDAS (busca de 18/09/2026)
 
-Nada aqui é suspeita de invenção — é o que o levantamento **não conseguiu confirmar** em fonte primária. São os pontos onde um erro custa caro em banca.
+Todos os itens que o levantamento de agosto deixou em aberto foram confirmados. Substituem o que estava marcado como pendente.
 
-| Item | O que falta | Onde confirmar |
+### ISO/IEC 25010:2023 — as nove características ✅
+
+**Functional suitability · Performance efficiency · Compatibility · Interaction capability · Reliability · Security · Maintainability · Flexibility · Safety**
+
+Mudanças em relação à edição de 2011, confirmadas: *Usability* foi substituída por **Interaction capability**; *Portability* por **Flexibility**; **Safety** foi acrescentada (subcaracterísticas: operational constraint, risk identification, fail safe, hazard warning, safe integration). Novas subcaracterísticas: *inclusivity* e *self-descriptiveness* (interaction capability), *resistance* (security), *scalability* (flexibility). *User interface aesthetics* virou **user engagement**; *maturity* virou **faultlessness**.
+
+⚠️ A edição de 2023 revisa **apenas o modelo de qualidade de produto**. As demais partes migraram para **ISO/IEC 25002** (visão geral e uso dos modelos) e **ISO/IEC 25019** (qualidade em uso). Citar a 25010 como se ainda contivesse o modelo de qualidade em uso é erro.
+
+### ISO/IEC 25012 — as quinze características ✅
+
+| Perspectiva | Características |
+|---|---|
+| **Inerente** (5) | accuracy · completeness · consistency · credibility · currentness |
+| **Inerente e dependente do sistema** (7) | accessibility · compliance · confidentiality · efficiency · precision · traceability · understandability |
+| **Dependente do sistema** (3) | availability · portability · recoverability |
+
+Aplicação direta ao objeto: uma captura de tela tem *accuracy* (representa o estado real da interface?), *currentness* (corresponde à versão testada?), *credibility* (é autêntica e não adulterada?), *traceability* (liga-se ao caso de teste?) e *confidentiality* (contém dado pessoal?).
+
+### OWASP Top 10:2025 — lista final ✅
+
+A01 Broken Access Control · A02 Security Misconfiguration · A03 **Software Supply Chain Failures** (nova) · A04 Cryptographic Failures · A05 Injection · A06 Insecure Design · A07 Authentication Failures · A08 Software or Data Integrity Failures · A09 **Security Logging and Alerting Failures** · A10 **Mishandling of Exceptional Conditions** (nova)
+
+Relevante para o trabalho: **A09** trata diretamente de falhas de registro e alerta — é a categoria sob a qual a evidência de teste mal protegida se enquadra. SSRF foi absorvida pela A01; Security Misconfiguration subiu de 5º para 2º; Cryptographic Failures caiu de 2º para 4º (atribuído à melhora na adoção de TLS e em conjuntos de cifras padrão).
+
+### OWASP ASVS 5.0.0 — numeração ✅
+
+Formato do identificador: `<capítulo>.<seção>.<requisito>` — ex. `1.2.5`. **Não há prefixo "V" no identificador do requisito**; o "V" aparece apenas no rótulo do capítulo (V1 … V17). Forma versionada recomendada para citação externa: `v5.0.0-1.2.5` (o `v` sempre minúsculo). **345 requisitos em 17 capítulos** (70 no L1, 183 no L2, 92 no L3).
+
+Capítulos relevantes ao trabalho: **V11 Cryptography** · **V12 Secure Communication** · **V13 Configuration** · **V14 Data Protection** · **V16 Security Logging and Error Handling**. Reestruturação substancial em relação à 4.0.x — mapeamento necessário ao migrar avaliação.
+
+### Demais confirmações ✅
+
+| Item | Confirmado |
+|---|---|
+| **ISO/IEC/IEEE 29119-5** | **2024, edição 2** (dez/2024), catálogo ISO 87233, substitui a de 2016. Keyword-driven testing |
+| **Delamaro, Maldonado e Jino** | 2. ed. Rio de Janeiro: **Elsevier**, 2016 (ISBN 978-85-352-8352-5). 1ª ed. Campus, 2007. Campus e Elsevier são o mesmo selo — explica a variação nas referências |
+| **Modelo brasileiro de maturidade de teste** | O nome correto é **MPT.Br** (Melhoria do Processo de Teste Brasileiro), não "MPS-TST". Criado por ALATS em parceria com a RioSoft, **cinco níveis**, compatível com MPS.BR e CMMI, baseado em MMT, CMMI e TSM, documentação conforme IEEE-829. Nível 5 = *Automação e Otimização*. Publicado nos anais estendidos do CBSoft |
+| **MPS.BR** | Guia Geral MPS de Software:2024, sete níveis (G→A). Atualmente compatível com **CMMI-DEV V3.0** e usa método de avaliação **ISO 33000** |
+| **Workshop de teses do SBQS** | Chama-se **WTDQS** (não WTDSoft) |
+
+### Leaderboards — números de setembro de 2026 ✅
+
+| Benchmark | Estado da arte (set/2026) | Observação |
 |---|---|---|
-| Nomes das 9 características da ISO/IEC 25010:2023 | Número (nove) confirmado; nomes não | Texto da norma ou ABNT NBR pela biblioteca |
-| Categorias A01–A10 do OWASP Top 10:2025 | Edição final existe; lista não extraível (stubs) | owasp.org/Top10/ no navegador |
-| Numeração dos requisitos do ASVS 5.0.0 | Se o prefixo "V" persiste | PDF oficial do ASVS |
-| Os 15 nomes da ISO/IEC 25012 | Publicados só como imagem | Texto da norma |
-| ISO/IEC/IEEE 29119-5 | Edição vigente (possivelmente ainda 2016) | Catálogo ISO |
-| Delamaro, Maldonado e Jino, *Introdução ao Teste de Software* | Editora, edição e ano | Ficha catalográfica do exemplar |
-| Edições BR de Pressman e Sommerville | Sommerville 10ª (2015) confirmada no original, tradução não. Pressman 8ª confirmada, 9ª não | Ficha catalográfica |
-| Números atuais dos leaderboards | Valores da seção 5 são de lançamento; nenhum de 2026 confirmado | Leaderboards oficiais OSWorld/ScreenSpot/SWE-bench |
-| Teses e dissertações BR | BDTD inacessível (anti-bot) | bdtd.ibict.br no navegador: "teste de software com IA", "visão computacional teste GUI", "LLM aplicado a QA" |
-| Chamadas de 2026/2027 | DNS não resolvia | Páginas do CBSoft, SAST e SBQS na SBC |
-| Afiliações de UI-TARS e OmniParser | Título/autoria confirmados no arXiv; afiliação não | Primeira página do PDF |
-| Existência do WTDSoft e do MPS-TST | Nenhum localizado como vigente | Satélites do CBSoft e site do MPS.BR |
+| **ScreenSpot-Pro** | **87,9%** (Claude Opus 4.8); GPT-5.4 85,4%; Qwen3.8 Max 84,5% | Era 18,9% no lançamento. Mede *grounding*, não conclusão de tarefa ponta a ponta |
+| **OSWorld** | 78,8% (Seed 2.1 Pro) no board llm-stats; 63,5% (Agent S3 w/ bBoN) no cenário clássico de 369 tarefas | Era 12,24% no lançamento (humano 72,36%). **OSWorld 2.0 é conjunto separado e mais difícil** (108 fluxos longos, ~1,6h de mediana humana) — não comparar com os números de 369 tarefas |
+
+⚠️ **Consequência para o texto**: a afirmação "agentes multimodais ainda estão muito abaixo do humano" **não é mais verdadeira** em *grounding* de interface. Reformular a justificativa de viabilidade técnica: o argumento agora é que a capacidade existe e está madura — o que falta é aplicá-la à leitura de evidência, não à ação.
+
+### Literatura brasileira — busca refeita ✅
+
+A BDTD não indexa nenhum trabalho na interseção exata (visão computacional + evidência de teste). Dois trabalhos adjacentes localizados:
+- **Silva, K. R. S.** (USP/ICMC, 2026) — dissertação de mestrado, *Uma investigação sobre o uso de LLM na geração de testes: estudo de caso entre linguagens de programação e ChatGPT*, 90 p. Prompts orientados a cobertura elevaram a taxa em **32,5%**. Trata de **geração**, não de leitura de evidência.
+- **UFC** (TCC, 2025) — *Avaliação da qualidade de testes em Python gerados por LLMs*: Copilot, Amazon Q Developer e LLaMa, com ênfase em *test smells*.
+
+**A lacuna se mantém na literatura brasileira.**
+
+## 11. Enriquecimento de setembro de 2026
+
+### Novo trabalho correlato — o mais próximo em raciocínio, não em modalidade
+
+**Riddell et al.**, *Stalled, Biased, and Confused: Uncovering Reasoning Failures in LLMs for Cloud-Based Root Cause Analysis* — **FORGE '26** (IEEE/ACM Third International Conference on AI Foundation Models and Software Engineering), abr/2026, Rio de Janeiro. Preprint arXiv:2601.22208.
+
+Documenta falhas de raciocínio de modelos de linguagem em análise de causa raiz: em cenários multi-etapa e multiagente, erros iniciais se propagam em cascata. Recomenda diversificação precoce de hipóteses, verificação de autoconsistência e de suficiência de evidência, e orientação de domínio explícita. Contribui uma **taxonomia reutilizável de falhas** e um avaliador **LLM-as-a-Judge**.
+
+Como se compara: opera sobre **dados textuais de nuvem**, não sobre evidência visual de teste. A taxonomia de falhas é diretamente reaproveitável na avaliação do agente; o alerta sobre cascata de erro reforça o desenho de oráculo híbrido.
+
+### Linha de base industrial para a métrica de tempo de triagem
+
+Relato de implantação da **Halodoc**: agente de análise de causa raiz em três camadas para CI/CD, com ~800 builds e 190 falhas por dia. Falhas previsíveis (relatório de cobertura ausente, problema de infraestrutura conhecido) são tratadas por regra, reservando o modelo para as que exigem raciocínio. Resultado: ~60% das falhas resolvidas de imediato e **tempo médio de triagem de 10–15 minutos para menos de um minuto**.
+
+Uso no trabalho: é referência externa de magnitude para o ganho esperado na métrica de tempo de triagem, e sustenta a decisão de arquitetura de **não enviar toda evidência ao modelo** — triagem por regra antes da inferência reduz custo e alucinação.
+
+### LGPD — documentos da ANPD localizados
+
+- **Estudo Técnico sobre a Anonimização de Dados na LGPD: Análise Jurídica** (ANPD) — fixa o entendimento institucional e considera não apenas o agente responsável, mas **terceiros que, com esforços razoáveis, poderiam reidentificar** o conjunto.
+- **Guia de Anonimização e Pseudonimização** (ANPD) — submetido a consulta pública, com definições técnicas e metodologias.
+
+**Achado que fortalece o pilar de segurança**: massa de teste **pseudonimizada não sai do escopo da LGPD** — exige base legal, minimização e controle de acesso. Só a anonimização efetiva e irreversível afasta a lei. Como captura de tela preserva contexto visual que facilita reidentificação, o mascaramento de imagem é requisito, não boa prática opcional.
+
+Checklist operacional derivado das fontes: mapear dados e fluxo · avaliar probabilidade de reidentificação · escolher técnica (supressão, generalização, embaralhamento, randomização, agregação) · **documentar o procedimento de forma auditável** · testar a irreversibilidade.
+
+### Riscos de confiabilidade específicos de modelos de visão (2026)
+
+Acrescentar à seção 5, com o mesmo peso do problema do oráculo:
+- **Taxa de alucinação em legenda** (caption hallucination) em elevação — o modelo inventa contagem de objetos ou tendência de gráfico com a mesma fluência de um modelo textual. Mitigação: ancorar toda síntese gerada no log textual de origem.
+- **Concordância de OCR mais baixa** em entradas ruidosas — relevante porque captura de tela contém texto pequeno.
+- **Latência p99 e custo em alta resolução** — sequências completas de quadro de vídeo estouram orçamento mesmo quando a acurácia melhora. Reforça a triagem por regra antes da inferência.
+- **Diferença entre aprovação em avaliação só-texto e com imagem** — não extrapolar resultado textual para multimodal.
+
+### Alvo de publicação — situação atual
+
+| Evento | Situação em 18/09/2026 |
+|---|---|
+| **SAST 2026** | Ocorreu de **08 a 12 de setembro de 2026** no IME-USP, São Paulo, dentro do CBSoft 2026. **Já passou.** |
+| **SBQS 2026** | **10 a 13 de novembro de 2026**, Maringá/PR, estrato **A3**. Submissão da trilha principal encerrou em **17/08/2026**; WTDQS encerrou em 10/08 (resumo) e 17/08 (artigo). **Encerrado.** |
+
+**Consequência prática**: o alvo realista é **SAST 2027** (CBSoft) ou **SBQS 2027**, com o Concurso de Trabalhos de Conclusão de Curso do SBQS como via mais direta. O calendário favorece: a defesa prevista para novembro de 2026 deixa a submissão madura para as chamadas de 2027.
 
 ### Ressalva editorial (conversar com o orientador)
 Parte das referências de segurança vem de periódicos **MDPI** (*Information*, *Cryptography*, *Electronics*). São indexados e com revisão por pares real, mas **alguns programas brasileiros os veem com ressalva**. Onde a afirmação for central, apoiar também em IEEE, ACM, Elsevier, Springer ou Oxford.
