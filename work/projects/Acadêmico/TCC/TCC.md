@@ -11,7 +11,7 @@ customFields: []
 teamMembers: ["[[pedro cezar]]", "pedro vinicius"]
 savedViews: []
 createdAt: "2026-09-14T21:35:24.745Z"
-updatedAt: "2026-09-22T02:10:09.104Z"
+updatedAt: "2026-09-22T02:11:19.985Z"
 ---
 
 # lucide-shield-check TCC — Engenharia Criptográfica
