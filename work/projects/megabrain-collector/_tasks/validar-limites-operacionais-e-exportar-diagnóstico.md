@@ -5,11 +5,11 @@ parentId:
 id: "collector-operational-validation-20260924"
 title: "Validar limites operacionais e exportar diagnóstico"
 type: "task"
-status: "in-progress"
+status: "done"
 priority: "high"
 start: "2026-09-24"
 due: ""
-progress: 50
+progress: 100
 assignees: []
 tags: ["api", "qa", "operação", "dados"]
 subtaskIds: ["collector-inventory-json-20260924", "collector-controlled-crawl-validation-20260924"]
