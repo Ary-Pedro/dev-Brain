@@ -9,7 +9,7 @@ status: "in_progress"
 priority: "high"
 start: "2026-09-24"
 due: ""
-progress: 0
+progress: 50
 assignees: []
 tags: ["api", "qa", "operação", "dados"]
 subtaskIds: ["collector-inventory-json-20260924", "collector-controlled-crawl-validation-20260924"]
