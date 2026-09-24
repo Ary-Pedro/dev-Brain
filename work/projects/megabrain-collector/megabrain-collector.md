@@ -11,7 +11,7 @@ customFields: []
 teamMembers: ["[[pedro cezar]]"]
 savedViews: []
 createdAt: "2026-09-10T16:56:27.909Z"
-updatedAt: "2026-09-24T02:52:37.792Z"
+updatedAt: "2026-09-24T03:18:02.174Z"
 ---
 
 # lucide-shovel megabrain-collector
@@ -21,4 +21,4 @@ Métricas para radar, vai fazer raspagem em varias origem, para recolher informa
 
 ## Tasks
 - [x] [[paginar-domínios-e-validar-contratos-da-api|Paginar domínios e validar contratos da API]]
-- [ ] [[auditar-api-ponta-a-ponta-e-atualizar-postman|Auditar API ponta a ponta e atualizar Postman]]
+- [x] [[auditar-api-ponta-a-ponta-e-atualizar-postman|Auditar API ponta a ponta e atualizar Postman]]

@@ -11,12 +11,12 @@ start: "2026-09-23"
 due: ""
 progress: 100
 assignees: []
-tags: [qa, e2e]
+tags: ["qa", "e2e"]
 subtaskIds: []
 dependencies: []
 createdAt: "2026-09-23T23:50:00-03:00"
-updatedAt: "2026-09-24T03:00:00.000Z"
+updatedAt: "2026-09-24T03:18:02.153Z"
 completed: "2026-09-24"
 ---
 
-Parent: [[auditar-api-e-atualizar-postman|Auditar API ponta a ponta e atualizar Postman]]
+Parent: [[auditar-api-ponta-a-ponta-e-atualizar-postman|Auditar API ponta a ponta e atualizar Postman]]
