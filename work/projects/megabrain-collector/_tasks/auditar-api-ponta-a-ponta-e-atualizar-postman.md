@@ -5,11 +5,11 @@ parentId:
 id: "collector-api-e2e-postman-20260923"
 title: "Auditar API ponta a ponta e atualizar Postman"
 type: "task"
-status: "in_progress"
+status: "done"
 priority: "high"
 start: "2026-09-23"
 due: ""
-progress: 40
+progress: 100
 assignees: []
 tags: [api, qa, docs, postman]
 subtaskIds:
@@ -18,13 +18,13 @@ subtaskIds:
   - collector-postman-update-20260923
 dependencies: []
 createdAt: "2026-09-23T23:50:00-03:00"
-updatedAt: "2026-09-24T02:55:00.000Z"
-completed: ""
+updatedAt: "2026-09-24T03:00:00.000Z"
+completed: "2026-09-24"
 ---
 
 Project: [[megabrain-collector|megabrain-collector]]
 
 ## Subtasks
-- [ ] [[auditar-contratos-api|Auditar promessas e textos da API]]
-- [ ] [[validar-api-e2e|Validar fluxos ponta a ponta da API]]
-- [ ] [[atualizar-coleção-postman|Atualizar coleção Postman]]
+- [x] [[auditar-contratos-api|Auditar promessas e textos da API]]
+- [x] [[validar-api-e2e|Validar fluxos ponta a ponta da API]]
+- [x] [[atualizar-coleção-postman|Atualizar coleção Postman]]
