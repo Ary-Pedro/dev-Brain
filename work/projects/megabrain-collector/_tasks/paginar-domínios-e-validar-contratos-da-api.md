@@ -1,49 +1,27 @@
 ---
 pm-task: true
-projectId: 3pm9jk24mtvrrmkl
-parentId:
-id: collector-domains-e2e-20260923
-title: Paginar domínios e validar contratos da API
-type: task
-status: in_progress
-priority: high
-start: 2026-09-23
-due: ""
-progress: 10
-assignees: []
-tags:
-  - api
-  - discovery
-  - e2e
-subtaskIds: []
-dependencies: []
-createdAt: 2026-09-23T23:30:00-03:00
-updatedAt: 2026-09-24T02:36:22.173Z
----
-
----
-pm-task: true
 projectId: "3pm9jk24mtvrrmkl"
 parentId:
 id: "collector-domains-e2e-20260923"
 title: "Paginar domínios e validar contratos da API"
 type: "task"
-status: "in_progress"
+status: "done"
 priority: "high"
 start: "2026-09-23"
 due: ""
-progress: 10
+progress: 100
 assignees: []
 tags: [api, discovery, e2e]
-subtaskIds: []
+subtaskIds:
+  - collector-domain-pagination-20260923
+  - collector-candidate-pagination-20260923
+  - collector-contract-e2e-20260923
 dependencies: []
 createdAt: "2026-09-23T23:30:00-03:00"
-updatedAt: "2026-09-23T23:30:00-03:00"
-completed: ""
+updatedAt: "2026-09-24T02:40:00.000Z"
+completed: "2026-09-23"
 ---
 
-
-
-Criar navegação paginada do inventário de domínios e auditar promessas, autorização e fluxo ponta a ponta das rotas expostas.
-
 Project: [[megabrain-collector|megabrain-collector]]
+
+Concluído: paginação de domínios e candidatos; estados de inventário e crawl separados; contrato, autorização e fluxo local validados.
