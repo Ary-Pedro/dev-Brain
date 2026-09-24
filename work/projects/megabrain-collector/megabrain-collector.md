@@ -5,7 +5,7 @@ title: "megabrain-collector"
 description: "Métricas para radar, vai fazer raspagem em varias origem, para recolher informações/ideias/valores reais e atualizados.\n"
 color: "#7bd1bf"
 icon: "lucide-shovel"
-taskIds: ["collector-domains-e2e-20260923", "collector-api-e2e-postman-20260923", "collector-api-use-cases-20260924", "collector-operational-validation-20260924", "collector-crawl-approval-gate-20260924", "collector-knowledge-extraction-pipeline-20260924"]
+taskIds: ["collector-domains-e2e-20260923", "collector-api-e2e-postman-20260923", "collector-api-use-cases-20260924", "collector-operational-validation-20260924", "collector-crawl-approval-gate-20260924", "collector-knowledge-extraction-pipeline-20260924", "collector-source-gateway-20260924"]
 parent: "[[work/projects/MegaBrain/MegaBrain]]"
 customFields: []
 teamMembers: ["[[pedro cezar]]"]
@@ -26,3 +26,4 @@ Métricas para radar, vai fazer raspagem em varias origem, para recolher informa
 - [x] [[validar-limites-operacionais-e-exportar-diagnóstico|Validar limites operacionais e exportar diagnóstico]]
 - [x] [[bloco-a-crawl-obedece-gate-de-aprovacao|Bloco A — crawl obedece gate de aprovação e detecta MIME real]]
 - [x] [[bloco-b-pipeline-coleta-para-conhecimento|Bloco B — pipeline automático documento → claim/evidência]]
+- [x] [[bloco-c-source-gateway|Bloco C — SourceGateway (HN/Wikipedia como implementações do contrato)]]
