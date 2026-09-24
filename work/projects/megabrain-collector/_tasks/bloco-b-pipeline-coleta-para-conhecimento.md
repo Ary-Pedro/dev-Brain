@@ -5,18 +5,18 @@ parentId:
 id: collector-knowledge-extraction-pipeline-20260924
 title: "Bloco B — pipeline automático documento → claim/evidência"
 type: task
-status: todo
+status: done
 priority: high
 start: "2026-09-24"
 due: ""
-progress: 0
+progress: 100
 assignees: []
 tags: ["knowledge", "llm", "pipeline", "arquitetura"]
 subtaskIds: []
 dependencies: ["collector-crawl-approval-gate-20260924"]
 createdAt: "2026-09-24T12:00:00-03:00"
-updatedAt: "2026-09-24T12:00:00-03:00"
-completed: ""
+updatedAt: "2026-09-24T14:35:00-03:00"
+completed: "2026-09-24"
 ---
 
 Project: [[megabrain-collector|megabrain-collector]]
