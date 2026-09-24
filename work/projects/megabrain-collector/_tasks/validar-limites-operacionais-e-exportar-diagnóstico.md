@@ -24,4 +24,4 @@ Project: [[megabrain-collector|megabrain-collector]]
 
 ## Subtasks
 - [ ] [[mapear-inventario-e-exportar-json|Mapear inventário e exportar JSON]]
-- [ ] [[validar-crawl-controlado-e-limites|Validar crawl controlado e limites]]
+- [x] [[validar-crawl-controlado-e-limites|Validar crawl controlado e limites]]
