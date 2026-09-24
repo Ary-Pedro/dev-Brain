@@ -5,7 +5,7 @@ parentId:
 id: "collector-operational-validation-20260924"
 title: "Validar limites operacionais e exportar diagnóstico"
 type: "task"
-status: "in_progress"
+status: "in-progress"
 priority: "high"
 start: "2026-09-24"
 due: ""
