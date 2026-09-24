@@ -29,3 +29,4 @@ Métricas para radar, vai fazer raspagem em varias origem, para recolher informa
 - [x] [[bloco-c-source-gateway|Bloco C — SourceGateway (HN/Wikipedia como implementações do contrato)]]
 - [x] [[bloco-d-artifact-extractor|Bloco D — Artifact/Extractor (acesso ≠ formato)]]
 - [x] [[bloco-e-quality|Bloco E — Quality (qualidade como dado e controle de fluxo)]]
+- [x] [[bloco-f-discovery|Bloco F — Discovery (priorizar ganho de conhecimento, não URLs)]]
