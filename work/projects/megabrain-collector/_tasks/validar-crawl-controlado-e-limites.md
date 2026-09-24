@@ -26,6 +26,7 @@ Confirmar limites reais no código e estado atual da fila. Classificar falhas: p
 ## Progresso — 2026-09-24
 
 - **Achado (bug real, não config):** `enqueue_inventory()` em `collector/crawl_queue.py` é chamado com `limit=5000` a cada keyword do `bulk_keyword_discovery.py`. Com `exploration_domains` já em ~4200+ linhas `pending` (nunca marcadas como não-pending), cada chamada faz 1 SELECT de ~4200 linhas + loop de ~4200 `INSERT` individuais — quase todos no-op via `ON CONFLICT(url) DO NOTHING`. Isso explica dois sintomas observados: fila "lenta" (round-trips desperdiçados a cada keyword) e `DeadlockDetected` recorrente em `enqueue_inventory` (transação grande tocando milhares de linhas do índice único, colidindo com `claim()`/outras chamadas concorrentes).
-- **Fix em andamento:** trocar loop de INSERT único por INSERT em lote (chunks) numa única transação — reduz de ~4200 round-trips para poucos, encolhe a janela de lock.
-- Ainda não classificado: quantos dos 613+ `failed` são policy_denied (esperado) vs erro real de rede/bug.
-- Sem reprocessamento em massa disparado até aqui — só leitura + 1 fix cirúrgico no código.
+- **Fix aplicado e validado:** `collector/crawl_queue.py::enqueue_inventory` — loop de INSERT único trocado por INSERT em lote (chunks de 100 linhas) na mesma transação, mantendo o mesmo `ON CONFLICT(url) DO UPDATE ... WHERE` idempotente. Rebuild + redeploy do container `source-collector`. Teste real pós-fix: `POST /v2/admin/crawl-queue {"limit":5000}` com 4246 domínios pendentes → **0.64s** (antes: 15-47s de hang ou `DeadlockDetected`). `{"requested":4246,"enqueued":412,"already_queued":3834,...}`.
+- Discovery run (`bulk_keyword_discovery.py`, 120 keywords) terminou sozinho durante a investigação — esgotou a lista em `unique_domains=4246`, bem abaixo da meta de 50k pedida pelo usuário. Não travou; é limite real de cobertura das 120 keywords + itens (não é o bug do enqueue).
+- Ainda não classificado: quantos dos 744 `failed` são `policy_denied` (esperado) vs erro real de rede/bug — próximo passo desta subtask.
+- Sem reprocessamento em massa disparado além do enqueue de correção acima (412 linhas, idempotente).
