@@ -23,4 +23,4 @@ Métricas para radar, vai fazer raspagem em varias origem, para recolher informa
 - [x] [[paginar-domínios-e-validar-contratos-da-api|Paginar domínios e validar contratos da API]]
 - [x] [[auditar-api-ponta-a-ponta-e-atualizar-postman|Auditar API ponta a ponta e atualizar Postman]]
 - [x] [[documentar-casos-de-uso-da-api|Documentar casos de uso da API]]
-- [ ] [[validar-limites-operacionais-e-exportar-diagnóstico|Validar limites operacionais e exportar diagnóstico]]
+- [x] [[validar-limites-operacionais-e-exportar-diagnóstico|Validar limites operacionais e exportar diagnóstico]]
