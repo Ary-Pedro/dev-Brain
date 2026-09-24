@@ -11,19 +11,16 @@ start: "2026-09-24"
 due: ""
 progress: 0
 assignees: []
-tags: [api, qa, operação, dados]
-subtaskIds:
-  - collector-inventory-json-20260924
-  - collector-controlled-crawl-validation-20260924
+tags: ["api", "qa", "operação", "dados"]
+subtaskIds: ["collector-inventory-json-20260924", "collector-controlled-crawl-validation-20260924"]
 dependencies: []
 createdAt: "2026-09-24T00:00:00-03:00"
-updatedAt: "2026-09-24T00:00:00-03:00"
-completed: ""
+updatedAt: "2026-09-24T04:03:28.270Z"
 ---
 
-Project: [[megabrain-collector|megabrain-collector]]
-
 Objetivo: medir o estado real dos dados já salvos sem reexecutar o inventário inteiro; gerar JSON local consumível pela aplicação; separar limites configurados, falhas esperadas de origem e bugs investigáveis.
+
+Project: [[megabrain-collector|megabrain-collector]]
 
 ## Subtasks
 - [ ] [[mapear-inventario-e-exportar-json|Mapear inventário e exportar JSON]]
