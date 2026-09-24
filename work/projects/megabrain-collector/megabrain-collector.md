@@ -5,7 +5,7 @@ title: "megabrain-collector"
 description: "Métricas para radar, vai fazer raspagem em varias origem, para recolher informações/ideias/valores reais e atualizados.\n"
 color: "#7bd1bf"
 icon: "lucide-shovel"
-taskIds: ["collector-domains-e2e-20260923", "collector-api-e2e-postman-20260923", "collector-api-use-cases-20260924"]
+taskIds: ["collector-domains-e2e-20260923", "collector-api-e2e-postman-20260923", "collector-api-use-cases-20260924", "collector-operational-validation-20260924"]
 parent: "[[work/projects/MegaBrain/MegaBrain]]"
 customFields: []
 teamMembers: ["[[pedro cezar]]"]
@@ -23,3 +23,4 @@ Métricas para radar, vai fazer raspagem em varias origem, para recolher informa
 - [x] [[paginar-domínios-e-validar-contratos-da-api|Paginar domínios e validar contratos da API]]
 - [x] [[auditar-api-ponta-a-ponta-e-atualizar-postman|Auditar API ponta a ponta e atualizar Postman]]
 - [x] [[documentar-casos-de-uso-da-api|Documentar casos de uso da API]]
+- [ ] [[validar-limites-operacionais-e-exportar-diagnostico|Validar limites operacionais e exportar diagnóstico]]
