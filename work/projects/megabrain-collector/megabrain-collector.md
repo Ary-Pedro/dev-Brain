@@ -25,4 +25,4 @@ Métricas para radar, vai fazer raspagem em varias origem, para recolher informa
 - [x] [[documentar-casos-de-uso-da-api|Documentar casos de uso da API]]
 - [x] [[validar-limites-operacionais-e-exportar-diagnóstico|Validar limites operacionais e exportar diagnóstico]]
 - [x] [[bloco-a-crawl-obedece-gate-de-aprovacao|Bloco A — crawl obedece gate de aprovação e detecta MIME real]]
-- [ ] [[bloco-b-pipeline-coleta-para-conhecimento|Bloco B — pipeline automático documento → claim/evidência]]
+- [x] [[bloco-b-pipeline-coleta-para-conhecimento|Bloco B — pipeline automático documento → claim/evidência]]

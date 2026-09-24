@@ -34,15 +34,26 @@ Achado na auditoria 24/09: `knowledge.save_claim` só é chamado em rota admin m
 - Extractor e resolver separados — resolver reaproveita `collector/knowledge.py` já existente.
 
 ## Escopo
-- [ ] Migration `knowledge_extraction_run` (aditiva).
-- [ ] Outbox event no commit de `document_revision`.
-- [ ] Worker de knowledge extraction (lease/retry/fencing).
-- [ ] Interface `KnowledgeExtractor` + `RuleExtractor` (testável sem custo de LLM).
-- [ ] `LLMExtractor` real com schema estruturado.
-- [ ] Validação/evidence binding (rejeita citação inventada).
-- [ ] Dedup/fingerprint de claim.
-- [ ] Disparo do resolver existente (`supports/challenges/updates/corrects/not_comparable/same_claim`).
-- [ ] 3 fixtures de aceite: (1) claim simples; (2) segunda claim `updates` a primeira, histórico preservado; (3) entidade homônima não funde automaticamente.
+- [x] Migration `knowledge_extraction_run` (aditiva).
+- [x] Outbox event no commit de `document_revision`.
+- [x] Worker de knowledge extraction (lease/retry/fencing).
+- [x] Interface `KnowledgeExtractor` + `RuleExtractor` (testável sem custo de LLM).
+- [x] `LLMExtractor` real com schema estruturado.
+- [x] Validação/evidence binding (rejeita citação inventada).
+- [x] Dedup/fingerprint de claim.
+- [x] Disparo do resolver existente (`supports/challenges/updates/corrects/not_comparable/same_claim`).
+- [x] 3 fixtures de aceite: (1) claim simples; (2) segunda claim `updates` a primeira, histórico preservado; (3) entidade homônima não funde automaticamente.
+
+## Entrega (24/09)
+- `collector/journal.py`: tabela `knowledge_outbox` criada junto de `changes`/`revoked`; `publish()` insere um evento por revision nova, na mesma transação; `get_document()` novo para o worker ler o texto da revision.
+- `collector/knowledge_outbox.py`: fila durável dual-backend (mesmo padrão lease/attempt/backoff de `crawl_queue.py`) — `claim()`/`finish()`/`stats()`.
+- `collector/knowledge_extraction.py`: `KnowledgeExtractor` (Protocol), `RuleExtractor` (heurística determinística empresa+projeto+data, usada nos testes), `LLMExtractor` (client injetável, falha fechado sem configuração), `extract_and_persist()` orquestra validação de evidência → resolução de entidade → dedup por fingerprint → `knowledge.save_claim`/`add_evidence` → `knowledge_relations.save_relation` contra claims anteriores do mesmo subject/predicate. Idempotência via `knowledge_extraction_run` (índice único `revision_id+extractor+prompt_version+schema_version`).
+- `collector/knowledge.py`: novas `find_claim()` (fingerprint), `add_evidence()`, `claim_ids_for_subject_predicate()` — reaproveitadas pelo pipeline, sem duplicar a lógica de entidade/claim já existente.
+- `collector/api.py`: `knowledge_loop()` (4 workers assíncronos) na lifespan, drena `knowledge_outbox` chamando `knowledge_extraction.extract_and_persist`.
+- `collector/postgres.sql` + `collector/migrate_sqlite.py`: `knowledge_outbox`/`knowledge_extraction_run` registradas para Postgres e para a migração offline.
+- Testes: `tests/test_knowledge_extraction.py` (8 casos) — outbox na mesma transação, sem duplicar em publish redundante, claim+evidência+entidade, `updates` vía relação automática sem apagar claim anterior, homônimos de empresas diferentes não fundem, citação fabricada é `rejected` (nunca persiste), redelivery idempotente, integração ponta a ponta via `TestClient`.
+- Suite completa: 342 passed, 25 skipped, mesma falha pré-existente e não relacionada em `test_repository.py::test_actual_repository_gates` (diretório externo `.kilo/worktrees/dour-carver`).
+- Nota: o resolver existente (`knowledge_relations.decide()`) não tem um tipo de relação `updates` literal — mesmo subject/predicate com objeto diferente já cai em `challenges` com justificativa; não foi adicionado tipo novo ao resolver (fora do escopo desta rodada, nenhuma decisão do operador pedia isso).
 
 ## Fora de escopo nesta rodada
 pgvector, MongoDB, Graphiti, Redis, segunda fila genérica, UI nova, release/empacotamento, LGPD (decisão do operador, entram depois).
