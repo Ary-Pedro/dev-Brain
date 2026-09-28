@@ -27,3 +27,13 @@ aliases: [llm-quantitative-constraint-prompting]
 **Evitar futuro:** ao prompt-engenheirar geração validada por gate quantitativo, comece com contagem EXATA (não faixa) e só abra faixa depois de confirmar que o modelo respeita o mínimo. Sempre ter um loop de retry que injeta o motivo da falha no prompt seguinte.
 
 **Visto em:** [[daily/2026-07-19]] · projeto MegaBrain, `workers/megabrain/story/dialogue.py`
+
+## Caso adicional — constraints de conteúdo também precisam de gate em cada etapa
+
+**Contexto:** roteiro multi-etapas em que cards/outline e diálogo são gerados separadamente a partir de atos-fonte.
+
+**Sintoma:** outline/card dizia “poupa”, mas cena e fala substituíam isso por perseguição ou pedido de ajuda; o gate global de cobertura de eventos não detectava alteração semântica em descendentes.
+
+**Causa:** validar só o `source_event_map` e a presença lexical num outline deixa cards e diálogo livres para trocar o ato central. Decompor a escrita por cena facilitou localizar erro, mas ainda não garantiu saída válida sob o provider disponível.
+
+**Evitar futuro:** propague o vínculo `source_event → beat → scene card → segmento` e rejeite a etapa descendente se perder a ação central. Trate falha do modelo como incompleta; não reduza critério de qualidade nem injete conteúdo determinístico para fazer o gate passar. Revalide o roteiro compilado contra a fonte e pelo endpoint de qualidade antes de declarar pronto.
