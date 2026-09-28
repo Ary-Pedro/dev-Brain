@@ -60,3 +60,11 @@
 **Observation:** Catálogo reescrito com campo Resumo objetivo para cada ferramenta. 27 ferramentas removidas por serem deprecadas/abandonadas/inativas (AutoGen, Semantic Kernel, AutoGPT, EasyOCR, Bark, Demucs, TGI, GPT4All, Flowise ARCHIVED, A1111 stalled, Forge stalled, Fooocus stalled, YaCy dead, Roo Code, Devika, Tabby archived, MCPJam, AutoMCP, MCP-SandboxScan, AgentTrust, MCPSHIELD, Pitfall Lab, Helicone adquirido, Mixpost dead). Ferramentas removidas confirmadas via websearch direto: Flowise (EOL Aug 31 2026), AutoGen (maintenance mode, MAF 1.0 successor), AUTOMATIC1111 (last release Feb 2025, no Flux, dev branch without merge). 252 ferramentas ativas remanescentes com resumo claro. Licença marcada para cada uma.
 **Suggested skill:** task-observer — catálogo precisa de revisão trimestral para manter validade de mercado.
 **Principle:** Um catálogo de ferramentas é vivo. Se não atualiza trimestralmente, vira lista de favoritos obsoleta, não instrumento de decisão.
+
+### Observation 8: Invalidate persisted stages when quality contracts tighten
+
+**Status:** OPEN
+**Date:** 2026-09-28
+**Context:** Narrative pipeline gates were strengthened to require source-event mapping, but a live GET bundle still exposed beats persisted under the older weaker contract.
+**Observation:** Retry/idempotency checks alone do not protect consumers from stale persisted output. When a gate's contract changes, validate stored stage outputs against the current contract before returning or resuming them; invalidate only derived regenerable stages, preserve source snapshots and audit evidence, and expose a failed gate instead of stale success.
+**Suggested skill:** code-audit / backend-layering — include persisted-output compatibility in API read-path and migration audits whenever validation contracts tighten.
