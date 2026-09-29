@@ -12,7 +12,7 @@ due: ""
 progress: 0
 assignees: ["[[pedro cezar]]"]
 tags: ["observability", "slo", "operations", "backlog-2026-09-29"]
-subtaskIds: ["cl-slo-definition-20260929", "cl-minimal-telemetry-20260929", "cl-operational-diagnostics-20260929"]
+subtaskIds: ["cl-slo-definition-20260929", "cl-minimal-telemetry-20260929", "cl-operational-diagnostics-20260929", "cl-local-dashboard-hardening-20260929"]
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
 updatedAt: "2026-09-29T12:10:00-03:00"
@@ -35,3 +35,4 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - [ ] [[08a-definir-slo-por-rota-e-fila|Definir SLO por API, worker e fila]]
 - [ ] [[08b-escolher-telemetria-minima|Escolher telemetria mínima e decidir OTel/SigNoz]]
 - [ ] [[08c-alertas-e-diagnostico-de-falhas|Fechar alertas e diagnóstico operacional acionável]]
+- [x] [[08d-dashboard-local-seguro-e-responsivo|Endurecer UX e segurança do dashboard local]]
