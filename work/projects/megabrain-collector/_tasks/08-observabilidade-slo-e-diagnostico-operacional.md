@@ -15,7 +15,7 @@ tags: ["observability", "slo", "operations", "backlog-2026-09-29"]
 subtaskIds: ["cl-slo-definition-20260929", "cl-minimal-telemetry-20260929", "cl-operational-diagnostics-20260929", "cl-local-dashboard-hardening-20260929"]
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-09-29T14:52:00-03:00"
 ---
 
 # P2 — Definir SLOs e observabilidade mínima útil
