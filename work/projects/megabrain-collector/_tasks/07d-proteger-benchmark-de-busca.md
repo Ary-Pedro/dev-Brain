@@ -3,19 +3,20 @@ pm-task: true
 projectId: "3pm9jk24mtvrrmkl"
 parentId: "cl-architecture-code-performance-20260929"
 id: "cl-protect-search-benchmark-20260929"
-title: "Impedir benchmark sintético de gravar em banco persistente"
+title: "Remover benchmark sintético que gravava no banco"
 type: "subtask"
-status: "todo"
+status: "done"
 priority: "high"
 start: ""
 due: ""
-progress: 0
+progress: 100
 assignees: ["[[pedro cezar]]"]
 tags: ["benchmark", "database", "safety", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-current-runtime-baseline-20260929"]
 createdAt: "2026-09-29T13:47:00-03:00"
-updatedAt: "2026-09-29T13:47:00-03:00"
+updatedAt: "2026-09-29T14:05:00-03:00"
+completed: "2026-09-29"
 ---
 
 # Impedir benchmark sintético de gravar em banco persistente
@@ -23,14 +24,13 @@ updatedAt: "2026-09-29T13:47:00-03:00"
 Project: [[megabrain-collector|megabrain-collector]]
 Parent: [[07-arquitetura-codigo-performance-e-documentacao-tecnica|P2 — Reauditar arquitetura, código morto e gargalos com evidência atual]]
 
-## Resultado esperado
+## Resultado entregue — 2026-09-29
 
-Auditar e neutralizar `scripts/benchmark_search.py`. Hoje ele gera claims fictícios por `knowledge.save_claim()` usando `COLLECTOR_DATABASE_URL`, não implementa comparação vetorial e não remove os registros. Não executar contra banco persistente.
+Removido `scripts/benchmark_search.py`: era um gerador de 200 claims fictícios, com commits no banco configurado e sem limpeza. Além de risco de contaminação, só verificava se a extensão `vector` existia; não executava busca vetorial. A decisão está registrada em `PLANEJAMENTO.md` §8. Não foi executado contra qualquer banco.
 
-## Critérios de aceite
+## Critérios concluídos
 
-- [ ] Execução não consegue inserir fixtures em DB de produto/produção; isolamento de DB descartável é obrigatório e validado antes de qualquer escrita.
-- [ ] Fixtures/corpus sintético permanecem rotulados como regressão, nunca como qualidade de acervo ou ganho de recuperação real.
-- [ ] Alternativa benchmark real é read-only no canônico, usa conjunto real autorizado/rotulado e escreve apenas projeção em ambiente isolado.
-- [ ] Nenhum número de recall/P95 é publicado como comparação vetorial até pgvector/vector estar implementado e comparado no mesmo corpus, filtros e queries.
-- [ ] Destruição/cleanup do ambiente descartável e ausência de resíduos são comprovados sem tocar volumes persistentes.
+- [x] O gerador inseguro foi removido; já não há caminho executável para inserir suas fixtures.
+- [x] README/plano não apresentam benchmark fictício como recurso ou prova de qualidade.
+- [x] Nenhum número sintético é usado para adotar pgvector.
+- [x] Benchmark real é escopo separado de P9 (`10b`): corpus real aprovado/rotulado, leitura canônica read-only e projeção em ambiente isolado. Esta tarefa não cria dados de benchmark.

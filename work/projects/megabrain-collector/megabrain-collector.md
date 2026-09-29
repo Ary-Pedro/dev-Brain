@@ -11,7 +11,7 @@ customFields: []
 teamMembers: ["[[pedro cezar]]"]
 savedViews: []
 createdAt: "2026-09-10T16:56:27.909Z"
-updatedAt: "2026-09-29T13:47:00-03:00"
+updatedAt: "2026-09-29T14:05:00-03:00"
 ---
 
 # lucide-shovel megabrain-collector
@@ -36,7 +36,7 @@ Collector é ferramenta viva para consulta de conteúdo categorizado e pesquisa/
 
 ## Backlog arquitetural levantado em 2026-09-29
 
-Os dez épicos novos complementam as tarefas concluídas listadas abaixo. `P1` inclui release/schema, evidência de runtime e fluxos reais; `P2` inclui cobertura, observabilidade e simplificação após medição. P9 é condicional: nenhum banco vetorial é requisito de produção até ganho medido. Relatórios de 24/09 e início de 29/09 são snapshots, não estado vivo atual. Nenhum arquivo do repositório do produto foi alterado nesta rodada.
+Os dez épicos novos complementam as tarefas concluídas listadas abaixo. `P1` inclui release/schema, evidência de runtime e fluxos reais; `P2` inclui cobertura, observabilidade e simplificação após medição. P9 é condicional: nenhum banco vetorial é requisito de produção até ganho medido. Relatórios de 24/09 e início de 29/09 são snapshots, não estado vivo atual. Correção segura nesta rodada: dashboard local endurecido e benchmark sintético inseguro removido; sem migration ou escrita em banco.
 
 ### Épicos novos
 
