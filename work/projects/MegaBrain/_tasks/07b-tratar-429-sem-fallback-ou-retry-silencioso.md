@@ -15,7 +15,7 @@ tags: ["arquitetura", "performance", "confiabilidade", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-provider-inventory-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T15:55:00-03:00"
+updatedAt: "2026-09-29T15:56:00-03:00"
 ---
 
 # Tratar 429 e recovery sem fallback silencioso
@@ -39,6 +39,6 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 ## Implementação parcial — 2026-09-29
 
-- Gateway texto/imagem/vídeo interrompe tentativa após 429; Groq/Pollinations texto não repetem chamada e Cloudflare imagem não troca de conta. Vídeo interrompe também ao esgotar quota ZeroGPU e não troca token silenciosamente.
+- Gateway texto/imagem/vídeo interrompe tentativa após 429; Groq/Pollinations e Cloudflare texto não repetem nem trocam conta; Cloudflare imagem não repete nem muda conta. Vídeo interrompe também ao esgotar quota ZeroGPU e não troca token silenciosamente.
 - `Retry-After` agora é propagado até telemetria/cooldown, incluindo exceções encapsuladas; preflight registra cooldown sem zerar falha de geração.
-- Regressões focadas passam localmente. API/worker/Studio não estavam ativos; sincronização visual/runtime e escolha explícita posterior seguem sem comprovação. Ver `makesure/megabrain/05-comparacao/relatorios/IMPLEMENTACAO-429-E-PROVEDORES-2026-09-29.md`.
+- 97 regressões focadas e Ruff passam localmente. O fail-fast cobre a execução atual; uma nova requisição ainda pode selecionar outra rota elegível automaticamente após o cooldown filtrar a primeira. API/worker/Studio não estavam ativos; sincronização visual/runtime e consentimento explícito persistente seguem sem comprovação/implementação. Ver `makesure/megabrain/05-comparacao/relatorios/IMPLEMENTACAO-429-E-PROVEDORES-2026-09-29.md`.
