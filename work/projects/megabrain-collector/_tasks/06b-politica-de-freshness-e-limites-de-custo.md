@@ -13,7 +13,7 @@ progress: 0
 assignees: ["[[pedro cezar]]"]
 tags: ["jobs", "idempotencia", "freshness", "backlog-2026-09-29"]
 subtaskIds: []
-dependencies: []
+dependencies: ["cl-job-idempotency-20260929", "cl-quality-thresholds-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
 updatedAt: "2026-09-29T12:10:00-03:00"
 ---

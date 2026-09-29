@@ -13,7 +13,7 @@ progress: 0
 assignees: ["[[pedro cezar]]"]
 tags: ["security", "data-governance", "retention", "backlog-2026-09-29"]
 subtaskIds: []
-dependencies: []
+dependencies: ["cl-migration-backup-rollback-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
 updatedAt: "2026-09-29T12:10:00-03:00"
 ---

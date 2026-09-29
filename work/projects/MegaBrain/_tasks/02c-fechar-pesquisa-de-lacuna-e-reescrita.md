@@ -13,7 +13,7 @@ progress: 0
 assignees: ["[[pedro cezar]]"]
 tags: ["api", "historias", "collector", "e2e", "backlog-2026-09-29"]
 subtaskIds: []
-dependencies: []
+dependencies: ["mb-real-group-synopsis-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
 updatedAt: "2026-09-29T12:10:00-03:00"
 ---
