@@ -5,17 +5,17 @@ parentId: ""
 id: "mb-provider-catalog-20260929"
 title: "P1 — Catálogo e configuração clara de provedores por modalidade"
 type: "task"
-status: "backlog"
+status: "in_progress"
 priority: "high"
-start: ""
+start: "2026-09-29"
 due: ""
-progress: 0
+progress: 33
 assignees: ["[[pedro cezar]]"]
 tags: ["provedores", "ux", "integracao", "backlog-2026-09-29"]
 subtaskIds: ["mb-provider-inventory-20260929", "mb-provider-setup-ux-20260929", "mb-provider-cost-qualification-20260929"]
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-09-29T19:10:00-03:00"
 ---
 
 # P1 — Catálogo e configuração clara de provedores por modalidade
