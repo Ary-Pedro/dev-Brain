@@ -26,7 +26,7 @@ Parent: [[08-observabilidade-slo-e-diagnostico-operacional|P2 — Definir SLOs e
 
 ## Resultado entregue — 2026-09-29
 
-Refeito o dashboard operacional local existente (`scripts/dashboard.py`), sem criar um SPA separado. UI em português, responsiva, com estados de carregamento/erro/dados desatualizados/vazio, atualização manual e automática compartilhada, filtro de documentos e detalhes de proveniência. Conteúdo remoto vai para `textContent`; URLs são limitadas a HTTP(S); CSP nonce, headers de segurança, logs sem query/segredos e API key mantida apenas no servidor.
+Refeito o dashboard operacional local existente (`scripts/dashboard.py`), sem criar um SPA separado. UI em português, responsiva, com estados de carregamento/erro/dados desatualizados/vazio, atualização manual e automática compartilhada, filtro de documentos e detalhes de proveniência. Conteúdo remoto vai para `textContent`; URLs são limitadas a HTTP(S) e mídia não carrega sem clique explícito; CSP nonce, headers de segurança, logs sem query/segredos e API key mantida apenas no servidor.
 
 Restringi o bind a loopback, HTTP do upstream somente a `localhost`/IP de loopback e rejeitei porta inválida; upstream remoto precisa de HTTPS. Corrigi a janela de corrida da atualização manual. README registra limites e configuração. O benchmark sintético de busca com escrita no banco foi removido e permanece separado do benchmark real P9.
 
