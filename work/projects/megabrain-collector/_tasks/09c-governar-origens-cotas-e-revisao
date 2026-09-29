@@ -1,0 +1,38 @@
+---
+pm-task: true
+projectId: "3pm9jk24mtvrrmkl"
+parentId: "cl-security-retention-20260929"
+id: "cl-source-policy-quotas-20260929"
+title: "Governar origens, quotas e revisão de coleta"
+type: "subtask"
+status: "backlog"
+priority: "medium"
+start: ""
+due: ""
+progress: 0
+assignees: ["[[pedro cezar]]"]
+tags: ["security", "data-governance", "retention", "backlog-2026-09-29"]
+subtaskIds: []
+dependencies: []
+createdAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-09-29T12:10:00-03:00"
+---
+
+# Governar origens, quotas e revisão de coleta
+
+Project: [[megabrain-collector|megabrain-collector]]
+Parent: [[09-seguranca-retencao-e-governanca-de-dados|P1/P2 — Fechar segurança, retenção e governança do acervo]]
+
+## Resultado esperado
+
+Consolidar registro de origem, política, limites, autorização, quota e decisão humana para jobs, feeds, discovery e crawl. Evitar prometer “todo conteúdo disponível” quando fonte não suporta.
+
+## Base do levantamento
+
+README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot operacional atual. Backlog planejado; não implica código ou runtime já alterado.
+
+## Critérios de aceite
+
+- [ ] Cada source/domain tem estado/policy/limite e recusa explicável; operação respeita quota.
+- [ ] Descoberta, consulta local e crawl seguem autorização e custos separados.
+- [ ] Documentação comunica suporte real por origem sem amarrar API à única categoria ou site.
