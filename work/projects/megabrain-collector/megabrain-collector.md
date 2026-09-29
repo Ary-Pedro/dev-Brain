@@ -37,7 +37,7 @@ Collector é ferramenta viva para consulta de conteúdo categorizado e pesquisa/
 
 ## Backlog arquitetural levantado em 2026-09-29
 
-Os dez épicos novos complementam as tarefas concluídas listadas abaixo. `P1` inclui release/schema, evidência de runtime e fluxos reais; `P2` inclui cobertura, observabilidade e simplificação após medição. Relatórios de 24/09 e início de 29/09 são snapshots, não estado vivo atual. Nenhum arquivo do repositório do produto foi alterado nesta rodada.
+Os nove épicos novos complementam as tarefas concluídas listadas abaixo. `P1` inclui release/schema, evidência de runtime e fluxos reais; `P2` inclui cobertura, observabilidade e simplificação após medição. Relatórios de 24/09 e início de 29/09 são snapshots, não estado vivo atual. Nenhum arquivo do repositório do produto foi alterado nesta rodada.
 
 
 ### Épicos novos

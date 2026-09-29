@@ -25,7 +25,7 @@ Esse é mega brain, um estúdio de criação de conteúdo vai da coleta de ideia
 
 ## Backlog arquitetural levantado em 2026-09-29
 
-Prioridade dos épicos; subtasks e aceite estão nos arquivos `[[ _tasks ]]` desta pasta. P1 representa caminho crítico para uma entrega real; P2 representa expansão/correção não bloqueante da narrativa atual. Nenhuma edição foi feita no repositório do produto nesta rodada.
+Prioridade dos épicos; subtasks e aceite estão nos arquivos da pasta `_tasks/` desta pasta. P1 representa caminho crítico para uma entrega real; P2 representa expansão/correção não bloqueante da narrativa atual. Nenhuma edição foi feita no repositório do produto nesta rodada.
 
 
 ### Épicos novos
