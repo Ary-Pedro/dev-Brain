@@ -10,28 +10,16 @@ customFields: []
 teamMembers: ["[[pedro cezar]]"]
 savedViews: []
 createdAt: "2026-09-10T16:53:23.328Z"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-09-29T15:38:10.628Z"
 ---
 
 # lucide-brain-circuit MegaBrain
 
-Esse é mega brain, um estúdio de criação de conteúdo vai da coleta de ideias até criação do conteúdo: personagem, roteiro, vídeos.  Quando finalizado auxilia na publicação e coleta de métricas.
+Estúdio de criação audiovisual: organiza ideias, referências consultadas pela API do Collector, projetos/universos e formatos; conduz roteiro, revisão humana, mídia, montagem e validação de MP4. Não coleta fontes, não trata referência como cânone e não publica automaticamente.
 
-## Escopo ideal
-
-- MegaBrain: criação autoral de ideias, histórias/projetos/universos, roteiros, revisão e produção audiovisual até MP4; publicação/métricas ficam para etapa posterior.
-- Source Collector: API independente de consulta/pesquisa/coleta e acervo categorizado com proveniência. MegaBrain não faz scraping nem copia as fontes para seu próprio acervo.
-- Formatos de notícia, vlog e coletânea visual terão contratos próprios; `/historias` continua narrativa original até implementação separada.
-
-## Backlog arquitetural levantado em 2026-09-29
-
-Prioridade dos épicos; subtasks e aceite estão nos arquivos da pasta `_tasks/` desta pasta. P1 representa caminho crítico para uma entrega real; P2 representa expansão/correção não bloqueante da narrativa atual. Nenhuma edição foi feita no repositório do produto nesta rodada.
-
-
-### Épicos novos
-
+## Tasks
 - [ ] [[01-catalogo-provedores-e-configuracao|P1 — Catálogo e configuração clara de provedores por modalidade]]
-- [ ] [[02-fluxo-real-collector-ate-sinopse|P1 — Fechar integração real Collector → história e enriquecimento]]
+- [ ] [[p1-—-fechar-integração-real-collector-→-história-e-enriqueci|P1 — Fechar integração real Collector → história e enriquecimento]]
 - [ ] [[03-roteiro-completo-e-qualidade-editorial|P1 — Garantir roteiro completo, campo a campo, com aprovação humana]]
 - [ ] [[04-producao-audiovisual-ate-mp4|P1 — Fechar produção audiovisual real até MP4 validado]]
 - [ ] [[05-modos-proprios-noticias-vlogs-coletaneas|P2 — Criar modos de vídeo próprios, sem herdar regras de ficção]]

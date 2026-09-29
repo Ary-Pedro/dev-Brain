@@ -1,7 +1,7 @@
 ---
 pm-task: true
 projectId: "344gtwckmtvrno5c"
-parentId: ""
+parentId:
 id: "mb-live-story-flow-20260929"
 title: "P1 — Fechar integração real Collector → história e enriquecimento"
 type: "task"
@@ -15,12 +15,12 @@ tags: ["api", "historias", "collector", "e2e", "backlog-2026-09-29"]
 subtaskIds: ["mb-live-integration-smoke-20260929", "mb-real-group-synopsis-20260929", "mb-gap-search-rewrite-20260929"]
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-09-29T15:38:10.615Z"
 ---
 
 # P1 — Fechar integração real Collector → história e enriquecimento
 
-Project: [[MegaBrain|MegaBrain]]
+
 
 ## Resultado esperado
 
@@ -30,8 +30,9 @@ Fazer as duas APIs trabalharem no fluxo pretendido: MegaBrain lê categorias e b
 
 README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot operacional atual. Backlog planejado; não implica código ou runtime já alterado.
 
-## Subtasks
+Project: [[MegaBrain|MegaBrain]]
 
+## Subtasks
 - [ ] [[02a-validar-fronteira-das-apis-em-runtime|Validar fronteira das APIs em runtime]]
 - [ ] [[02b-gerar-e-auditar-agrupamento-real|Gerar e auditar agrupamento/sinopse com rota autorizada]]
 - [ ] [[02c-fechar-pesquisa-de-lacuna-e-reescrita|Fechar ciclo de lacuna, candidatos e reescrita]]
