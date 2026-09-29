@@ -19,7 +19,7 @@ updatedAt: "2026-09-29T14:05:00-03:00"
 completed: "2026-09-29"
 ---
 
-# Impedir benchmark sintético de gravar em banco persistente
+# Remover benchmark sintético que gravava no banco
 
 Project: [[megabrain-collector|megabrain-collector]]
 Parent: [[07-arquitetura-codigo-performance-e-documentacao-tecnica|P2 — Reauditar arquitetura, código morto e gargalos com evidência atual]]
