@@ -15,7 +15,7 @@ tags: ["arquitetura", "performance", "confiabilidade", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-provider-inventory-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T15:56:00-03:00"
+updatedAt: "2026-09-29T15:57:00-03:00"
 ---
 
 # Tratar 429 e recovery sem fallback silencioso
