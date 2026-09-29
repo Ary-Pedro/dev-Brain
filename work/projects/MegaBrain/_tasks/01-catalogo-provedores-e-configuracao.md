@@ -9,13 +9,13 @@ status: "in_progress"
 priority: "high"
 start: "2026-09-29"
 due: ""
-progress: 33
+progress: 60
 assignees: ["[[pedro cezar]]"]
 tags: ["provedores", "ux", "integracao", "backlog-2026-09-29"]
 subtaskIds: ["mb-provider-inventory-20260929", "mb-provider-setup-ux-20260929", "mb-provider-cost-qualification-20260929"]
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T19:10:00-03:00"
+updatedAt: "2026-09-29T19:22:00-03:00"
 ---
 
 # P1 — Catálogo e configuração clara de provedores por modalidade
