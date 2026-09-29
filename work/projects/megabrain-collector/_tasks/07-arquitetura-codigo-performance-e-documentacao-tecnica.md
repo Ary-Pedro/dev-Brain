@@ -12,10 +12,10 @@ due: ""
 progress: 0
 assignees: ["[[pedro cezar]]"]
 tags: ["arquitetura", "performance", "maintainability", "backlog-2026-09-29"]
-subtaskIds: ["cl-refresh-makesure-20260929", "cl-dead-code-cycle-audit-20260929", "cl-worker-performance-audit-20260929"]
+subtaskIds: ["cl-refresh-makesure-20260929", "cl-dead-code-cycle-audit-20260929", "cl-worker-performance-audit-20260929", "cl-protect-search-benchmark-20260929"]
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-09-29T13:47:00-03:00"
 ---
 
 # P2 — Reauditar arquitetura, código morto e gargalos com evidência atual
@@ -35,3 +35,4 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - [ ] [[07a-atualizar-makesure-e-diagramas-do-codigo|Atualizar Makesure/C4 a partir do código e do runtime atuais]]
 - [ ] [[07b-auditar-codigo-morto-ciclos-e-rotas-legadas|Auditar ciclos, código morto e rotas legadas atuais]]
 - [ ] [[07c-medir-workers-e-performance-de-banco|Medir gargalos de workers, filas e banco]]
+- [ ] [[07d-proteger-benchmark-de-busca|Impedir benchmark sintético de gravar em banco persistente]]

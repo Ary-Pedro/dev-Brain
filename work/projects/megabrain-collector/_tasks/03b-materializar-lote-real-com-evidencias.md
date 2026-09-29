@@ -15,7 +15,7 @@ tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-extractor-status-reconcile-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-09-29T13:47:00-03:00"
 ---
 
 # Materializar lote real autorizado com evidências
@@ -32,6 +32,10 @@ Selecionar um pequeno lote de documentos autorizados já salvos; percorrer outbo
 README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot operacional atual. Backlog planejado; não implica código ou runtime já alterado.
 
 ## Critérios de aceite
+- [ ] Contrato único de extração cobre entity candidates, claims, observations, events, assessments e evidências; valida schema, limites, literalidade e localizador antes da persistência.
+- [ ] Execução registra extractor/version/input/status/rejeição; reprocessamento por revision + extractor version é idempotente.
+- [ ] Contrato único de extração cobre entity candidates, claims, observations, events, assessments e evidências; valida schema, limites, literalidade e localizador antes da persistência.
+- [ ] Execução registra extractor/version/input/status/rejeição; reprocessamento por revision + extractor version é idempotente.
 
 - [ ] Produz entidades/claims/observations/evidências reais que query retorna com `as_of`, fonte/revisão e gap.
 - [ ] Trecho de evidência é literal/validado e não sustenta afirmação além do texto.
