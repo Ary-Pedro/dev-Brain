@@ -5,7 +5,7 @@ parentId: "mb-provider-catalog-20260929"
 id: "mb-provider-inventory-20260929"
 title: "Inventariar provedores e capacidades por modalidade"
 type: "subtask"
-status: "in_review"
+status: "in-review"
 priority: "high"
 start: "2026-09-29"
 due: ""
@@ -15,7 +15,7 @@ tags: ["provedores", "ux", "integracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T19:10:00-03:00"
+updatedAt: "2026-09-30T12:06:00-03:00"
 ---
 
 # Inventariar provedores e capacidades por modalidade
