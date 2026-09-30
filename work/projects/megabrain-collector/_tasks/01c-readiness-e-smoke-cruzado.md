@@ -5,17 +5,17 @@ parentId: "cl-runtime-data-release-20260929"
 id: "cl-cross-service-readiness-20260929"
 title: "Validar readiness cruzada Collector ↔ MegaBrain"
 type: "subtask"
-status: "todo"
+status: "in-progress"
 priority: "high"
-start: ""
+start: "2026-09-30"
 due: ""
-progress: 0
+progress: 10
 assignees: ["[[pedro cezar]]"]
 tags: ["runtime", "dba", "release", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-current-runtime-baseline-20260929", "cl-migration-backup-rollback-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-09-30T16:29:15-03:00"
 ---
 
 # Validar readiness cruzada Collector ↔ MegaBrain
@@ -36,3 +36,8 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - [ ] Chamada a categorias/catalog/candidates/resolve passa pelo endereço/API e scope correto.
 - [ ] Recriar qualquer serviço conserva a rede externa necessária; readiness interna não mascara quebra de integração.
 - [ ] Evidência inclui status/resposta com texto redigido e evita mock/seed.
+
+
+## Execução — 2026-09-30
+
+- Em andamento. Próximo passo: validar API e configuração de rede real entre Collector e MegaBrain, sem mock/seed.

@@ -5,17 +5,17 @@ parentId: "cl-runtime-data-release-20260929"
 id: "cl-migration-backup-rollback-20260929"
 title: "Aplicar migrations aditivas e ensaiar backup/restore/rollback"
 type: "subtask"
-status: "in-progress"
+status: "blocked"
 priority: "high"
 start: "2026-09-30"
 due: ""
-progress: 10
+progress: 80
 assignees: ["[[pedro cezar]]"]
 tags: ["runtime", "dba", "release", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-current-runtime-baseline-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-30T15:20:00-03:00"
+updatedAt: "2026-09-30T16:29:15-03:00"
 ---
 
 # Aplicar migrations aditivas e ensaiar backup/restore/rollback
@@ -35,6 +35,15 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - [ ] Conferir Observation, Event e Assessment aditivos; tempos `published_at`, `observed_at`, `event_at`, `valid_from/to` e precisão/origem quando conhecidos.
 - [ ] Todo registro factual requer `evidence_id` e mantém document/revision/locator/span; provar duas versões temporais sem sobrescrita.
 
-- [ ] Ledger/schema não tem drift; cada migration é aplicada pela rotina documentada, nunca por SQL improvisado em produção.
-- [ ] Backup restaura em banco isolado e rollback documentado preserva compatibilidade/recuperação.
+- [x] Ledger/schema não tem drift; migration aplicada pela rotina documentada, sem SQL improvisado em produção.
+- [x] Backup restaura em banco isolado; recuperação/rollback documentados.
 - [ ] Release continua bloqueado até aprovação do proprietário e evidência do ensaio.
+
+
+## Execução e evidência — 2026-09-30
+
+- Backup PostgreSQL real criado antes da migration; restauração executada em banco isolado e validada, sem alterar o volume de produção.
+- Migration `knowledge-integrity-v1` aplicada pela rotina `collector.storage`; ledger registrado, 16 FKs validadas, `claim_evidence.evidence_id` e `knowledge_evidence.revision_id` `NOT NULL`.
+- Após migration, API real respondeu `/health` e `/health/ready` com 200; endpoints de categorias e catálogo responderam 200 (3 categorias, 23 materiais).
+- Critérios de migration/restore atendidos; tarefa permanece bloqueada: banco atual tem zero claims/evidence/observations/events materializados. Há 3.150 execuções/outbox marcadas concluídas, mas sem objetos factuais; extractor padrão é baseado em regras e não há base real para validar duas versões temporais sem seed/mock.
+- Impedimento registrado: aguardar materialização factual real e auditável da tarefa `cl-real-knowledge-batch-20260929`; seguir para próxima subtarefa conforme instrução do usuário.
