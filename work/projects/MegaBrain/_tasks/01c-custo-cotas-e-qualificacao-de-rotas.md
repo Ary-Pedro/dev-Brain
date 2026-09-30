@@ -5,17 +5,17 @@ parentId: "mb-provider-catalog-20260929"
 id: "mb-provider-cost-qualification-20260929"
 title: "Exibir custo, cotas e qualificação real das rotas"
 type: "subtask"
-status: "todo"
+status: "in_progress"
 priority: "high"
-start: ""
+start: "2026-09-30"
 due: ""
-progress: 0
+progress: 10
 assignees: ["[[pedro cezar]]"]
 tags: ["provedores", "ux", "integracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-provider-inventory-20260929", "mb-provider-setup-ux-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-09-30T"
 ---
 
 # Exibir custo, cotas e qualificação real das rotas
