@@ -5,17 +5,17 @@ parentId: ""
 id: "cl-api-contract-integration-20260929"
 title: "P1 — Garantir contrato de API claro e confiável para MegaBrain"
 type: "task"
-status: "backlog"
+status: "in-progress"
 priority: "high"
-start: ""
+start: "2026-09-30"
 due: ""
-progress: 0
+progress: 10
 assignees: ["[[pedro cezar]]"]
 tags: ["api", "integracao", "contratos", "backlog-2026-09-29"]
 subtaskIds: ["cl-api-contract-runtime-20260929", "cl-research-search-bounds-20260929", "cl-api-docs-sync-20260929", "cl-knowledge-query-contract-20260929"]
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T13:47:00-03:00"
+updatedAt: "2026-09-30T18:20:46-03:00"
 ---
 
 # P1 — Garantir contrato de API claro e confiável para MegaBrain
