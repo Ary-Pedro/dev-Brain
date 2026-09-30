@@ -5,17 +5,17 @@ parentId: "cl-runtime-data-release-20260929"
 id: "cl-current-runtime-baseline-20260929"
 title: "Levantar runtime e banco reais em modo seguro"
 type: "subtask"
-status: "todo"
+status: "in-progress"
 priority: "high"
-start: ""
+start: "2026-09-30"
 due: ""
-progress: 0
+progress: 20
 assignees: ["[[pedro cezar]]"]
 tags: ["runtime", "dba", "release", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T13:47:00-03:00"
+updatedAt: "2026-09-30T12:07:00-03:00"
 ---
 
 # Levantar runtime e banco reais em modo seguro
