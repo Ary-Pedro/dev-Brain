@@ -35,9 +35,9 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - [x] Baseline inclui schema/ledger, tabelas e invariantes de coleta versus conhecimento; cada contagem identifica query, instante e ambiente.
 - [x] Fixtures P0 ficam limitadas a regressão determinística; não entram como evidência de qualidade/recall do acervo.
 
-- [ ] Relatório distingue observação atual de dados anteriores (por exemplo, baseline 47.813 candidatos/4.246 crawl queue é de 24/09, não estado atual).
-- [ ] Não são emitidos texto-fonte, API keys ou dados sensíveis; queries são read-only e sem alteração de estado.
-- [ ] Se infra não levantar, resultado informa falha exata e não converte falta de acesso em ausência de dados.
+- [x] Relatório separa dados atuais do snapshot de 24/09 (47.813 candidatos/4.246 itens de crawl); o estado atual é descrito por status e horário de consulta.
+- [x] Não foram emitidos texto-fonte ou API keys; consultas foram read-only e não alteraram dados.
+- [x] Infraestrutura levantou; API, Postgres e SearXNG foram observados ativos. Ramo de falha de startup não se aplica.
 
 ## Evidência runtime real — 2026-09-30
 
