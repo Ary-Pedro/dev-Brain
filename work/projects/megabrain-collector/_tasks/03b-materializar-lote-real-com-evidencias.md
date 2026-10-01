@@ -9,13 +9,13 @@ status: "blocked"
 priority: "high"
 start: "2026-09-30"
 due: ""
-progress: 0
+progress: 30
 assignees: ["[[pedro cezar]]"]
 tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-extractor-status-reconcile-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-30T23:35:00-03:00"
+updatedAt: "2026-10-01T00:10:00-03:00"
 ---
 
 # Materializar lote real autorizado com evidências
@@ -43,3 +43,9 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 ## Impedimento — 2026-09-30
 Sem produtor real de candidatos: runtime usa só `RuleExtractor` (regex única) e `LLMExtractor` não tem client ligado (ver [[03a-reconciliar-extractor-worker-e-documentacao]]). Materializar lote real exige **decisão do proprietário**: (a) autorizar provedor/modelo/cota para LLMExtractor num lote pequeno, ou (b) ampliar regras determinísticas (cobertura baixa). Nenhum seed/mock será usado como substituto. Desbloqueia 01b, 03c, 04a, 10b.
+
+## Decisão e progresso — 2026-10-01
+- **Decisão do proprietário:** LLM é o produtor principal, `RuleExtractor` é fallback. Autorização de custo/egress dada em lote pequeno; provedor candidato Groq (`openai/gpt-oss-120b`, fallbacks no `.env` do MegaBrain).
+- **Entregue (sem custo, só client falso):** `process_revision` em `collector/knowledge_extraction.py` — LLM opt-in (`COLLECTOR_LLM_ENABLED=1`), teto duro `COLLECTOR_LLM_MAX_RUNS` (ausente/0 = nenhuma chamada), 429 pausa o caminho LLM por 5 min, prompt v2 cobre claim/observation/event/assessment, truncamento `COLLECTOR_LLM_MAX_CHARS`; cada tentativa é run própria (falha do LLM fica auditável). Worker passa a chamar `process_revision`. 6 testes novos; extração 18/18; suíte 445 passed (2 falhas `test_repository` pré-existentes no worktree). Commit `c311685` na branch `agent/backlog-loop`.
+- **Aguardando confirmação para a execução real:** modelo (120b vs 20b), passar `GROQ_API_KEY` ao container do Collector só para o lote, teto de documentos (proposto 20) e amostra diversa por categoria. Sem isso, a tarefa continua `blocked`; nenhum texto foi enviado a serviço externo.
+- Nota de contrato: candidato sem `subject_identity_key` vira `unresolved_entity` e vai para a fila de revisão humana (03c), não vira claim — esperado e por desenho.
