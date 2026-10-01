@@ -9,13 +9,13 @@ status: "in-progress"
 priority: "high"
 start: ""
 due: ""
-progress: 60
+progress: 65
 assignees: ["[[pedro cezar]]"]
 tags: ["roteiro", "qualidade", "workflow", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-gap-search-rewrite-20260929", "mb-script-quality-review-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-30T21:48:00-03:00"
+updatedAt: "2026-09-30T22:00:00-03:00"
 ---
 
 # Concluir uma história real até roteiro aprovado
@@ -46,3 +46,8 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 - Nova execução usou exclusivamente Cloudflare (telemetria 463–467), mas o roteiro foi reprovado por CTA/hook faltando. Revisão e reparo genéricos omitiam esses campos obrigatórios; prompts corrigidos.
 - Rodada seguinte (Cloudflare 468–472) ainda falhou: candidato final sem cenas. Adicionado esquema JSON explícito para `hook`, `beats`, `cta`, `caption`, `hashtags` nos prompts de rascunho/revisão/reparo e diagnóstico estrutural sem texto-fonte. Terceira execução em andamento. Nenhum script foi salvo ou aprovado indevidamente nas duas falhas.
+
+## Gate real e correção — 2026-09-30 22:00
+
+- Terceira rodada produziu script 13 com 6 cenas, Cloudflare declarado, mas quality gate reprovou `scene_spec_valido` e `problema_e_payoff`. Auditoria do registro real: seis `wardrobe` vazios; narração continha frases quebradas por uma expansão mecânica de palavras via `intention` (`e se sentir...`); ato final genérico. Não aprovado.
+- Corrigido contrato pré-persistência para exigir figurino de personagem visível e problema/payoff quando o perfil exige; plano passa figurino concreto, se existir, para cena. Removida expansão mecânica de narração abaixo do mínimo: agora texto curto volta ao modelo ou reprova, sem inflar palavras com frases ruins. Prompts reforçados com meta de 100 palavras, perda concreta e escolha/resultados visíveis. 80 testes relevantes, Ruff e diff check passaram. Quarta rodada ainda não gerou script; quinta rodada em curso.
