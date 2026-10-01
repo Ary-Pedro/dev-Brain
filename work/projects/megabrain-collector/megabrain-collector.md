@@ -11,12 +11,12 @@ customFields: []
 teamMembers: ["[[pedro cezar]]"]
 savedViews: []
 createdAt: "2026-09-10T16:56:27.909Z"
-updatedAt: "2026-09-29T14:52:00-03:00"
+updatedAt: "2026-10-01T01:39:18.231Z"
 ---
 
 # lucide-shovel megabrain-collector
 
-Métricas para radar, vai fazer raspagem em varias origem, para recolher informações/ideias/valores reais e atualizados.
+API independente para pesquisa e coleta autorizada, armazenamento versionado com proveniência e consulta por consumidores como MegaBrain; também pretende materializar conhecimento temporal com entidades, claims, evidências, relações e freshness. Não cria roteiro nem vídeo.
 
 ## Tasks
 - [x] [[paginar-domínios-e-validar-contratos-da-api|Paginar domínios e validar contratos da API]]
@@ -27,22 +27,9 @@ Métricas para radar, vai fazer raspagem em varias origem, para recolher informa
 - [x] [[bloco-b-pipeline-coleta-para-conhecimento|Bloco B — pipeline automático documento → claim/evidência]]
 - [x] [[bloco-c-source-gateway|Bloco C — SourceGateway (HN/Wikipedia como implementações do contrato)]]
 - [x] [[bloco-d-artifact-extractor|Bloco D — Artifact/Extractor (acesso ≠ formato)]]
-- [x] [[bloco-e-quality|Bloco E — Quality (qualidade como dado e controle de fluxo)]]
-- [x] [[bloco-f-discovery|Bloco F — Discovery (priorizar ganho de conhecimento, não URLs)]]
-
-## Escopo ideal
-
-Collector é ferramenta viva para consulta de conteúdo categorizado e pesquisa/coleta autorizada de várias origens, além da base temporal de conhecimento auditável prometida no README/PLANEJAMENTO. É dono da busca, texto, proveniência, revisão e frescor; MegaBrain consome APIs e cria obra autoral. Collector não gera roteiro/vídeo nem deve ser limitado a histórias ou a um único site.
-
-## Backlog arquitetural levantado em 2026-09-29
-
-Os dez épicos novos complementam as tarefas concluídas listadas abaixo. `P1` inclui release/schema, evidência de runtime e fluxos reais; `P2` inclui cobertura, observabilidade e simplificação após medição. P9 é condicional: nenhum banco vetorial é requisito de produção até ganho medido. Relatórios de 24/09 e início de 29/09 são snapshots, não estado vivo atual. Correção segura nesta rodada: dashboard local endurecido e benchmark sintético inseguro removido; sem migration ou escrita em banco.
-
-### Épicos novos
-
-- [ ] [[10-projecoes-vetoriais-grafo-cache|P9 — Prototipar projeções opcionais sem tocar a fonte da verdade]] (10a desenho concluído; benchmark real, grafo/cache e go/no-go abertos).
-
-- [ ] [[01-estado-runtime-dados-e-release|P1 — Restabelecer evidência de runtime, dados e release]]
+- [x] [[bloco-e-quality|Bloco E — Quality (ExtractionQuality como parte do dado e do controle de fluxo)]]
+- [x] [[bloco-f-discovery|Bloco F — Discovery (parar de maximizar URLs, priorizar ganho de conhecimento)]]
+- [ ] [[p1-—-restabelecer-evidência-de-runtime,-dados-e-release|P1 — Restabelecer evidência de runtime, dados e release]]
 - [ ] [[02-contrato-api-e-integracao-editorial|P1 — Garantir contrato de API claro e confiável para MegaBrain]]
 - [ ] [[03-materializacao-de-conhecimento-auditavel|P1 — Provar pipeline real de documento para conhecimento auditável]]
 - [ ] [[04-qualidade-e-medicao-de-dados-reais|P1/P2 — Medir qualidade, frescor e cobertura do conhecimento real]]
@@ -51,3 +38,5 @@ Os dez épicos novos complementam as tarefas concluídas listadas abaixo. `P1` i
 - [ ] [[07-arquitetura-codigo-performance-e-documentacao-tecnica|P2 — Reauditar arquitetura, código morto e gargalos com evidência atual]]
 - [ ] [[08-observabilidade-slo-e-diagnostico-operacional|P2 — Definir SLOs e observabilidade mínima útil]]
 - [ ] [[09-seguranca-retencao-e-governanca-de-dados|P1/P2 — Fechar segurança, retenção e governança do acervo]]
+- [ ] [[10-projecoes-vetoriais-grafo-cache|P9 — Prototipar projeções opcionais sem tocar a fonte da verdade]]
+- [x] [[08d-dashboard-local-seguro-e-responsivo|Endurecer UX e segurança do dashboard local]]
