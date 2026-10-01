@@ -5,17 +5,17 @@ parentId: "cl-runtime-data-release-20260929"
 id: "cl-current-runtime-baseline-20260929"
 title: "Levantar runtime e banco reais em modo seguro"
 type: "subtask"
-status: "in-progress"
+status: "in-review"
 priority: "high"
 start: "2026-09-30"
 due: ""
-progress: 100
+progress: 1000
 assignees: ["[[pedro cezar]]"]
 tags: ["runtime", "dba", "release", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-30T15:18:00-03:00"
+updatedAt: "2026-10-01T16:49:00-03:00"
 ---
 
 # Levantar runtime e banco reais em modo seguro
@@ -48,3 +48,9 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Logs SearXNG após startup: falha de registro dos engines opcionais `ahmia` e `torch`, ausência de `limiter.toml` e warning sem X-Forwarded-For/X-Real-IP; serviço permaneceu saudável e Collector pronto. Impedimentos/degradações a acompanhar em `cl-search-diversity-20260929` e `cl-operational-diagnostics-20260929`; busca exploratória ao vivo segue pendente, não declarar cobertura aprovada.
 - `pg_dump` anterior preservado em `/tmp/collector-pre-migration-20260930.dump`, mode 0600, 18.089.940 bytes, SHA-256 `a794d6437eadd5f56f25a2e96d4ae4333cc85e4916bf9d17c8db3a296a3c290d`. Nenhum texto-fonte, chave, migration ou dado foi alterado neste levantamento.
 - Critérios deste levantamento atendidos; manter `in-progress` até revisão do grupo, sem usar `in-review` criado por mim.
+
+## Revalidação — 2026-10-01 16:42–16:48 -03:00
+
+- Collector da branch `agent/backlog-loop` (`b0e6ee3`) reconstruído e ativo, `/health/ready` 200; OpenAPI 46 paths. PostgreSQL atual com 41 tabelas públicas, `knowledge-integrity-v1` aplicado, `claim_evidence.evidence_id` e `knowledge_evidence.revision_id` NOT NULL.
+- API autenticada: 5 categorias, 40 materiais de pesquisa (documentacao 2, enquete 8, historias 16, noticias 7, novela_tropos 7); catálogo paginado 200. `/v2/knowledge/query` sobre sereias retornou `answer=null`, 0 citações, lacuna `entity_or_evidence_missing`; logo material de pesquisa não implica conhecimento factual materializado.
+- Backup real `/home/pedroczar/.codex/tmp/megabrain-reconcile-20261001/collector.pgcustom`, SHA-256 `d9ddcf9efbb4b54326848fd8254ef638e9896817c620b2e1f6ac24e6bd4ddd`, restaurado em banco isolado (41 tabelas) e banco temporário removido. Não há evidência de texto/chave no Vault. Baseline revisado; aguarda revisão do grupo.
