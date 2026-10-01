@@ -9,13 +9,13 @@ status: "in-progress"
 priority: "high"
 start: "2026-09-29"
 due: ""
-progress: 60
+progress: 75
 assignees: ["[[pedro cezar]]"]
 tags: ["arquitetura", "performance", "confiabilidade", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-provider-inventory-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T15:57:00-03:00"
+updatedAt: "2026-09-30T21:39:00-03:00"
 ---
 
 # Tratar 429 e recovery sem fallback silencioso
@@ -42,3 +42,7 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Gateway texto/imagem/vídeo interrompe tentativa após 429; Groq/Pollinations e Cloudflare texto não repetem nem trocam conta; Cloudflare imagem não repete nem muda conta. Vídeo interrompe também ao esgotar quota ZeroGPU e não troca token silenciosamente.
 - `Retry-After` agora é propagado até telemetria/cooldown, incluindo exceções encapsuladas; preflight registra cooldown sem zerar falha de geração.
 - 97 regressões focadas e Ruff passam localmente. O fail-fast cobre a execução atual; uma nova requisição ainda pode selecionar outra rota elegível automaticamente após o cooldown filtrar a primeira. API/worker/Studio não estavam ativos; sincronização visual/runtime e consentimento explícito persistente seguem sem comprovação/implementação. Ver `makesure/megabrain/05-comparacao/relatorios/IMPLEMENTACAO-429-E-PROVEDORES-2026-09-29.md`.
+
+## Falha real descoberta — 2026-09-30
+
+- Workflow iniciado explicitamente em Cloudflare usou Groq por perda de `llm_route` na desserialização Temporal (união `PipelineActivityInput | PipelineActivityRoutedInput`). Groq respondeu 429. Não houve fallback intencional, mas houve troca silenciosa efetiva de rota: P0 de contrato/custo. Corrigida ordem da união e obrigatório o campo `llm_route` no payload novo; teste de payload Temporal local passa. A validação runtime pós-restart ainda é necessária antes de concluir.

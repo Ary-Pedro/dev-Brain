@@ -5,17 +5,17 @@ parentId: "mb-script-quality-20260929"
 id: "mb-approved-real-script-20260929"
 title: "Concluir uma história real até roteiro aprovado"
 type: "subtask"
-status: "todo"
+status: "in-progress"
 priority: "high"
 start: ""
 due: ""
-progress: 0
+progress: 45
 assignees: ["[[pedro cezar]]"]
 tags: ["roteiro", "qualidade", "workflow", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-gap-search-rewrite-20260929", "mb-script-quality-review-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-09-30T21:39:00-03:00"
 ---
 
 # Concluir uma história real até roteiro aprovado
@@ -36,3 +36,8 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - [ ] Existe história real, completa e aprovada pela pessoa; cenário/estilo/categoria são coerentes.
 - [ ] Evidência distingue Collector utilizado, fontes selecionadas, resposta de IA, gravação, revisão e aprovação humana.
 - [ ] Sem fallback/mock, sem usar texto de fonte como conteúdo final e sem marcar aprovado quando provider rejeita.
+
+## Execução real — 2026-09-30 21:39
+
+- Grupo narrativo 2 reescrito (revisão 4, 4 referências selecionadas, zero janelas exatas de 10 palavras com fonte), associado ao projeto 34, universo 40, classificação 3 e materializado como ideia 263.
+- Primeira tentativa de workflow retornou 503 porque Temporal estava desligado; orquestrador foi iniciado. Segunda tentativa criou workflow, mas roteirização falhou: apesar de `llm_route=text-cloudflare-brain2`, o worker chamou Groq e recebeu 429. Causa rastreada ao decoder Temporal: união de dataclasses tentava `PipelineActivityInput` antes de `PipelineActivityRoutedInput` e descartava silenciosamente o campo novo. Ordem corrigida e `llm_route` exigido; teste real de serialização confirma compatibilidade com payload antigo e int legado. Reexecução pendente.
