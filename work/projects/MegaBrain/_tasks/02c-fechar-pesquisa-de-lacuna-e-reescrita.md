@@ -5,17 +5,17 @@ parentId: "mb-live-story-flow-20260929"
 id: "mb-gap-search-rewrite-20260929"
 title: "Fechar ciclo de lacuna, candidatos e reescrita"
 type: "subtask"
-status: "in-progress"
+status: "done"
 priority: "high"
 start: ""
 due: ""
-progress: 0
+progress: 100
 assignees: ["[[pedro cezar]]"]
 tags: ["api", "historias", "collector", "e2e", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-real-group-synopsis-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-30T21:26:00-03:00"
+updatedAt: "2026-09-30T21:35:00-03:00"
 ---
 
 # Fechar ciclo de lacuna, candidatos e reescrita
@@ -33,6 +33,18 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 ## Critérios de aceite
 
-- [ ] Busca retorna candidatos por bloco com categoria, texto disponível, query, domínio, data e truncamento; mantém fontes separadas até seleção humana.
-- [ ] Remover fonte da história e pedir pendência nova não apaga outras referências nem exige novo vídeo por fonte.
-- [ ] Reescrita integra história antiga, lacuna e referências selecionadas; registra nova versão e não copia conteúdo literal das fontes.
+- [x] Busca retorna candidatos por bloco com categoria, texto disponível, query, domínio, data e truncamento; mantém fontes separadas até seleção humana.
+- [x] Remover fonte da história e pedir pendência nova não apaga outras referências nem exige novo vídeo por fonte.
+- [x] Reescrita integra história antiga, lacuna e referências selecionadas; registra nova versão e não copia conteúdo literal das fontes.
+
+## Execução real — 2026-09-30 21:28
+
+- Grupo 2 pesquisou lacuna curta/longa: modelo gerou 10 termos; Collector executou três query runs, cinco candidatos de cinco domínios, com textos persistidos e proveniência. Os resultados foram genéricos sobre reconstrução de confiança, úteis só como contexto; um candidato foi selecionado explicitamente, dois materiais redundantes removidos da história sem exclusão no Collector.
+- `POST /story-groups/2/rewrite` 200: sinopse revisão 2 integra base anterior, lacuna e nova referência; revisão 3 após associar projeto. Auditoria detectou reprodução literal da moral de uma fonte; gate mecânico agora recusa essa saída. Reescrita limpa em andamento; ainda não marcar `done`.
+- Limitação: duas queries exploratórias não retornaram candidatos; a API declarou rota de descoberta indisponível e preservou os cinco resultados obtidos.
+
+## Review final — 2026-09-30 21:35 -03:00
+
+- API real: pedido de enriquecimento 1 `completed`, 10 termos, 3 queries rastreáveis, 5 candidatos; seleção explícita de 1 e desmarcação de 2 originais. Grupo 2 manteve quatro referências selecionadas e nenhuma foi apagada do Collector.
+- Reescrita revisão 2 incorporou a lacuna, mas auditoria detectou moral copiada. Gate de 10 palavras literais foi adicionado a agrupamento/reescrita; revisão 4 passou pelo gate e foi auditada contra os quatro textos resolvidos: zero janelas exatas de dez palavras. Versão anterior preservada no histórico, pauta da revisão 4 materializada separadamente (ideia 263 supersede 262).
+- 24 testes do workflow passaram. Qualidade audiovisual e agrupamento temático são gates separados ainda abertos.
