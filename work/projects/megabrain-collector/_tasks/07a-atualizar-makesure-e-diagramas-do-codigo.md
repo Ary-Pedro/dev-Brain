@@ -5,11 +5,11 @@ parentId: "cl-architecture-code-performance-20260929"
 id: "cl-refresh-makesure-20260929"
 title: "Atualizar Makesure/C4 a partir do código e do runtime atuais"
 type: "subtask"
-status: "todo"
+status: "in-progress"
 priority: "medium"
-start: ""
+start: "2026-10-01"
 due: ""
-progress: 0
+progress: 10
 assignees: ["[[pedro cezar]]"]
 tags: ["arquitetura", "performance", "maintainability", "backlog-2026-09-29"]
 subtaskIds: []
