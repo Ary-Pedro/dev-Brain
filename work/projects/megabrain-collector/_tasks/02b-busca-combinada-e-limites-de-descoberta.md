@@ -5,17 +5,17 @@ parentId: "cl-api-contract-integration-20260929"
 id: "cl-research-search-bounds-20260929"
 title: "Validar busca combinada local + exploratória e limites"
 type: "subtask"
-status: "in-progress"
+status: "in-review"
 priority: "high"
 start: "2026-09-30"
 due: ""
-progress: 95
+progress: 100
 assignees: ["[[pedro cezar]]"]
 tags: ["api", "integracao", "contratos", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-api-contract-runtime-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T17:05:00-03:00"
+updatedAt: "2026-10-01T17:20:00-03:00"
 ---
 
 # Validar busca combinada local + exploratória e limites
@@ -72,3 +72,8 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Corrigido `_is_relevant`: com tópico de 3+ âncoras e título genérico, correspondência no início do texto precisa de pelo menos duas âncoras repetidas; menção única em lista não qualifica fonte. Teste de regressão adicionado; `tests/test_research_materials.py`: 36 passed; suíte completa: 482 passed, 26 skipped; Ruff e diff check limpos.
 - Rebuild real e reteste: `stored_only` retornou só artigo especializado (ID `6aee5e66-8ce4-4b54-a04c-9c3e7669feb9`, query `e48efe12-4889-468d-8387-831b7e80b627`); página genérica excluída sem apagar acervo. `combined` retornou 1 local + 1 exploratório de domínios diferentes (novo ID `8d5793b4-3b73-401f-beb2-c707018e93b2`, query `06393657-4eb6-4429-9e02-653da8b0aee3`), ambos texto completo, sem truncamento. Fonte nova tem 4.308 caracteres, título e 38 menções ao assunto; algum boilerplate no começo permanece, sem inviabilizar revisão humana.
 - Auditoria de política: 5.311 domínios inventariados, 0 revisões de domínio; isso não autoriza crawl. Pesquisa pontual continuou sujeita a URL/robots/IP e veto explícito. Falta ensaio PostgreSQL independente de corrida revisão-vs-persistência; manter `in-progress`, não declarar contrato inteiro concluído.
+
+## Gate PostgreSQL de concorrência — 2026-10-01 17:20 -03:00
+
+- Teste novo `test_research_policy_check_waits_for_concurrent_revocation` em `tests/test_postgres.py`, commit `524eac4`, rodou em PostgreSQL 16 real, banco isolado `collector_test_policy_20261001`: **1 passed**. Uma transação grava revogação ainda não confirmada sob o mesmo advisory lock; consulta concorrente de política permanece bloqueada até o commit e retorna veto verdadeiro. Demonstra que a verificação final não observa permissão obsoleta durante essa corrida.
+- Banco e contêiner temporários removidos; volume de produção não alterado. Ruff/diff check limpos. Evidência de modos real anterior + amostra nova e gate PG permitem `in-review`; revisão do grupo ainda necessária antes de `done`.
