@@ -5,17 +5,17 @@ parentId: "cl-architecture-code-performance-20260929"
 id: "cl-refresh-makesure-20260929"
 title: "Atualizar Makesure/C4 a partir do código e do runtime atuais"
 type: "subtask"
-status: "in-progress"
+status: "in-review"
 priority: "medium"
 start: "2026-10-01"
 due: ""
-progress: 10
+progress: 100
 assignees: ["[[pedro cezar]]"]
 tags: ["arquitetura", "performance", "maintainability", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-10-01T16:05:00-03:00"
 ---
 
 # Atualizar Makesure/C4 a partir do código e do runtime atuais
@@ -33,6 +33,15 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 ## Critérios de aceite
 
-- [ ] Relatório registra commit/dirty working tree, arquivos de origem, hora de geração e comandos.
-- [ ] Dois fluxos de entrada e convergência journal/outbox são mostrados corretamente.
-- [ ] Snapshots antigos são marcados históricos ou substituídos sem perda de evidência.
+- [x] Relatório registra commit/dirty working tree, arquivos de origem, hora de geração e comandos.
+- [x] Dois fluxos de entrada e convergência journal/outbox são mostrados corretamente.
+- [x] Snapshots antigos são marcados históricos ou substituídos sem perda de evidência.
+
+## Evidência (2026-10-01)
+
+Pasta: `/home/pedroczar/devSpace/projeto/makesure/raspagem` (fora de git).
+
+- Critério 1: `05-comparacao/REGENERACAO-2026-10-01.md` registra commit (`f14ee03246aa235e070d2a2b2736f8795907c3a6`, snapshot via `git archive`; HEAD inicial `5dc88f8`; HEAD final `b6bfe17`), dirty (edições concorrentes de outro agente no worktree, excluídas do snapshot), arquivos de origem, hora (15:49:00-15:49:31 -03:00), comandos e versões (pydeps 3.0.8, structurizr 2026.09.19, PlantUML 1.2026.8, dot 14.1.2). Log em `05-comparacao/evidencias-2026-10-01/gerar-sh.log`. `gerar.sh` agora aceita `COLLECTOR_ROOT`.
+- Critério 2: `03-estatico/fluxos/7-convergencia.svg` (curado, `tools/convergencia.dot`) mostra caminho A (`/v2/collections`, `/v2/jobs` -> `queue_loop`) e caminho B (`/v2/admin/crawl-queue` -> `crawl_loop`/`crawl_writer`) convergindo em `journal.publish` -> `knowledge_outbox` -> `knowledge_loop` -> `process_revision` -> `llm_chain`/`llm_providers` -> `RuleExtractor` fallback. `fluxos/5-conhecimento.svg` (gerado) contém `process_revision`, `llm_chain`, `llm_providers`, `resolve_chain`. C4: `02-c4/render/workspace-codigo/structurizr-FluxoSources.svg` e `FluxoCrawl.svg`, componente `llmProviders`. Limite: a aresta publish->outbox é SQL e só aparece no desenho curado/DSL.
+- Critério 3: estado de 29/09 copiado integralmente (rsync, 4,4 MB, `diff -rq` limpo) para `_historico/2026-09-29/` ANTES de regenerar; `README.txt` separa HISTÓRICO x ATUAL. `04-runtime/` não regenerado (exigiria subir stack), permanece histórico.
+- Pendência: o worktree contém `docs/architecture/generated/` (layout antigo), divergente; ver 07b.

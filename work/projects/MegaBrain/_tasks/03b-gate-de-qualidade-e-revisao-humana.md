@@ -5,17 +5,17 @@ parentId: "mb-script-quality-20260929"
 id: "mb-script-quality-review-20260929"
 title: "Aprimorar gate literário e revisão humana"
 type: "subtask"
-status: "in-review"
+status: "done"
 priority: "high"
 start: ""
 due: ""
-progress: 90
+progress: 100
 assignees: ["[[pedro cezar]]"]
 tags: ["roteiro", "qualidade", "workflow", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-script-contract-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T12:00:00-03:00"
+updatedAt: "2026-10-01T17:20:00-03:00"
 ---
 
 # Aprimorar gate literário e revisão humana
@@ -59,3 +59,10 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Suíte: 786 passed, 54 skipped, 1 failed pré-existente (`test_reset_poc.py::test_cli_refuses_non_dry_run`). Ruff verde.
 - Pendências para o proprietário: (a) `approved_by` é opcional e informado pelo cliente (API sem autenticação de usuário): decidir se vira obrigatório/derivado de login; (b) migração `20260930_01` precisa ser aplicada em runtime (não executada aqui); (c) a UI (Appsmith/Studio) ainda não consome `quality_gate.failures`/`approved_by`; (d) o texto "Ainda falta um roteiro aprovado por humano" continua na 03c, fora deste escopo; (e) `workers/tests/test_quality_gate_real_script.py` citado no briefing não existe neste worktree; a cobertura real do script 14/15 não foi reproduzida aqui (sem DB/rede).
 - Progresso 90%: o restante é validação em runtime com provedor real e revisão humana (03c).
+
+## Review final — 2026-10-01 (orquestrador)
+- **Validado (orquestrador):** branch `agent/mb-editorial` mesclada em `agent/backlog-loop`; suíte de workers com o env do Makefile: **793 passed / 54 skipped / 1 failed** (`test_reset_poc::test_cli_refuses_non_dry_run`, ANSI, também no baseline). Ruff limpo.
+- **Regressão achada na integração e corrigida:** o teste `test_quality_gate_real_script.py` do Codex ficara **sem rastreio** e fora das branches; ao commitá-lo, `test_expired_circuit_is_available_for_router_probe` falhou porque o gate da 07b exigia `route.id`. O gate agora usa `getattr(route, "id", None)` (commit na `agent/backlog-loop`). Também corrigido um erro meu: o commit-base do MegaBrain omitira esse teste e `docs/ai-provider-inventory-2026-09-29.md`; agora estão versionados.
+- **Migration** `db/migrations/20260930_01_script_approval_provenance.sql` lida: só `ADD COLUMN IF NOT EXISTS approved_by/approved_at` (aditiva, idempotente, sem reescrita). **Não aplicada em runtime**: rodar `make migrate` no release.
+- **Ressalva aceita:** `approved_by` é texto informado pelo cliente (a API não tem login). O critério “registra pessoa” vale como rastro editorial, não como identidade autenticada — decisão do proprietário se deve virar obrigatório/derivado de autenticação. UI ainda não exibe `quality_gate.failures` nem `approved_by` (frontend, ver 05d).
+- Scripts reais 14/15 não foram reavaliados (exigem DB/rede/provedor); isso pertence à 03c.
