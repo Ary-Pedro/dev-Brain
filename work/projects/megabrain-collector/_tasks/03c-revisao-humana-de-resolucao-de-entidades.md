@@ -36,3 +36,7 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - [ ] Nome igual não efetua merge silencioso; reviewer pode aceitar/rejeitar e rastrear decisão/alias.
 - [ ] IDs estáveis resolvem consultas e relations depois da revisão; produtores antigos migrados ou isolados com compatibilidade explícita.
 - [ ] Operação é auditável e reversível segundo política.
+
+## Descoberta em lote real — 2026-10-01 17:17 -03:00
+
+- Primeira extração LLM real completada (03b) produziu 8 `entity_resolution_candidate` pendentes por ausência legítima de ID estável; 3 nomes de obra duplicados e 3 sujeitos genéricos. `entity_resolution.confirm/reject` existem como funções, mas não há rota HTTP de listagem/decisão, nem replay seguro do candidato rejeitado para claim após confirmação. Reexecutar LLM sem isso repetiria propostas. Critério de aceite da subtarefa permanece aberto; implementar fluxo revisável antes de promover fatos.

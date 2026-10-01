@@ -15,7 +15,7 @@ tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-extractor-status-reconcile-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T17:14:00-03:00"
+updatedAt: "2026-10-01T17:17:00-03:00"
 ---
 
 # Materializar lote real autorizado com evidências
@@ -70,3 +70,9 @@ cd ~/devSpace/projeto/.worktrees/megabrain-collector
 
 - Diagnóstico: Groq retornou conteúdo não parseável como array em 2/3 chamadas. Documentação oficial Groq de Structured Outputs consultada; JSON object mode é opção suportada. Prompt v3 agora exige objeto `{"candidates":[...]}`, parser aceita envelope e array legado; cliente Groq solicita `response_format=json_object`, sem impor isso a outros providers. Commit `e8faa60`; 32 testes focados, suíte completa 484 passed/27 skipped, Ruff e build Docker passaram.
 - Ainda **sem nova prova live** da correção: último run recebeu 429 e a conta/cota precisa esfriar. Não marcar tarefa concluída; próximo lote pequeno só depois de cooldown/quota e auditoria de evidência/identidade.
+
+## Validação live do contrato v3 — 2026-10-01 17:17 -03:00
+
+- Uma execução adicional autorizada, com teto global aumentado apenas de 3 para 4, reprocessou revisão pública já salva da Wikipédia sobre o Pastor Mentiroso. `llm:groq` v3 **completed** com JSON parseado, 8 candidatos e 8 rejeições `unresolved_entity`; `persisted=0`. Portanto correção JSON funciona no provedor real, mas contrato de identidade impede afirmar conhecimento sem revisão.
+- Oito propostas auditáveis foram criadas: 3 vezes “O Pastor Mentiroso e o Lobo” (`work`), 2 “Esta página” (`webpage`) e 3 genéricas isoladas (`artwork`, `content`, `source`). Nenhum merge automático ou claim. Conteúdo não serve como prova factual conhecida; não promover.
+- Inspeção da fila de fontes: documentos BBC recentes no journal têm só 81–279 caracteres (snippets RSS), embora títulos pareçam artigos completos; não usar essa fila para provar extração de texto integral. Materiais de pesquisa separados podem ter artigo completo, mas não entram automaticamente no outbox de conhecimento. Próximo passo: rota de revisão/replay de candidatos com identidade estável (03c) e lote de documentos de conteúdo completo, não snippets.
