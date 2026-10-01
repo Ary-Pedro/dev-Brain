@@ -5,7 +5,7 @@ parentId: "cl-architecture-code-performance-20260929"
 id: "cl-refresh-makesure-20260929"
 title: "Atualizar Makesure/C4 a partir do código e do runtime atuais"
 type: "subtask"
-status: "in-review"
+status: "done"
 priority: "medium"
 start: "2026-10-01"
 due: ""
@@ -15,7 +15,7 @@ tags: ["arquitetura", "performance", "maintainability", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T16:05:00-03:00"
+updatedAt: "2026-10-01T18:10:00-03:00"
 ---
 
 # Atualizar Makesure/C4 a partir do código e do runtime atuais
@@ -45,3 +45,6 @@ Pasta: `/home/pedroczar/devSpace/projeto/makesure/raspagem` (fora de git).
 - Critério 2: `03-estatico/fluxos/7-convergencia.svg` (curado, `tools/convergencia.dot`) mostra caminho A (`/v2/collections`, `/v2/jobs` -> `queue_loop`) e caminho B (`/v2/admin/crawl-queue` -> `crawl_loop`/`crawl_writer`) convergindo em `journal.publish` -> `knowledge_outbox` -> `knowledge_loop` -> `process_revision` -> `llm_chain`/`llm_providers` -> `RuleExtractor` fallback. `fluxos/5-conhecimento.svg` (gerado) contém `process_revision`, `llm_chain`, `llm_providers`, `resolve_chain`. C4: `02-c4/render/workspace-codigo/structurizr-FluxoSources.svg` e `FluxoCrawl.svg`, componente `llmProviders`. Limite: a aresta publish->outbox é SQL e só aparece no desenho curado/DSL.
 - Critério 3: estado de 29/09 copiado integralmente (rsync, 4,4 MB, `diff -rq` limpo) para `_historico/2026-09-29/` ANTES de regenerar; `README.txt` separa HISTÓRICO x ATUAL. `04-runtime/` não regenerado (exigiria subir stack), permanece histórico.
 - Pendência: o worktree contém `docs/architecture/generated/` (layout antigo), divergente; ver 07b.
+
+## Review final — 2026-10-01 (orquestrador)
+Conferido: `_historico/2026-09-29/` (4,4 MB) preserva o estado anterior; `05-comparacao/REGENERACAO-2026-10-01.md` registra HEAD/dirty/hora/comandos/versões; fluxos 1–7 e C4 regenerados (fluxo 7 = convergência, desenho curado porque o callgraph por AST não enxerga a aresta SQL `journal.publish → knowledge_outbox`). **Ressalva honesta:** os artefatos refletem o snapshot imutável do commit `f14ee03`; o HEAD atual (`b6bfe17`) tem 1 commit a mais (aresta `journal.purge → knowledge_records.redact_document` e a rota de expurgo derivada) que ainda não está nos diagramas — regenerar antes de usar como referência de release. `04-runtime/` (OTel) segue histórico por exigir subir a stack.

@@ -5,7 +5,7 @@ parentId: "cl-architecture-code-performance-20260929"
 id: "cl-dead-code-cycle-audit-20260929"
 title: "Auditar ciclos, código morto e rotas legadas atuais"
 type: "subtask"
-status: "in-review"
+status: "done"
 priority: "medium"
 start: "2026-10-01"
 due: ""
@@ -15,7 +15,7 @@ tags: ["arquitetura", "performance", "maintainability", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-refresh-makesure-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T16:05:00-03:00"
+updatedAt: "2026-10-01T18:10:00-03:00"
 ---
 
 # Auditar ciclos, código morto e rotas legadas atuais
@@ -44,3 +44,6 @@ Relatório: `/home/pedroczar/devSpace/projeto/makesure/raspagem/05-comparacao/AU
 - Critério 1: achados com arquivo:linha e classe remover/manter/decidir. Ciclos: um SCC de 13 módulos, 23 ciclos, TODOS fechados por imports adiados em função (zero ciclos de topo); hub = `storage.py:118,121`. O ciclo adapters/gateway antigo não existe mais; web<->extractor persiste (`extractor.py:54-126`, `web.py:299`). Rotas: 7 operações consumidas pelo MegaBrain (`radar/collector.py`, `operations.py:60`); `/v2/changes` e `/v2/jobs` configurados no MegaBrain (`CHANGES_ENABLED=1`) mas sem consumidor em código.
 - Critério 2: nada foi proposto para remoção imediata; candidatos mortos (`backfill_from_journal`, `schedule_stale`/`knowledge_quality`, `entity_resolution.confirm/reject`, etc.) estão "decidir" e só testes os chamam; `/v1/*` classificado "manter".
 - Critério 3: nenhum arquivo do worktree/megabrain-collector foi editado ou limpo (`git status --porcelain` do worktree vazio no fim; as edições vistas no meio foram de outro agente). Análise sobre snapshot em `/tmp`. Vulture rodou via `uvx` temporário.
+
+## Review final — 2026-10-01 (orquestrador)
+Reconferido por busca própria: `backfill_from_journal`, `schedule_stale`, `pending_gap_queries`, `archive_unapproved_failures` e `entity_ids_for_name` têm 0 chamadores em `collector/` e `scripts/` (só testes); `/v2/changes` e `/v2/jobs*` não têm consumidor no código do MegaBrain e `RADAR_COLLECTOR_CHANGES_ENABLED` não é lida por nenhum `.py/.ts/.tsx`. Auditoria é somente relatório: nada removido; todos os itens “decidir” são decisão do proprietário (ex.: ciclo `storage ↔ domínio` fechado por imports adiados, severidade média). Relatório em `makesure/raspagem/05-comparacao/AUDITORIA-CODIGO-MORTO-CICLOS-ROTAS-2026-10-01.md`.
