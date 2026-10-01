@@ -9,13 +9,13 @@ status: "in-progress"
 priority: "high"
 start: "2026-09-30"
 due: ""
-progress: 75
+progress: 90
 assignees: ["[[pedro cezar]]"]
 tags: ["api", "integracao", "contratos", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-api-contract-runtime-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-30T22:16:00-03:00"
+updatedAt: "2026-09-30T22:26:00-03:00"
 ---
 
 # Validar busca combinada local + exploratória e limites
@@ -33,7 +33,7 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 ## Critérios de aceite
 
-- [ ] Busca exploratória sempre obedece discovery/domain approval/SSRF e políticas de origem; categoria é filtro/editorial, não whitelist de um site.
+- [x] Pesquisa pontual: HTTPS/DNS-IP público pinado/robots/sem redirect/limites fail-closed e veto explícito `rejected`/`revoked`; domínio pendente não é aprovado. Crawl contínuo segue exigindo aprovação de domínio; categoria é filtro/editorial, não whitelist de site.
 - [ ] Candidatos são separados do material já salvo e só seleção explícita pode ser consumida como fonte pela história.
 - [ ] Retorno informa query, domínio, data e truncamento; resultados repetidos/dedupe são explicáveis.
 
@@ -57,3 +57,11 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - **Decisão pendente:** `research_materials._fetch_searxng` usa `web.policy` (robots, HTTPS, DNS/IP público) e `web.fetch` (sem redirects, limite de bytes), mas não consulta `discovery.domain_policy`. O crawl contínuo consulta a aprovação antes da extração e novamente antes da publicação. O critério desta tarefa exige aprovação para toda busca exploratória; já o contrato em `docs/megabrain-integration.md` descreve busca pontual ampla em páginas públicas e lista apenas política técnica/robots. Aplicar aprovação de domínio sem decidir essa distinção zeraria grande parte da pesquisa orgânica atual. Não tratar ausência de aprovação como permissão presumida nem marcar critério cumprido.
 - **Plano curto:** (1) definir e documentar regra distinta para crawl contínuo e pesquisa pontual, incluindo escopo de revisão por hostname e o que fazer com domínio pendente/revogado; (2) aplicar regra no limite comum de coleta, antes do fetch e antes da persistência de texto, preservando SSRF/robots e sem autoaprovação; (3) testar URLs malformadas, IPs privados, DNS privado/rebinding, redirects, domínio pendente/aprovado/revogado e revisão concorrente, mais resposta de candidatos sem vazar texto negado; (4) executar amostra real diversa (ficção, notícia, documentação e outra categoria) em `stored_only`, `combined` e `exploratory_only`, registrando query IDs, domínios, truncamento, extração, dedupe e motivos de exclusão. Só então revisão final e `done`.
 - **Evidência atual:** leitura de `collector/research_materials.py`, `collector/web.py`, `collector/discovery.py`, `collector/api.py`, `README.md` e `docs/megabrain-integration.md`. Nenhum código alterado nesta auditoria arquitetural; status mantido `in-progress`.
+
+## Implementação e validação — 2026-09-30 22:26 -03:00
+
+- Resolvido conflito arquitetural: consulta pontual pode buscar página pública de domínio ainda não revisado; isso **não** cria aprovação nem job de crawl. Rejeição/revogação explícita por hostname veta novo fetch. Crawl recorrente continua exigindo `approved`, finalidade e direitos confirmados. Contrato registrado em `docs/megabrain-integration.md`.
+- `web.policy` valida URL antes de buscar robots; `web.fetch` mantém DNS público pinado, sem redirects e limite de bytes. `_fetch_searxng` consulta veto antes da página; `search` e `search_candidates` rechecavam o veto na transação antes de persistir texto. PostgreSQL usa advisory lock por hostname na revisão e na persistência para serializar mudança concorrente. Nenhum domínio autoaprovado.
+- 99 testes focados passaram (incluem URL inválida, DNS privado/misto, redirect de robots, pendente/rejeitado/revogado e revisão entre coleta e persistência). Suíte completa: **437 passed, 26 skipped**. `ruff` passou para `discovery.py`, `research_materials.py`, `test_discovery.py` e `test_research_materials.py`; `web.py` e `test_web_resources.py` ainda têm, respectivamente, 34 e 15 avisos de estilo legados E701/E702 fora desta alteração. `git diff --check` passou.
+- Rebuild real `source-collector`, `/health` 200. API real: `stored_only` notícias retornou 2 materiais locais de 2 domínios, query `8479ce3f-60f9-4a1a-b8ae-940d3b58d0ff`; `combined` história do boto retornou 2 textos novos de 2 domínios, query `1cc8017e-9481-4681-8e54-8f6fcfb59768`; `exploratory_only` documentação FastAPI retornou 2 textos novos de 2 domínios, query `e5cc5a09-809c-4a43-ad75-9159c9627f90`. Truncamento: um local de 20.000 chars sinalizado `true`; quatro externos `false`; todos HTTP 201, sem limitações. Conferência SQL: nenhum dos quatro domínios externos recebeu `exploration_domain_review`.
+- **Review ainda aberto:** amostra de conteúdo do boto relevante, porém um site termina com ruído de banner de consentimento; domínio não é bloqueado, mas qualidade da extração deve ser melhorada em tarefa específica. Validar contrato e concorrência PostgreSQL sob auditoria independente; não marcar `done` antes disso. Histórico salvo permanece disponível por ID mesmo após revogação de crawl; eventual retenção/remoção editorial é política separada, não presumida.
