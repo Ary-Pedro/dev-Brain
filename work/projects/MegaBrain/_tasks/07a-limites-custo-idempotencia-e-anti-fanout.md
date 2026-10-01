@@ -5,17 +5,17 @@ parentId: "mb-reliability-quality-audit-20260929"
 id: "mb-cost-idempotency-20260929"
 title: "Limitar custo, duplicação e fan-out de geração"
 type: "subtask"
-status: "in-review"
+status: "done"
 priority: "high"
 start: ""
 due: ""
-progress: 90
+progress: 100
 assignees: ["[[pedro cezar]]"]
 tags: ["arquitetura", "performance", "confiabilidade", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-provider-cost-qualification-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T00:20:00-03:00"
+updatedAt: "2026-10-01T10:50:00-03:00"
 ---
 
 # Limitar custo, duplicação e fan-out de geração
@@ -55,3 +55,9 @@ Commits: `070cf22` (idempotência agrupamento/pesquisa), `582d22d` (rota escolhi
 - **Suíte**: `workers/tests` + `workers/megabrain/tests` = 765 passed, 54 skipped, 1 failed; ruff limpo.
 - **Falha pré-existente (não minha)**: `workers/tests/test_reset_poc.py::test_cli_refuses_non_dry_run` falha também no baseline `8712aa4`.
 - **Pendências/decisões do proprietário**: (a) UI de agrupamento/pesquisa não exibe `idempotent_replay` (frontend não tocado); (b) idempotência de mídia/render não exercitada em runtime; (c) enrichment idêntico em `searching` há mais de 10 min é tratado como abandonado (`ENRICHMENT_IN_FLIGHT_MINUTES`, ajustável); (d) sem header HTTP `Idempotency-Key`; a idempotência é por conteúdo/estado.
+
+## Review final — 2026-10-01 (orquestrador)
+- **Validado (orquestrador):** suíte de workers reexecutada com o env do Makefile (`PYTHONPATH=workers:. DATA_DIR BACKGROUNDS_DIR`): 765 passed / 54 skipped / 1 failed. A falha é `test_reset_poc::test_cli_refuses_non_dry_run` (códigos ANSI do Rich na saída do CLI; ocorre também no baseline `8712aa4`, não relacionada). Ruff limpo. Diff lido (`router.py`, `groups.py`, `api.py`, `script_gen.py`).
+- Branch `agent/mb-reliability` mesclada (fast-forward) em `agent/backlog-loop`; nada foi para a árvore principal nem para `main`.
+- **Defeito achado e corrigido na revisão:** o replay de `enrich_group` devolvia `items: []`, indistinguível de “busca sem candidatos”. Agora devolve `candidate_query_ids`, `candidate_material_ids` e `items_omitted=true` (sem nova chamada ao collector); teste ajustado (commit `806c6c7`).
+- **Limites aceitos:** UI não exibe `idempotent_replay`/`items_omitted` (frontend fora de escopo; ver 05d); sem header `Idempotency-Key` (idempotência por conteúdo+estado); janela `ENRICHMENT_IN_FLIGHT_MINUTES=10`; roteiro/mídia/render idempotentes por leitura de código, não exercitados em runtime.

@@ -5,17 +5,17 @@ parentId: "mb-reliability-quality-audit-20260929"
 id: "mb-429-recovery-20260929"
 title: "Tratar 429 e recovery sem fallback silencioso"
 type: "subtask"
-status: "in-review"
+status: "done"
 priority: "high"
 start: "2026-09-29"
 due: ""
-progress: 90
+progress: 100
 assignees: ["[[pedro cezar]]"]
 tags: ["arquitetura", "performance", "confiabilidade", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-provider-inventory-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T00:20:00-03:00"
+updatedAt: "2026-10-01T10:50:00-03:00"
 ---
 
 # Tratar 429 e recovery sem fallback silencioso
@@ -65,3 +65,9 @@ Commits: `582d22d`, `69423f0`.
 - **Preflight**: sem alteração minha (já não zera falha de geração; `workers/tests/test_ai_gateway_preflight.py:40`).
 - **Suíte**: 765 passed, 54 skipped, 1 failed pré-existente (`test_reset_poc.py::test_cli_refuses_non_dry_run`, também falha no baseline `8712aa4`); ruff limpo.
 - **Pendências/decisões do proprietário**: (a) sem validação runtime (proibido tocar containers); o worker precisa ser reiniciado para pegar `script_gen.py`/`router.py`; (b) o Studio (`apps/studio/app/integracoes/page.tsx:65-67`) já mostra cooldown/segundos a partir de readiness; não verifiquei visualmente nem alterei a UI de `/historias` para exibir o 409 com `Retry-After`; (c) "consentimento explícito persistente" para trocar de rota segue sendo escolha humana por requisição (nova chamada com outro `llm_route`), sem registro persistente; decidir se isso basta; (d) rotas de imagem/vídeo sem `preferred_route` ainda usam ordem de prioridade do catálogo entre rotas gratuitas (fallback gratuito é intencional; pago continua exigindo `allow_paid_fallback`).
+
+## Review final — 2026-10-01 (orquestrador)
+- **Validado (orquestrador):** suíte de workers reexecutada com o env do Makefile (`PYTHONPATH=workers:. DATA_DIR BACKGROUNDS_DIR`): 765 passed / 54 skipped / 1 failed. A falha é `test_reset_poc::test_cli_refuses_non_dry_run` (códigos ANSI do Rich na saída do CLI; ocorre também no baseline `8712aa4`, não relacionada). Ruff limpo. Diff lido (`router.py`, `groups.py`, `api.py`, `script_gen.py`).
+- Branch `agent/mb-reliability` mesclada (fast-forward) em `agent/backlog-loop`; nada foi para a árvore principal nem para `main`.
+- **Comportamento:** `select_routes` levanta `NoRouteAvailableError` quando a rota explicitamente escolhida está em cooldown/sem saldo/sem capacidade — nunca troca de rota sozinho; API responde 409 + `Retry-After`; o gate do worker usa a mesma função de cooldown.
+- **Pendente de release (não é critério):** reiniciar `megabrain-api`/`temporal-worker` após o merge para carregar `router.py`/`script_gen.py`; exibir 409/`Retry-After` em `/historias` (UI).
