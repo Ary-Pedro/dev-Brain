@@ -5,17 +5,17 @@ parentId: "cl-api-contract-integration-20260929"
 id: "cl-api-contract-runtime-20260929"
 title: "Validar endpoints, auth scopes, paginação e erros"
 type: "subtask"
-status: "todo"
+status: "in-progress"
 priority: "high"
-start: ""
+start: "2026-09-30"
 due: ""
-progress: 0
+progress: 10
 assignees: ["[[pedro cezar]]"]
 tags: ["api", "integracao", "contratos", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-cross-service-readiness-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-09-30T22:40:00-03:00"
 ---
 
 # Validar endpoints, auth scopes, paginação e erros
