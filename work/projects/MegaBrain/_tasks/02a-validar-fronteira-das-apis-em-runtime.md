@@ -5,11 +5,11 @@ parentId: "mb-live-story-flow-20260929"
 id: "mb-live-integration-smoke-20260929"
 title: "Validar fronteira das APIs em runtime"
 type: "subtask"
-status: "todo"
+status: "in-progress"
 priority: "high"
 start: ""
 due: ""
-progress: 0
+progress: 10
 assignees: ["[[pedro cezar]]"]
 tags: ["api", "historias", "collector", "e2e", "backlog-2026-09-29"]
 subtaskIds: []

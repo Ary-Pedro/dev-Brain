@@ -11,7 +11,7 @@ customFields: []
 teamMembers: ["[[pedro cezar]]"]
 savedViews: []
 createdAt: "2026-09-10T16:56:27.909Z"
-updatedAt: "2026-10-01T01:39:18.231Z"
+updatedAt: "2026-10-01T01:43:49.350Z"
 ---
 
 # lucide-shovel megabrain-collector
@@ -31,7 +31,7 @@ API independente para pesquisa e coleta autorizada, armazenamento versionado com
 - [x] [[bloco-f-discovery|Bloco F — Discovery (parar de maximizar URLs, priorizar ganho de conhecimento)]]
 - [ ] [[p1-—-restabelecer-evidência-de-runtime,-dados-e-release|P1 — Restabelecer evidência de runtime, dados e release]]
 - [ ] [[02-contrato-api-e-integracao-editorial|P1 — Garantir contrato de API claro e confiável para MegaBrain]]
-- [ ] [[03-materializacao-de-conhecimento-auditavel|P1 — Provar pipeline real de documento para conhecimento auditável]]
+- [ ] [[p1-—-provar-pipeline-real-de-documento-para-conhecimento-aud|P1 — Provar pipeline real de documento para conhecimento auditável]]
 - [ ] [[04-qualidade-e-medicao-de-dados-reais|P1/P2 — Medir qualidade, frescor e cobertura do conhecimento real]]
 - [ ] [[05-discovery-cobertura-e-politica-de-origens|P2 — Ampliar cobertura com descoberta genérica e governada]]
 - [ ] [[06-idempotencia-frescor-e-reavaliacao|P1/P2 — Fechar idempotência, retry e política de freshness]]
