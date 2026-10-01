@@ -5,9 +5,9 @@ parentId: "cl-idempotency-freshness-20260929"
 id: "cl-job-idempotency-20260929"
 title: "Garantir idempotência dos dois fluxos de jobs"
 type: "subtask"
-status: "todo"
+status: "in-progress"
 priority: "high"
-start: ""
+start: "2026-09-30T23:45:42-03:00"
 due: ""
 progress: 0
 assignees: ["[[pedro cezar]]"]
@@ -15,7 +15,7 @@ tags: ["jobs", "idempotencia", "freshness", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-09-30T23:45:42-03:00"
 ---
 
 # Garantir idempotência dos dois fluxos de jobs
