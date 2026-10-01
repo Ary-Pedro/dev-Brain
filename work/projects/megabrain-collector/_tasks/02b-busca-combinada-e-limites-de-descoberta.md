@@ -9,13 +9,13 @@ status: "in-progress"
 priority: "high"
 start: "2026-09-30"
 due: ""
-progress: 90
+progress: 95
 assignees: ["[[pedro cezar]]"]
 tags: ["api", "integracao", "contratos", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-api-contract-runtime-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-30T22:26:00-03:00"
+updatedAt: "2026-10-01T17:05:00-03:00"
 ---
 
 # Validar busca combinada local + exploratória e limites
@@ -65,3 +65,10 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - 99 testes focados passaram (incluem URL inválida, DNS privado/misto, redirect de robots, pendente/rejeitado/revogado e revisão entre coleta e persistência). Suíte completa: **437 passed, 26 skipped**. `ruff` passou para `discovery.py`, `research_materials.py`, `test_discovery.py` e `test_research_materials.py`; `web.py` e `test_web_resources.py` ainda têm, respectivamente, 34 e 15 avisos de estilo legados E701/E702 fora desta alteração. `git diff --check` passou.
 - Rebuild real `source-collector`, `/health` 200. API real: `stored_only` notícias retornou 2 materiais locais de 2 domínios, query `8479ce3f-60f9-4a1a-b8ae-940d3b58d0ff`; `combined` história do boto retornou 2 textos novos de 2 domínios, query `1cc8017e-9481-4681-8e54-8f6fcfb59768`; `exploratory_only` documentação FastAPI retornou 2 textos novos de 2 domínios, query `e5cc5a09-809c-4a43-ad75-9159c9627f90`. Truncamento: um local de 20.000 chars sinalizado `true`; quatro externos `false`; todos HTTP 201, sem limitações. Conferência SQL: nenhum dos quatro domínios externos recebeu `exploration_domain_review`.
 - **Review ainda aberto:** amostra de conteúdo do boto relevante, porém um site termina com ruído de banner de consentimento; domínio não é bloqueado, mas qualidade da extração deve ser melhorada em tarefa específica. Validar contrato e concorrência PostgreSQL sob auditoria independente; não marcar `done` antes disso. Histórico salvo permanece disponível por ID mesmo após revogação de crawl; eventual retenção/remoção editorial é política separada, não presumida.
+
+## Nova validação e correção — 2026-10-01 17:03 -03:00
+
+- Branch Collector `1465b76` (sobre `b0e6ee3`) ativa em Docker, `/health/ready` 200. Cliente HTTP de produção do MegaBrain executou `combined` com lacuna real “Lenda da mula sem cabeça”: inicialmente devolveu 2 domínios; um texto era artigo genérico “O que é uma lenda”, citava a mula apenas uma vez numa enumeração, logo candidato falso-positivo. Nenhuma seleção editorial desse item foi feita.
+- Corrigido `_is_relevant`: com tópico de 3+ âncoras e título genérico, correspondência no início do texto precisa de pelo menos duas âncoras repetidas; menção única em lista não qualifica fonte. Teste de regressão adicionado; `tests/test_research_materials.py`: 36 passed; suíte completa: 482 passed, 26 skipped; Ruff e diff check limpos.
+- Rebuild real e reteste: `stored_only` retornou só artigo especializado (ID `6aee5e66-8ce4-4b54-a04c-9c3e7669feb9`, query `e48efe12-4889-468d-8387-831b7e80b627`); página genérica excluída sem apagar acervo. `combined` retornou 1 local + 1 exploratório de domínios diferentes (novo ID `8d5793b4-3b73-401f-beb2-c707018e93b2`, query `06393657-4eb6-4429-9e02-653da8b0aee3`), ambos texto completo, sem truncamento. Fonte nova tem 4.308 caracteres, título e 38 menções ao assunto; algum boilerplate no começo permanece, sem inviabilizar revisão humana.
+- Auditoria de política: 5.311 domínios inventariados, 0 revisões de domínio; isso não autoriza crawl. Pesquisa pontual continuou sujeita a URL/robots/IP e veto explícito. Falta ensaio PostgreSQL independente de corrida revisão-vs-persistência; manter `in-progress`, não declarar contrato inteiro concluído.

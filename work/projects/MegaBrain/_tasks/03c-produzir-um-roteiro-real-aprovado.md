@@ -5,7 +5,7 @@ parentId: "mb-script-quality-20260929"
 id: "mb-approved-real-script-20260929"
 title: "Concluir uma história real até roteiro aprovado"
 type: "subtask"
-status: "in-progress"
+status: "blocked"
 priority: "high"
 start: ""
 due: ""
@@ -15,7 +15,7 @@ tags: ["roteiro", "qualidade", "workflow", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-gap-search-rewrite-20260929", "mb-script-quality-review-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-30T22:40:00-03:00"
+updatedAt: "2026-10-01T17:05:00-03:00"
 ---
 
 # Concluir uma história real até roteiro aprovado
@@ -71,3 +71,9 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Rodadas seguintes com rota explícita: Cloudflare brain2 devolveu 429; brain1 produziu respostas abaixo do contrato (37 palavras; depois 82 palavras sem payoff concreto); nova tentativa brain2 após cooldown foi bloqueada por checagem obsoleta `circuit_state=open` apesar de prazo vencido. API e worker foram corrigidos para aceitar probe somente após cooldown, sem fallback/retentativa automática. Próxima brain2 chegou ao provider e recebeu 429 real. Nenhuma dessas rodadas persistiu/validou roteiro novo.
 - Correção adicional: perfil `per_episode` mantém personagem episódico mesmo com universo atribuído; prompt deixa de exigir `character=null` na narração com personagem visível, e normalização liga nome explicitamente presente no prompt visual ao frame. Frases vagas agora reprovaram no contrato antes da persistência.
 - Impedimento: provedores atuais ainda retornam 429 ou JSON/editorial insuficiente. Não houve roteiro aprovado nem MP4. Prosseguir com recuperação de quota/configuração ou outro provedor explicitamente configurado; não fingir aprovação de script 14/15. Última suíte: 763 passed, 54 skipped, 1 warning.
+
+## Nova execução real — 2026-10-01 16:51–17:00 -03:00
+
+- API, Temporal worker e Studio da branch `agent/backlog-loop` ativos; migration `20260930_01_script_approval_provenance` aplicada após backup e verificada (52 migrations, sem drift). Scripts 13–15 seguem `drafted`, gate falso, `approved_by/approved_at` nulos.
+- Rota explícita `text-cloudflare-brain2`, workflow `01a0f903-2c13-73e0-b8e3-e96becf67ee4`, terminou sem novo roteiro: 429 real do provider. Rota `text-cloudflare-brain1`, workflow `01a0f903-a5b7-79e6-a5b5-9c3c36a872d5`, retornou 6 cenas/86 palavras após revisão e reparos, mas sem problema concreto e payoff; gate recusou antes de gravar script. Nenhuma aprovação ou MP4. Ambas execuções foram `goal=narrative`, `auto_approve=false`, `prepare_distribution=false` e custo variável autorizado explicitamente para cada operação.
+- Estado `blocked`: quotas/qualidade do provedor atual impedem roteiro aprovado. Próximo passo é provider textual JSON de qualidade configurado explicitamente e uma execução real revisada, não afrouxar gate nem aprovar texto fraco. Seguir outras tarefas.

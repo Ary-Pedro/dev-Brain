@@ -15,7 +15,7 @@ tags: ["runtime", "dba", "release", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-current-runtime-baseline-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T02:10:00-03:00"
+updatedAt: "2026-10-01T17:05:00-03:00"
 ---
 
 # Aplicar migrations aditivas e ensaiar backup/restore/rollback
@@ -54,3 +54,9 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - `test_knowledge_page_and_relations_are_batched_on_postgres`: `NotNullViolation` em `claim_evidence.evidence_id` — a migration `knowledge-integrity-v1` (NOT NULL) quebrou fixture/caminho que ainda insere sem `evidence_id`.
 - `test_postgres_runtime_schema_accepts_boolean_defaults`: `collector.discovery._schema` não existe mais (teste obsoleto).
 **Conclusão:** o critério "recuperação/rollback documentados e ensaiados" não está provado para o schema atual. Gate P1 de release continua bloqueado. Correção exige decisão de desenho: quais tabelas novas a reconciliação copia da autoridade. Fica como pendência desta tarefa (blocked), além da materialização factual (03b).
+
+## Auditoria PostgreSQL independente — 2026-10-01 17:00 -03:00
+
+- PG16 descartável com schema atual: 41 tabelas; `collector.recovery` permite 26 e 6/8 testes de recovery falham antes de reconciliar. Injetar allowlist 41 apenas em memória avança até `DELETE FROM entity`, que falha por FK com `claim`; logo ampliar allowlist isoladamente seria correção falsa. `claim_evidence.evidence_id` NOT NULL também falta no inventário legado.
+- Risco P0 adicional: tombstones de `changes/revoked` não redigem `knowledge_evidence.quote`, `claim_evidence.justification/locator` e outros derivados de conteúdo já expurgado. Filas `crawl_queue`, `knowledge_outbox` e `knowledge_refresh_queue` não têm política de retomada no recovery. `pg_restore` isolado (41 tabelas) funciona, mas reconciliação offline e release continuam NO-GO.
+- Plano: definir posse por tabela e manifesto de schema, cópia em ordem FK/staging, expurgo transacional com rotina de conhecimento, cancelamento das filas e validação de citações/checksums; repetir testes de revogação, expiração e rollback no PG descartável. Não alterar produção ou fingir gate concluído.
