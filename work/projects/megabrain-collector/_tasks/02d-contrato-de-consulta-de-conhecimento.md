@@ -15,7 +15,7 @@ tags: ["api", "knowledge", "provenance", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-api-contract-runtime-20260929", "cl-real-knowledge-batch-20260929"]
 createdAt: "2026-09-29T13:47:00-03:00"
-updatedAt: "2026-10-01T00:30:00-03:00"
+updatedAt: "2026-10-01T12:30:00-03:00"
 ---
 
 # Fechar contrato de consulta de conhecimento
@@ -49,3 +49,6 @@ Consolidar o contrato estável de `POST /v2/knowledge/query`: plano determiníst
 - **Critério 3 (consulta conhecida e lacuna com material real auditado):** depende de `cl-real-knowledge-batch-20260929` (03b) — não há lote real materializado e auditado acessível a esta frente; sem runtime/DB real não executei. Fixtures dos testes são só regressão (fictícias), não evidência. Falta: rodar `POST /v2/knowledge/query` com chave `read` contra o banco real depois do lote de 03b, uma pergunta com entidade conhecida e uma sem evidência, e registrar `as_of`, contagens de `coverage` e `gaps` aqui.
 - **Critério 4 (cliente MegaBrain consome com scope e paginação corretos):** exige inspecionar/ajustar o cliente MegaBrain (outro repositório). Observação de contrato para o cliente: a rota é `read`, não pagina (resposta única, timeline completa da entidade) — se timelines longas virarem problema, paginar é mudança de contrato a decidir.
 - Limitações conhecidas do contrato: `freshness` avalia vencimento só para claims (`basis=claims_only`); a resolução de entidade é por nome canônico contido na pergunta (sem alias/embedding), então perguntas parafraseadas caem em gap `entity_or_evidence_missing`.
+
+## Auditoria do orquestrador — 2026-10-01
+Contrato verificado (477 passed; diff de `knowledge_query.py` lido: `answer` nulo sem citação ativa, `record_without_citation`, `partial_errors` para falha de `source`). **Critério 4 não satisfazível hoje:** o cliente MegaBrain (`radar/collector.py`) não possui nenhuma função que chame `POST /v2/knowledge/query` ou `/v2/knowledge/search`; “cliente consome leitura com scope correto e paginação” exige implementar esse consumidor em outra frente (MegaBrain) ou rebaixar o critério. **Critério 3** continua dependendo do lote real de 03b. Permanece `blocked`; contrato do lado Collector está pronto e mesclado em `agent/backlog-loop`.

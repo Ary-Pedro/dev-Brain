@@ -5,7 +5,7 @@ parentId: "cl-api-contract-integration-20260929"
 id: "cl-api-contract-runtime-20260929"
 title: "Validar endpoints, auth scopes, paginação e erros"
 type: "subtask"
-status: "in-review"
+status: "done"
 priority: "high"
 start: "2026-09-30"
 due: ""
@@ -15,7 +15,7 @@ tags: ["api", "integracao", "contratos", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-cross-service-readiness-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T00:30:00-03:00"
+updatedAt: "2026-10-01T12:30:00-03:00"
 ---
 
 # Validar endpoints, auth scopes, paginação e erros
@@ -49,3 +49,6 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Testes: `uv run --frozen --extra test pytest -q -p no:cacheprovider` -> 477 passed, 26 skipped, 2 failed (os 2 pré-existentes de `tests/test_repository.py` por causa do worktree). Commits: 92d90fa (escopos/erros/teste), f14ee03 (docs).
 - Limites desta validação: tudo via TestClient/SQLite; não houve chamada ao runtime real nem ao PostgreSQL (`503` por falta de persistência foi testado, `5xx` de banco real não). 429 de quota já coberto em `tests/test_access_keys.py`.
 - Efeito colateral a revisar: a resposta 422 de rotas de pesquisa deixou de devolver o texto de `ValueError` (era descartado de qualquer forma pelo handler de `HTTPException`, que já respondia `http_error`); o código mudou de `http_error` para os códigos acima. Clientes que testavam `code=="http_error"` para 404/409/422/503 precisam ajustar — nenhum consumidor interno encontrado no repo.
+
+## Review final — 2026-10-01 (orquestrador)
+Suíte do branch `agent/contract` reexecutada: 477 passed / 26 skipped / 2 failed (só `test_repository.py`, artefato de worktree). Diff de `auth.py`/`api.py` lido: `Security(bearer, scopes=[scope])` publica o escopo no OpenAPI; novos códigos de erro (`not_found`, `conflict`, `invalid_request`, `service_unavailable`). **Compatibilidade conferida:** o cliente MegaBrain (`workers/megabrain/radar/collector.py`) decide por status HTTP (`== 201/200`, `429`, `>= 500`) e nunca lê o código textual `http_error`; mudança segura. Mesclado em `agent/backlog-loop` (fast-forward, `f14ee03`). Lint: o legado de `api.py` (E402/E701) é anterior.

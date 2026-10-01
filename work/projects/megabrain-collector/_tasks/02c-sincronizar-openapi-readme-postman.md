@@ -5,7 +5,7 @@ parentId: "cl-api-contract-integration-20260929"
 id: "cl-api-docs-sync-20260929"
 title: "Sincronizar contrato, OpenAPI, README e Postman"
 type: "subtask"
-status: "in-review"
+status: "done"
 priority: "high"
 start: "2026-10-01"
 due: ""
@@ -15,7 +15,7 @@ tags: ["api", "integracao", "contratos", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-api-contract-runtime-20260929", "cl-research-search-bounds-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T00:30:00-03:00"
+updatedAt: "2026-10-01T12:30:00-03:00"
 ---
 
 # Sincronizar contrato, OpenAPI, README e Postman
@@ -34,7 +34,7 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 ## Critérios de aceite
 
 - [x] Exemplos executáveis correspondem à API atual e incluem auth scope e erro esperado.
-- [ ] Documentação diferencia ler acervo salvo de pesquisar/crawl; fluxo do MegaBrain não usa endpoint de escrita indevido.
+- [x] Documentação diferencia ler acervo salvo de pesquisar/crawl; fluxo do MegaBrain não usa endpoint de escrita indevido.
 - [x] Compatibilidade e descontinuação têm política/teste e consumidores identificados.
 
 
@@ -48,3 +48,8 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Consumidores identificados: MegaBrain (leitor antigo usa `limit=200` em `GET /v2/research/materials`, coberto por `tests/test_research_materials.py:547-555`) e `scripts/dashboard.py` (`/v2/admin/crawl-queue`, `/v2/admin/exploration-domains`, `/v2/changes`). Nenhuma rota está `deprecated` no OpenAPI.
 - Suíte: 477 passed, 26 skipped, 2 failed pré-existentes (`tests/test_repository.py`).
 - **Pendente / decisão do proprietário:** (1) "fluxo do MegaBrain não usa endpoint de escrita indevido" só pôde ser afirmado do lado do Collector (matriz de escopos + doc). Auditar o código do cliente MegaBrain (outro repositório, fora do meu worktree) para confirmar que usa `candidates/search` com chave `collect` e `catalog`/`resolve` com `read`. (2) "Exemplos executáveis": validei exemplos do Postman contra o OpenAPI/handlers por teste; não os executei contra o runtime real (sem docker/segredos nesta frente). (3) Data/política de remoção das rotas legadas (`/v2/research/search`, `GET /v2/research/materials`) não está decidida; o doc declara que não há data e que remoção exige nova versão/rota.
+
+## Review final — 2026-10-01 (orquestrador)
+- **Critério 2 fechado por auditoria do cliente:** `radar/collector.py` usa leitura (`GET /v2/research/categories|catalog`, `POST` de resolução de IDs) com `read` e só escreve em `POST /v2/research/candidates/search` (`collect`, pesquisa explícita, documentada em `docs/megabrain-integration.md:50`). O legado `GET /v2/research/materials` ainda é consumido (`story_research.py:181`, `research_routes.py:37`); `POST /v2/research/search` não tem chamador no fluxo atual. Doc marca ambos “legado compatível” (`:137`).
+- Suíte 477 passed; Postman agora declara `research_run_id` e o token bate com o escopo OpenAPI (2 testes novos).
+- Pendências aceitas: exemplos validados por teste, não por execução em runtime; data de remoção das rotas legadas é decisão do proprietário; lint de import em `tests/test_postman_collection.py`.
