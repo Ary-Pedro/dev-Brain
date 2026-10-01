@@ -15,7 +15,7 @@ tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-extractor-status-reconcile-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T17:10:00-03:00"
+updatedAt: "2026-10-01T17:14:00-03:00"
 ---
 
 # Materializar lote real autorizado com evidências
@@ -65,3 +65,8 @@ cd ~/devSpace/projeto/.worktrees/megabrain-collector
 - Com permissão operacional atual, executado lote real de 3 revisões já salvas (`ririro.com`, `contosparadormir.com`, `pt.wikipedia.org`) em contêiner descartável, rede Collector, `--read-only`, sem seed/mock, `GROQ_MODEL=openai/gpt-oss-120b`, `COLLECTOR_LLM_MAX_RUNS=3`, egress `public_reference` e backup prévio. Nenhuma credencial/texto-fonte exposta em log ou Vault. Dry-run anterior retornou exatamente os mesmos três hosts.
 - Três runs `llm:groq` persistidos como `failed`: 2 `JSONDecodeError` por resposta fora do JSON exigido, 1 `LLMRateLimited` (429). Fallback local `rule` retornou `skipped` nos três; entidade/claim/evidência factual seguem zero. Isso prova caminho de chamada, auditoria e teto, **não** materialização bem-sucedida. Não aumentar cota/repetir cegamente.
 - Bloqueio agora é técnico/provider, não permissão. Investigar contrato JSON/finish reason do Groq sem vazar payload; qualificar outra rota explícita; escolher documentos com identificadores estáveis, pois `_valid_candidate` rejeita candidatos sem `subject_identity_key`. Seguir a próxima tarefa.
+
+## Correção de contrato após falha — 2026-10-01 17:14 -03:00
+
+- Diagnóstico: Groq retornou conteúdo não parseável como array em 2/3 chamadas. Documentação oficial Groq de Structured Outputs consultada; JSON object mode é opção suportada. Prompt v3 agora exige objeto `{"candidates":[...]}`, parser aceita envelope e array legado; cliente Groq solicita `response_format=json_object`, sem impor isso a outros providers. Commit `e8faa60`; 32 testes focados, suíte completa 484 passed/27 skipped, Ruff e build Docker passaram.
+- Ainda **sem nova prova live** da correção: último run recebeu 429 e a conta/cota precisa esfriar. Não marcar tarefa concluída; próximo lote pequeno só depois de cooldown/quota e auditoria de evidência/identidade.
