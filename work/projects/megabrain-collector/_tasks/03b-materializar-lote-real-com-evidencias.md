@@ -9,13 +9,13 @@ status: "blocked"
 priority: "high"
 start: "2026-09-30"
 due: ""
-progress: 30
+progress: 60
 assignees: ["[[pedro cezar]]"]
 tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-extractor-status-reconcile-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T00:10:00-03:00"
+updatedAt: "2026-10-01T00:45:00-03:00"
 ---
 
 # Materializar lote real autorizado com evidências
@@ -49,3 +49,13 @@ Sem produtor real de candidatos: runtime usa só `RuleExtractor` (regex única) 
 - **Entregue (sem custo, só client falso):** `process_revision` em `collector/knowledge_extraction.py` — LLM opt-in (`COLLECTOR_LLM_ENABLED=1`), teto duro `COLLECTOR_LLM_MAX_RUNS` (ausente/0 = nenhuma chamada), 429 pausa o caminho LLM por 5 min, prompt v2 cobre claim/observation/event/assessment, truncamento `COLLECTOR_LLM_MAX_CHARS`; cada tentativa é run própria (falha do LLM fica auditável). Worker passa a chamar `process_revision`. 6 testes novos; extração 18/18; suíte 445 passed (2 falhas `test_repository` pré-existentes no worktree). Commit `c311685` na branch `agent/backlog-loop`.
 - **Aguardando confirmação para a execução real:** modelo (120b vs 20b), passar `GROQ_API_KEY` ao container do Collector só para o lote, teto de documentos (proposto 20) e amostra diversa por categoria. Sem isso, a tarefa continua `blocked`; nenhum texto foi enviado a serviço externo.
 - Nota de contrato: candidato sem `subject_identity_key` vira `unresolved_entity` e vai para a fila de revisão humana (03c), não vira claim — esperado e por desenho.
+
+## Registro de provedores e lote — 2026-10-01
+- **Entregue:** `collector/llm_providers.py` (presets groq/openrouter/openai/custom, protocolos plugáveis, cadeia ordenada `COLLECTOR_LLM_PROVIDERS`, variáveis reaproveitadas do MegaBrain: `GROQ_API_KEY`/`GROQ_MODEL`), `process_revision` com fallback entre provedores e depois regras, `scripts/extract_knowledge_batch.py` (dry-run por padrão), passthrough opcional no `compose.yaml`. Commits `c311685` e seguinte na `agent/backlog-loop`.
+- **Bug achado só no Postgres real:** `LIKE 'llm%'` literal quebra o adaptador (`?`→`%s`); corrigido com parâmetro. Testes SQLite não pegavam.
+- **Dry-run no Postgres real (sem chamada externa):** 20 revisões candidatas de 16 hosts distintos, ordenadas round-robin por host.
+- **BLOQUEIO:** a execução `--run` (texto armazenado → Groq, chave `GROQ_API_KEY` do `.env` do MegaBrain num container descartável) foi negada pelo classificador de permissões do Claude Code. Não contornado. Para destravar: o proprietário roda o comando abaixo ou adiciona regra de permissão. Tarefa permanece `blocked`.
+```
+cd ~/devSpace/projeto/.worktrees/megabrain-collector
+{ docker inspect source-collector-source-collector-1 --format '{{range .Config.Env}}{{println .}}{{end}}' | grep -E '^(COLLECTOR_DATABASE_URL|COLLECTOR_REQUIRED_BACKEND|COLLECTOR_CREDENTIALS_KEY)='; grep -E '^(GROQ_API_KEY|GROQ_MODEL)=' ~/devSpace/projeto/megabrain/.env; echo COLLECTOR_LLM_ENABLED=1; echo COLLECTOR_LLM_MAX_RUNS=20; echo COLLECTOR_LLM_PROVIDERS=groq; } | docker run --rm -i --network source-collector_default --env-file /dev/stdin --read-only --cap-drop ALL -v "$PWD/scripts/extract_knowledge_batch.py:/app/extract_knowledge_batch.py:ro" source-collector:wt python /app/extract_knowledge_batch.py --limit 20 --run
+```
