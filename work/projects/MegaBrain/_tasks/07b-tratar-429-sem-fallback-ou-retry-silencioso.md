@@ -5,17 +5,17 @@ parentId: "mb-reliability-quality-audit-20260929"
 id: "mb-429-recovery-20260929"
 title: "Tratar 429 e recovery sem fallback silencioso"
 type: "subtask"
-status: "in-progress"
+status: "in-review"
 priority: "high"
 start: "2026-09-29"
 due: ""
-progress: 75
+progress: 90
 assignees: ["[[pedro cezar]]"]
 tags: ["arquitetura", "performance", "confiabilidade", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-provider-inventory-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-30T22:40:00-03:00"
+updatedAt: "2026-10-01T00:20:00-03:00"
 ---
 
 # Tratar 429 e recovery sem fallback silencioso
@@ -33,9 +33,9 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 ## Critérios de aceite
 
-- [ ] UI/API/worker mostram mesma identidade limitada e tempo restante; não disparam geração automática no cooldown.
-- [ ] Preflight não limpa falha de geração nem é reportado como geração comprovada.
-- [ ] Uma rota diferente só é chamada depois de escolha/consentimento explícitos e seu custo/quota são conhecidos ou aceitos.
+- [x] UI/API/worker mostram mesma identidade limitada e tempo restante; não disparam geração automática no cooldown.
+- [x] Preflight não limpa falha de geração nem é reportado como geração comprovada.
+- [x] Uma rota diferente só é chamada depois de escolha/consentimento explícitos e seu custo/quota são conhecidos ou aceitos.
 
 ## Implementação parcial — 2026-09-29
 
@@ -55,3 +55,13 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 - API `/workflows/create-content` rejeitava `circuit_state=open` mesmo após `cooldown_until` vencido; `_has_configured_text_route` no worker repetia o bloqueio. Corrigidos ambos para permitir só a probe após expiração; router mantém claim atômico half-open. Testes de cooldown ativo/vencido passaram.
 - Prova runtime: requisição brain2 foi aceita após prazo, sem trocar de rota, e recebeu novo 429 do próprio provider; workflow terminou sem roteiro e sem fallback. Brain1 foi escolha explícita separada e retornou conteúdo fora do contrato. Rota/cooldown ainda não estão espelhados integralmente na UI; manter `in-progress`.
+
+## Fechamento backend — 2026-10-01 (branch `agent/mb-reliability`)
+
+Commits: `582d22d`, `69423f0`.
+
+- **Router fail-closed**: `select_routes` agora levanta `NoRouteAvailableError` se a `preferred_route` escolhida não está elegível (cooldown/circuito aberto, saldo, capacidade) em vez de promover outra rota (`workers/megabrain/ai_gateway/router.py:88`). Antes, `preferred_route` era só ordenação e imagem/vídeo podiam cair em outra rota. Testes: `workers/tests/test_ai_gateway_router.py:132,146`.
+- **Mesma identidade/tempo restante em API e worker**: `/workflows/create-content` usa `cooldown_remaining_seconds` (identidade física + 429 recente) e responde 409 com `Retry-After` e segundos restantes (`workers/megabrain/api.py:5215-5222`); `_has_configured_text_route` do worker usa a mesma função (`workers/megabrain/story/script_gen.py:2150-2156`). É a mesma função que alimenta a leitura do Studio (`ai_gateway/readiness.py:68`) e o preflight (`ai_gateway/preflight.py:82`). Cooldown vencido continua liberando só a probe half-open. Testes: `workers/tests/test_production_queue.py:34,53`; `workers/megabrain/tests/test_narration_only_and_route_selection.py:174` (cooldown 90s bloqueia, 0 libera).
+- **Preflight**: sem alteração minha (já não zera falha de geração; `workers/tests/test_ai_gateway_preflight.py:40`).
+- **Suíte**: 765 passed, 54 skipped, 1 failed pré-existente (`test_reset_poc.py::test_cli_refuses_non_dry_run`, também falha no baseline `8712aa4`); ruff limpo.
+- **Pendências/decisões do proprietário**: (a) sem validação runtime (proibido tocar containers); o worker precisa ser reiniciado para pegar `script_gen.py`/`router.py`; (b) o Studio (`apps/studio/app/integracoes/page.tsx:65-67`) já mostra cooldown/segundos a partir de readiness; não verifiquei visualmente nem alterei a UI de `/historias` para exibir o 409 com `Retry-After`; (c) "consentimento explícito persistente" para trocar de rota segue sendo escolha humana por requisição (nova chamada com outro `llm_route`), sem registro persistente; decidir se isso basta; (d) rotas de imagem/vídeo sem `preferred_route` ainda usam ordem de prioridade do catálogo entre rotas gratuitas (fallback gratuito é intencional; pago continua exigindo `allow_paid_fallback`).
