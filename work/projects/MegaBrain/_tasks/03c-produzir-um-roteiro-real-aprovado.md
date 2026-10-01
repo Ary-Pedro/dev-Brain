@@ -15,7 +15,7 @@ tags: ["roteiro", "qualidade", "workflow", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-gap-search-rewrite-20260929", "mb-script-quality-review-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-30T22:10:00-03:00"
+updatedAt: "2026-09-30T22:40:00-03:00"
 ---
 
 # Concluir uma história real até roteiro aprovado
@@ -64,3 +64,10 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Auditoria do payload real `GET /scripts/14`: cenas 1–4 mostram mentira, lobo e descrédito; cena 5 apenas reflexão; cena 6 apenas **decisão** de mudar/trabalhar, sem ato concreto nem confiança recuperada. O cliffhanger declara confiança recuperada, contradizendo a cena final. Hook/CTA genéricos. `scene_spec.universe=null`, `visible_characters=[]`, `character=null` nas seis cenas, apesar de João constar nos prompts visuais.
 - Qualidade editorial e contrato de cena ainda não atendem ao critério de aceite; não promover/aprovar script 14. Falha detalhada em `03b-gate-de-qualidade-e-revisao-humana.md`; corrigir gate/prompt e repetir workflow real com rota e custo explícitos, depois reauditar o texto final.
 - O worker desta rodada iniciou antes de carregar o gate pré-persistência de cópia literal do Collector. Os 11 checks verdes não comprovam essa proteção em runtime; próxima rodada deve ocorrer após reinício do worker e auditoria independente de sobreposição textual.
+
+## Rodadas 7–11 e impedimento operacional — 2026-09-30 22:40 -03:00
+
+- Rodada 7 criou script 15 via Cloudflare: universo `vila_das_colinas` chegou a outline, render_spec e seis cenas; conteúdo ainda vago (“desafio”, “tarefas”, “reconstruiu a confiança”) e personagem visual não vinculado. Gate pós-correção reprova. Não aprovado.
+- Rodadas seguintes com rota explícita: Cloudflare brain2 devolveu 429; brain1 produziu respostas abaixo do contrato (37 palavras; depois 82 palavras sem payoff concreto); nova tentativa brain2 após cooldown foi bloqueada por checagem obsoleta `circuit_state=open` apesar de prazo vencido. API e worker foram corrigidos para aceitar probe somente após cooldown, sem fallback/retentativa automática. Próxima brain2 chegou ao provider e recebeu 429 real. Nenhuma dessas rodadas persistiu/validou roteiro novo.
+- Correção adicional: perfil `per_episode` mantém personagem episódico mesmo com universo atribuído; prompt deixa de exigir `character=null` na narração com personagem visível, e normalização liga nome explicitamente presente no prompt visual ao frame. Frases vagas agora reprovaram no contrato antes da persistência.
+- Impedimento: provedores atuais ainda retornam 429 ou JSON/editorial insuficiente. Não houve roteiro aprovado nem MP4. Prosseguir com recuperação de quota/configuração ou outro provedor explicitamente configurado; não fingir aprovação de script 14/15. Última suíte: 763 passed, 54 skipped, 1 warning.

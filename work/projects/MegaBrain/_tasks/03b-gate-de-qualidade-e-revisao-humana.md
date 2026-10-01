@@ -15,7 +15,7 @@ tags: ["roteiro", "qualidade", "workflow", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-script-contract-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-30T22:10:00-03:00"
+updatedAt: "2026-09-30T22:40:00-03:00"
 ---
 
 # Aprimorar gate literário e revisão humana
@@ -44,3 +44,9 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Em seis cenas, `scene_spec.universe=null`, `visible_characters=[]` e `character=null`, embora as instruções visuais descrevam João; o universo associado à história não foi materializado no contrato das cenas. Gate atual confunde preenchimento estrutural/indicadores lexicais com conclusão causal e executabilidade visual.
 - Causa no código: `_has_problem_and_payoff` aceita `decide`, `escolhe`, `continua` e `aprende` como payoff; `_concrete_hook` exige apenas quatro palavras; validação de elenco só roda com `spec.universe`, mas o vínculo da ideia (`universe_id=40`) não entrou no roteiro 14 (`universe_id=null`).
 - Próximo gate: rejeitar payoff apenas prometido; verificar coerência do último beat com conclusão e gancho; validar personagens visíveis e universo em cenas conforme perfil. Testar em roteiro real e regressões antes de mover para `in-review`.
+
+## Correções e nova auditoria real — 2026-09-30 22:40 -03:00
+
+- Gate passou a rejeitar intenção sem consequência no último beat, hook/CTA genéricos, resumos vagos sem ação filmável, personagem citado no prompt mas ausente do frame e divergência entre universo da ideia, outline, render_spec e scene_spec. Elenco episódico não é tratado como elenco recorrente aprovado.
+- Roteiro 14 reavaliado pela API real após rebuild: `passed=false` por gancho, CTA, payoff, universo e personagem. Roteiro 15 também reavaliado: `passed=false` por resumo genérico e personagem ausente. Nenhum foi aprovado/renderizado.
+- Ponte `outline.episode_bible -> render_spec.episode_bible` e universo atribuído -> prompt/cenas implementada; gate pré-persistência compara texto literal também em plano/premissa. Regressões e suíte MegaBrain: 763 passed, 54 skipped; Ruff/diff check verdes. Ainda falta um roteiro que passe revisão humana real, critérios por cena com sugestão e invalidação seletiva de edição; manter `in-progress`.

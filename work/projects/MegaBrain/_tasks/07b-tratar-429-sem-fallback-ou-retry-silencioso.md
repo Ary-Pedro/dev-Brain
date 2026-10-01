@@ -15,7 +15,7 @@ tags: ["arquitetura", "performance", "confiabilidade", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-provider-inventory-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-30T21:39:00-03:00"
+updatedAt: "2026-09-30T22:40:00-03:00"
 ---
 
 # Tratar 429 e recovery sem fallback silencioso
@@ -50,3 +50,8 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 ## Revalidação de rota — 2026-09-30 21:45
 
 - Após reiniciar o worker com a correção da união Temporal, novo workflow para a ideia 263 entrou em roteirização. Telemetria real registrou chamadas 463–468 exclusivamente em `text-cloudflare-brain2`; nenhuma tentativa Groq após o restart. O primeiro workflow anterior preserva falha 429 Groq no histórico. Gate da rota explícita passou no runtime; qualidade final e espelhamento completo de cooldown no Studio ainda não passaram.
+
+## Cooldown expirado e prova real — 2026-09-30 22:40 -03:00
+
+- API `/workflows/create-content` rejeitava `circuit_state=open` mesmo após `cooldown_until` vencido; `_has_configured_text_route` no worker repetia o bloqueio. Corrigidos ambos para permitir só a probe após expiração; router mantém claim atômico half-open. Testes de cooldown ativo/vencido passaram.
+- Prova runtime: requisição brain2 foi aceita após prazo, sem trocar de rota, e recebeu novo 429 do próprio provider; workflow terminou sem roteiro e sem fallback. Brain1 foi escolha explícita separada e retornou conteúdo fora do contrato. Rota/cooldown ainda não estão espelhados integralmente na UI; manter `in-progress`.
