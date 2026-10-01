@@ -15,7 +15,7 @@ tags: ["provedores", "ux", "integracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-provider-inventory-20260929", "mb-provider-setup-ux-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T17:45:00-03:00"
+updatedAt: "2026-10-01T17:06:00-03:00"
 ---
 
 # Exibir custo, cotas e qualificação real das rotas
@@ -37,7 +37,7 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - [ ] Rota com preço desconhecido não é chamada até consentimento explícito, por operação.
 - [ ] Teste real registra provedor/modelo, resultado, custo quando obtível e artefato produzido sem vazar segredos.
 
-## Auditoria e correção parcial — 2026-10-01 17:45 -03:00
+## Auditoria e correção parcial — 2026-10-01 17:06 -03:00
 
 - Runtime real: sete rotas configuradas (3 texto, 3 imagem, 1 vídeo); todas têm preço e quota `unknown`. Brain2/Groq degradadas, brain1 teve resposta técnica observada, mas roteiro gerado não passou gate; vídeo Pollinations só conexão verificada. Não atribuir preço zero ou qualidade aprovada.
 - Dois workflows narrativos reais exigiram autorização explícita de custo variável por operação; brain2 retornou 429 e brain1 retornou estrutura editorial insuficiente. Nenhum artefato de roteiro novo foi persistido como aprovado.

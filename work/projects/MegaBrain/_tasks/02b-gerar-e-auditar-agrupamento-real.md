@@ -15,7 +15,7 @@ tags: ["api", "historias", "collector", "e2e", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-live-integration-smoke-20260929", "mb-provider-cost-qualification-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T17:31:00-03:00"
+updatedAt: "2026-10-01T17:02:00-03:00"
 ---
 
 # Gerar e auditar agrupamento/sinopse com rota autorizada
@@ -43,7 +43,7 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Auditoria de cópia em grupo 2 encontrou uma frase de 10+ palavras iguais a uma fonte de fábula. Incluído gate de cópia longa em agrupamento e reescrita; 24 testes de workflow passaram. O grupo existente está sendo reescrito para sanar o legado antes de roteiro.
 - A tarefa permanece em andamento porque uma chamada funcional não basta para aprovar qualidade de todo agrupamento.
 
-## Revisão real de grupos e correção de estado — 2026-10-01 17:31 -03:00
+## Revisão real de grupos e correção de estado — 2026-10-01 17:02 -03:00
 
 - Stack das branches atuais ativa. Grupo 2 continua `defined`: sinopse breve/longa tem começo, mentira, conflito real, perda, tentativa concreta de reparar com doação de ovelha e conclusão. Quatro materiais selecionados foram resolvidos via HTTP do Collector (4/4, 0 ausentes, 4 domínios); gate de passagem literal longa passou. Fontes servem de referência; gesto final é autoria da releitura, não atribuição falsa ao texto-fonte. A suficiência é para base narrativa, não para roteiro automaticamente aprovado.
 - Grupo 1 tinha três fontes integrais de sereias (3 domínios), mas sinopse meramente enciclopédica, sem protagonista, conflito ou desfecho. Revisão humana reprovou sua definição: `PATCH /story-groups/1` para `draft`, preservando fontes e texto para enriquecimento. API antes ignorava `draft` explícito quando a sinopse continha texto; corrigido em `groups.patch_group`, teste de regressão e commit `25fc3b8`. PATCH/GET reais retornaram `draft` e 3 referências preservadas.

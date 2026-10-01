@@ -15,7 +15,7 @@ tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-extractor-status-reconcile-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T00:45:00-03:00"
+updatedAt: "2026-10-01T17:10:00-03:00"
 ---
 
 # Materializar lote real autorizado com evidências
@@ -59,3 +59,9 @@ Sem produtor real de candidatos: runtime usa só `RuleExtractor` (regex única) 
 cd ~/devSpace/projeto/.worktrees/megabrain-collector
 { docker inspect source-collector-source-collector-1 --format '{{range .Config.Env}}{{println .}}{{end}}' | grep -E '^(COLLECTOR_DATABASE_URL|COLLECTOR_REQUIRED_BACKEND|COLLECTOR_CREDENTIALS_KEY)='; grep -E '^(GROQ_API_KEY|GROQ_MODEL)=' ~/devSpace/projeto/megabrain/.env; echo COLLECTOR_LLM_ENABLED=1; echo COLLECTOR_LLM_MAX_RUNS=20; echo COLLECTOR_LLM_PROVIDERS=groq; } | docker run --rm -i --network source-collector_default --env-file /dev/stdin --read-only --cap-drop ALL -v "$PWD/scripts/extract_knowledge_batch.py:/app/extract_knowledge_batch.py:ro" source-collector:wt python /app/extract_knowledge_batch.py --limit 20 --run
 ```
+
+## Execução real liberada — 2026-10-01 17:10 -03:00
+
+- Com permissão operacional atual, executado lote real de 3 revisões já salvas (`ririro.com`, `contosparadormir.com`, `pt.wikipedia.org`) em contêiner descartável, rede Collector, `--read-only`, sem seed/mock, `GROQ_MODEL=openai/gpt-oss-120b`, `COLLECTOR_LLM_MAX_RUNS=3`, egress `public_reference` e backup prévio. Nenhuma credencial/texto-fonte exposta em log ou Vault. Dry-run anterior retornou exatamente os mesmos três hosts.
+- Três runs `llm:groq` persistidos como `failed`: 2 `JSONDecodeError` por resposta fora do JSON exigido, 1 `LLMRateLimited` (429). Fallback local `rule` retornou `skipped` nos três; entidade/claim/evidência factual seguem zero. Isso prova caminho de chamada, auditoria e teto, **não** materialização bem-sucedida. Não aumentar cota/repetir cegamente.
+- Bloqueio agora é técnico/provider, não permissão. Investigar contrato JSON/finish reason do Groq sem vazar payload; qualificar outra rota explícita; escolher documentos com identificadores estáveis, pois `_valid_candidate` rejeita candidatos sem `subject_identity_key`. Seguir a próxima tarefa.
