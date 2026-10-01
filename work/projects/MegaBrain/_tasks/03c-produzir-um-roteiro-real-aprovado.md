@@ -15,7 +15,7 @@ tags: ["roteiro", "qualidade", "workflow", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-gap-search-rewrite-20260929", "mb-script-quality-review-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-30T22:00:00-03:00"
+updatedAt: "2026-09-30T22:06:00-03:00"
 ---
 
 # Concluir uma história real até roteiro aprovado
@@ -51,3 +51,9 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 - Terceira rodada produziu script 13 com 6 cenas, Cloudflare declarado, mas quality gate reprovou `scene_spec_valido` e `problema_e_payoff`. Auditoria do registro real: seis `wardrobe` vazios; narração continha frases quebradas por uma expansão mecânica de palavras via `intention` (`e se sentir...`); ato final genérico. Não aprovado.
 - Corrigido contrato pré-persistência para exigir figurino de personagem visível e problema/payoff quando o perfil exige; plano passa figurino concreto, se existir, para cena. Removida expansão mecânica de narração abaixo do mínimo: agora texto curto volta ao modelo ou reprova, sem inflar palavras com frases ruins. Prompts reforçados com meta de 100 palavras, perda concreta e escolha/resultados visíveis. 80 testes relevantes, Ruff e diff check passaram. Quarta rodada ainda não gerou script; quinta rodada em curso.
+
+## Nova rodada / teto de custo — 2026-09-30 22:06
+
+- Quinta execução falhou antes de persistir: 6 cenas e 102 palavras, mas gate lexical de problema/payoff não reconheceu verbos concretos comuns. Ampliados sinônimos de ataque/reparo com regressão.
+- Auditoria revelou fanout oculto: rota manual possuía apenas uma execução Temporal, mas `script_gen.run` internamente fazia uma segunda cadeia completa de planner/drafter/reviewer e até duas rodadas de melhoria. Em rota explicitamente selecionada, agora só uma cadeia editorial com até dois reparos locais do contrato; nova tentativa exige ação explícita.
+- Gate literal de 10 palavras contra textos do Collector incluído antes da persistência do roteiro. 82 testes relevantes e Ruff passaram. Sexta execução real iniciada; sem aprovação automática.
