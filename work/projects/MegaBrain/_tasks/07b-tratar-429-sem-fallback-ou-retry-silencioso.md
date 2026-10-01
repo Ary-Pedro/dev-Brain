@@ -46,3 +46,7 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 ## Falha real descoberta — 2026-09-30
 
 - Workflow iniciado explicitamente em Cloudflare usou Groq por perda de `llm_route` na desserialização Temporal (união `PipelineActivityInput | PipelineActivityRoutedInput`). Groq respondeu 429. Não houve fallback intencional, mas houve troca silenciosa efetiva de rota: P0 de contrato/custo. Corrigida ordem da união e obrigatório o campo `llm_route` no payload novo; teste de payload Temporal local passa. A validação runtime pós-restart ainda é necessária antes de concluir.
+
+## Revalidação de rota — 2026-09-30 21:45
+
+- Após reiniciar o worker com a correção da união Temporal, novo workflow para a ideia 263 entrou em roteirização. Telemetria real registrou chamadas 463–468 exclusivamente em `text-cloudflare-brain2`; nenhuma tentativa Groq após o restart. O primeiro workflow anterior preserva falha 429 Groq no histórico. Gate da rota explícita passou no runtime; qualidade final e espelhamento completo de cooldown no Studio ainda não passaram.
