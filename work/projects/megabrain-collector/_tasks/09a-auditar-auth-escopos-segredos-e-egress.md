@@ -5,7 +5,7 @@ parentId: "cl-security-retention-20260929"
 id: "cl-auth-security-audit-20260929"
 title: "Auditar auth, escopos, segredos e egress"
 type: "subtask"
-status: "in-review"
+status: "done"
 priority: "high"
 start: "2026-09-30T23:45:42-03:00"
 due: ""
@@ -15,7 +15,7 @@ tags: ["security", "data-governance", "retention", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-30T23:53:34-03:00"
+updatedAt: "2026-10-01T02:10:00-03:00"
 ---
 
 # Auditar auth, escopos, segredos e egress
@@ -59,3 +59,9 @@ Commits: `a56a852`, `836aa42`, `cf8f18e`. Suíte: `uv run --frozen --extra test 
 1. Egress de dados para LLM externo: `LLMExtractor.extract` envia título+texto (até `COLLECTOR_LLM_MAX_CHARS`) ao provedor sem consultar `rights.usage`/`privacy.classification`/retenção do documento (`knowledge_extraction.py:121`). Severidade média/governança: definir allowlist de classificações/direitos que podem sair.
 2. `/openapi.json` e `/docs` públicos (`api.py:610-626`), por design documentado; baixa.
 3. Rótulo `base_url_not_https:<nome>` agora cobre também userinfo/privado; renomear exigiria ajustar consumidores.
+
+## Review final — 2026-10-01 (orquestrador)
+- **Validado:** suíte 457 passed / 26 skipped / 2 failed (só `test_repository.py`, artefato de worktree); ruff limpo; diff da secops lido (`llm_providers.py`, `knowledge_extraction.py`, `api.py`). Matriz de escopos percorre o OpenAPI (401 anônimo, 403 chave `read`).
+- **Lacuna fechada na revisão:** egress sem checar privacidade (decisão 1 da secops). Agora `knowledge_extraction._egress_denied` é fail-closed: só `privacy.classification` na allowlist (`COLLECTOR_LLM_ALLOWED_CLASSIFICATIONS`, padrão `public_reference`; ausente = `unclassified` = negado) chama o LLM externo; o fallback de regras continua local. Dados reais: 3.150/3.150 documentos são `public_reference`/`reference_only` (agregado, sem texto). Testes `test_llm_egress_*`.
+- **Aceito como está (baixa):** `/openapi.json` e `/docs` públicos (por design); `exc_info=True` restantes nos workers de crawl sem segredo conhecido; rótulo `base_url_not_https`.
+- **Limite:** `retention_until` ainda não entra no gate de egress (acompanhar em 09b).

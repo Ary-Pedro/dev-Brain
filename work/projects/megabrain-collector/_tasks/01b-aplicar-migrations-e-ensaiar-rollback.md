@@ -15,7 +15,7 @@ tags: ["runtime", "dba", "release", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-current-runtime-baseline-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-30T16:29:15-03:00"
+updatedAt: "2026-10-01T02:10:00-03:00"
 ---
 
 # Aplicar migrations aditivas e ensaiar backup/restore/rollback
@@ -36,7 +36,7 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - [ ] Todo registro factual requer `evidence_id` e mantém document/revision/locator/span; provar duas versões temporais sem sobrescrita.
 
 - [x] Ledger/schema não tem drift; migration aplicada pela rotina documentada, sem SQL improvisado em produção.
-- [x] Backup restaura em banco isolado; recuperação/rollback documentados.
+- [ ] Backup restaura em banco isolado; recuperação/rollback documentados. (REABERTO 01/10: restore por pg_dump ok, mas `collector.recovery` falha — ver abaixo)
 - [ ] Release continua bloqueado até aprovação do proprietário e evidência do ensaio.
 
 
@@ -47,3 +47,10 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Após migration, API real respondeu `/health` e `/health/ready` com 200; endpoints de categorias e catálogo responderam 200 (3 categorias, 23 materiais).
 - Critérios de migration/restore atendidos; tarefa permanece bloqueada: banco atual tem zero claims/evidence/observations/events materializados. Há 3.150 execuções/outbox marcadas concluídas, mas sem objetos factuais; extractor padrão é baseado em regras e não há base real para validar duas versões temporais sem seed/mock.
 - Impedimento registrado: aguardar materialização factual real e auditável da tarefa `cl-real-knowledge-batch-20260929`; seguir para próxima subtarefa conforme instrução do usuário.
+
+## Auditoria independente — 2026-10-01 (PostgreSQL descartável)
+`tests/test_postgres.py` num PG16 descartável (`collector_test_*`, banco real intocado) com o WIP do Codex: **16 passed / 10 failed**, mesmo resultado com e sem as mudanças desta sessão ⇒ falhas pré-existentes:
+- **7 testes de recovery/migração** (`test_offline_recovery_*`, `test_recovery_*`, `test_failed_migration_rolls_back_empty_target`, `test_migrate_preserves_journal_*`): `collector/recovery.py:42` exige que o schema seja exatamente `set(TABLES)|{collection_jobs,collection_hosts}`, mas o banco real tem 40 tabelas (research_*, knowledge_*, crawl_*…). A reconciliação offline **recusa o schema atual**; `migrate_sqlite.py:141` exige WAL checkpointado.
+- `test_knowledge_page_and_relations_are_batched_on_postgres`: `NotNullViolation` em `claim_evidence.evidence_id` — a migration `knowledge-integrity-v1` (NOT NULL) quebrou fixture/caminho que ainda insere sem `evidence_id`.
+- `test_postgres_runtime_schema_accepts_boolean_defaults`: `collector.discovery._schema` não existe mais (teste obsoleto).
+**Conclusão:** o critério "recuperação/rollback documentados e ensaiados" não está provado para o schema atual. Gate P1 de release continua bloqueado. Correção exige decisão de desenho: quais tabelas novas a reconciliação copia da autoridade. Fica como pendência desta tarefa (blocked), além da materialização factual (03b).

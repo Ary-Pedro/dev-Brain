@@ -5,7 +5,7 @@ parentId: "cl-idempotency-freshness-20260929"
 id: "cl-job-idempotency-20260929"
 title: "Garantir idempotência dos dois fluxos de jobs"
 type: "subtask"
-status: "in-review"
+status: "done"
 priority: "high"
 start: "2026-09-30T23:45:42-03:00"
 due: ""
@@ -15,7 +15,7 @@ tags: ["jobs", "idempotencia", "freshness", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-30T23:53:34-03:00"
+updatedAt: "2026-10-01T02:10:00-03:00"
 ---
 
 # Garantir idempotência dos dois fluxos de jobs
@@ -53,3 +53,10 @@ Commits: `28651fd`, `cf8f18e`. Suíte: 454 passed, 26 skipped, 2 failed pré-exi
 1. (média) `crawl_queue.finish` (`crawl_queue.py:253`) filtra só `status='running'`, sem token de lease: worker com lease expirada pode dar ACK/erro na execução do novo dono. Não duplica documento (journal dedupe por revisão), mas troca estado. Correção exige coluna `lease_token` (migração em `postgres.sql`); `claim` SQLite devolve `attempts` pré-incremento, então fence por `attempts` não serve.
 2. (média/baixa) Retry após falha PARCIAL dentro de `extract_and_persist`: claims são deduplicadas (`find_claim`), mas `knowledge_evidence`/`claim_evidence` e observation/event/assessment podem duplicar (insert com uuid novo, `knowledge_records.py:219`). Falhas típicas (LLM/JSON) ocorrem antes de qualquer escrita; fechar de vez pede unidade de trabalho transacional ou chave natural.
 3. `RUN_STALE_SECONDS=900` é escolha minha (> timeout 60s x cadeia); confirmar.
+
+## Review final — 2026-10-01 (orquestrador)
+- **Validado:** 457 passed; testes de retry/dedupe rodados também em **PostgreSQL descartável** (cada teste em schema limpo): chain/budget/egress/retry parcial/`failed` reassumida passaram. `tests/test_postgres.py` no PG descartável: 16 passed / 10 failed, **idênticos antes e depois** das mudanças (ver 01b).
+- **Lacunas abertas da secops fechadas na revisão:**
+  1. Falha parcial → retry duplicava evidência/observation/event/assessment. Agora `add_evidence`, `record_observation`, `record_event`, `record_assessment` e `knowledge.add_evidence` deduplicam por chave natural dentro da transação (`knowledge_records.py`, `knowledge.py`). Teste `test_retry_after_partial_failure_does_not_duplicate_evidence_or_records` (run 2 tentativas, 1 observation, 1 event, 2 evidences).
+  2. ACK de worker com lease expirada em `crawl_queue.finish`: fence por `lease_attempt` (sem migração); SQLite agora devolve `attempts` pós-incremento como o `RETURNING` do PostgreSQL (teste antigo que cravava `0` foi corrigido). `api.py` passa `lease_attempt`.
+- `RUN_STALE_SECONDS=900` confirmado (> timeout 60s × cadeia de provedores).

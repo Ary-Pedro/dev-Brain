@@ -5,7 +5,7 @@ parentId: "cl-knowledge-pipeline-20260929"
 id: "cl-extractor-status-reconcile-20260929"
 title: "Reconciliar estado de extractor, worker e documentação"
 type: "subtask"
-status: "in-review"
+status: "done"
 priority: "high"
 start: "2026-09-30"
 due: ""
@@ -15,7 +15,7 @@ tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-current-runtime-baseline-20260929", "cl-migration-backup-rollback-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-30T23:30:00-03:00"
+updatedAt: "2026-10-01T02:10:00-03:00"
 ---
 
 # Reconciliar estado de extractor, worker e documentação
@@ -45,3 +45,6 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - **Contradição de docs:** nota do Bloco B marca `[x] LLMExtractor real` e “pipeline automático documento → claim” como entregue; `PLANEJAMENTO.md` (l.37/46) diz que o LLM não está ligado e `RuleExtractor` é o único produtor. Corrigido: Bloco B recebeu aviso de que o entregue é infraestrutura/idempotência/validação, não materialização real.
 - **Sem LLM/custo:** nenhuma chamada LLM habilitada, nenhuma execução alterada.
 - **Próximo (03b):** precisa de produtor real de candidatos (extractor com contrato fechado + client configurado sob autorização/cota) ou lote pequeno autorizado; decisão de custo/provedor é do proprietário.
+
+## Review final — 2026-10-01 (orquestrador)
+Achado reconferido no código (`api.py` knowledge_loop → `process_revision`; antes `extract_and_persist` sem extractor). Docs coerentes: PLANEJAMENTO e README descrevem o LLM como opt-in com fallback de regras; Bloco B tem ressalva. Nenhuma chamada LLM feita.
