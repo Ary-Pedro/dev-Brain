@@ -15,7 +15,7 @@ tags: ["roteiro", "qualidade", "workflow", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-gap-search-rewrite-20260929", "mb-script-quality-review-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-30T22:06:00-03:00"
+updatedAt: "2026-09-30T22:10:00-03:00"
 ---
 
 # Concluir uma história real até roteiro aprovado
@@ -57,3 +57,10 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Quinta execução falhou antes de persistir: 6 cenas e 102 palavras, mas gate lexical de problema/payoff não reconheceu verbos concretos comuns. Ampliados sinônimos de ataque/reparo com regressão.
 - Auditoria revelou fanout oculto: rota manual possuía apenas uma execução Temporal, mas `script_gen.run` internamente fazia uma segunda cadeia completa de planner/drafter/reviewer e até duas rodadas de melhoria. Em rota explicitamente selecionada, agora só uma cadeia editorial com até dois reparos locais do contrato; nova tentativa exige ação explícita.
 - Gate literal de 10 palavras contra textos do Collector incluído antes da persistência do roteiro. 82 testes relevantes e Ruff passaram. Sexta execução real iniciada; sem aprovação automática.
+
+## Sexta rodada: gate técnico passou, revisão editorial reprovou — 2026-09-30 22:10 -03:00
+
+- Workflow real `content-idea-263-narrative` concluiu; script 14 foi salvo com `quality_gate.passed=true` e 11 checks verdes. `approval_status=gated`: **não aprovado por humano**, sem mídia/MP4.
+- Auditoria do payload real `GET /scripts/14`: cenas 1–4 mostram mentira, lobo e descrédito; cena 5 apenas reflexão; cena 6 apenas **decisão** de mudar/trabalhar, sem ato concreto nem confiança recuperada. O cliffhanger declara confiança recuperada, contradizendo a cena final. Hook/CTA genéricos. `scene_spec.universe=null`, `visible_characters=[]`, `character=null` nas seis cenas, apesar de João constar nos prompts visuais.
+- Qualidade editorial e contrato de cena ainda não atendem ao critério de aceite; não promover/aprovar script 14. Falha detalhada em `03b-gate-de-qualidade-e-revisao-humana.md`; corrigir gate/prompt e repetir workflow real com rota e custo explícitos, depois reauditar o texto final.
+- O worker desta rodada iniciou antes de carregar o gate pré-persistência de cópia literal do Collector. Os 11 checks verdes não comprovam essa proteção em runtime; próxima rodada deve ocorrer após reinício do worker e auditoria independente de sobreposição textual.
