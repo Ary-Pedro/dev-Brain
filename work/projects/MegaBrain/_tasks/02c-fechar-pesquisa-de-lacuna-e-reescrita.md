@@ -5,7 +5,7 @@ parentId: "mb-live-story-flow-20260929"
 id: "mb-gap-search-rewrite-20260929"
 title: "Fechar ciclo de lacuna, candidatos e reescrita"
 type: "subtask"
-status: "todo"
+status: "in-progress"
 priority: "high"
 start: ""
 due: ""
@@ -15,7 +15,7 @@ tags: ["api", "historias", "collector", "e2e", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-real-group-synopsis-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-09-30T21:26:00-03:00"
 ---
 
 # Fechar ciclo de lacuna, candidatos e reescrita

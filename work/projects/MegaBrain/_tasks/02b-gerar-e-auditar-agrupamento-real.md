@@ -5,7 +5,7 @@ parentId: "mb-live-story-flow-20260929"
 id: "mb-real-group-synopsis-20260929"
 title: "Gerar e auditar agrupamento/sinopse com rota autorizada"
 type: "subtask"
-status: "todo"
+status: "in-progress"
 priority: "high"
 start: ""
 due: ""
@@ -15,7 +15,7 @@ tags: ["api", "historias", "collector", "e2e", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-live-integration-smoke-20260929", "mb-provider-cost-qualification-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-09-30T21:26:00-03:00"
 ---
 
 # Gerar e auditar agrupamento/sinopse com rota autorizada
