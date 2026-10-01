@@ -9,13 +9,13 @@ status: "in-progress"
 priority: "high"
 start: "2026-09-30"
 due: ""
-progress: 40
+progress: 75
 assignees: ["[[pedro cezar]]"]
 tags: ["api", "integracao", "contratos", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-api-contract-runtime-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-30T18:20:46-03:00"
+updatedAt: "2026-09-30T21:24:00-03:00"
 ---
 
 # Validar busca combinada local + exploratória e limites
@@ -44,3 +44,10 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Auditoria do conteúdo dos candidatos detectou dois blocos locais tangenciais à lacuna sobre eleições; a busca local aceitava coincidências em palavras do detalhe, sem exigir aderência ao tópico breve.
 - Corrigido `collector.research_materials._search_saved_materials` para exigir aderência ao tópico breve no título/início do texto ou a todos os âncoras (tópico com até 2 termos) no início. API sem mudança de schema.
 - `ruff check collector/research_materials.py`, `git diff --check` e 5 testes focados passaram. Rebuild e revalidação em banco real pendentes.
+
+## Continuação real — 2026-09-30 21:24 -03:00
+
+- Corrigidos dois falsos positivos de eleições: busca local só aceita tópico breve aderente; ano numérico isolado não valida calendário genérico. Depois do rebuild, `stored_only` retornou só material eleitoral relevante.
+- `exploratory_only` executado pelo cliente real do MegaBrain: 2 query runs persistidos, 5 candidatos de 5 domínios, resolução 5/5, sem IDs ausentes. Nova extração semântica limpou início de 3 artigos; 1 artigo permanece com navegação/relacionados e 1 é legitimamente longo e sinalizado `text_truncated=true`.
+- Revisões 2 do mesmo URL não aparecem duplicadas em catálogo, contagens ou busca local; `query_id` e resolução por ID mantêm revisão histórica. 64 testes de pesquisa/extrator passaram; `ruff` e `git diff --check` passaram; API real pós-rebuild saudável.
+- Ainda aberto para review final: auditar política de domínio/SSRF end-to-end e medir qualidade por amostra diversa, não só notícias eleitorais. `calendarena.com` permanece como material real com categoria `noticias` de uma busca anterior falso-positiva; não foi apagado sem trilha editorial.
