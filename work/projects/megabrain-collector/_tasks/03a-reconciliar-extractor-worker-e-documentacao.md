@@ -5,17 +5,17 @@ parentId: "cl-knowledge-pipeline-20260929"
 id: "cl-extractor-status-reconcile-20260929"
 title: "Reconciliar estado de extractor, worker e documentação"
 type: "subtask"
-status: "todo"
+status: "in-review"
 priority: "high"
-start: ""
+start: "2026-09-30"
 due: ""
-progress: 0
+progress: 100
 assignees: ["[[pedro cezar]]"]
 tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-current-runtime-baseline-20260929", "cl-migration-backup-rollback-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-09-30T23:30:00-03:00"
 ---
 
 # Reconciliar estado de extractor, worker e documentação
@@ -33,6 +33,15 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 ## Critérios de aceite
 
-- [ ] Achado identifica classes/entrypoints ativos, config usada no runtime, fila e persistência observáveis.
-- [ ] Bloco B e planejamento deixam de se contradizer sem marcar tarefa histórica como se fosse prova de funcionamento atual.
-- [ ] Nenhuma chamada LLM é habilitada nem novo custo é criado durante esta reconciliação.
+- [x] Achado identifica classes/entrypoints ativos, config usada no runtime, fila e persistência observáveis.
+- [x] Bloco B e planejamento deixam de se contradizer sem marcar tarefa histórica como se fosse prova de funcionamento atual.
+- [x] Nenhuma chamada LLM é habilitada nem novo custo é criado durante esta reconciliação.
+
+## Achado — 2026-09-30 (worktree `agent/backlog-loop`, somente leitura de código)
+
+- **Entrypoint ativo:** `collector/api.py` `knowledge_loop` (4 workers asyncio no lifespan, só se `storage.configured()`) → `knowledge_outbox.claim` → `knowledge_extraction.extract_and_persist(document_id, revision_id)` **sem argumento `extractor`** → `finish`. Outbox é consumida.
+- **Extractor instanciado em runtime:** `RuleExtractor` (default de `extract_and_persist`). Regex única em PT-BR (`A empresa X anunciou que o Projeto Y está previsto para …`): em texto real devolve `[]`, e a run é gravada `completed` com `persisted=0`. Isso explica 3.150 execuções/outbox `completed` com `claim`/`claim_evidence`/`knowledge_evidence` vazias — **conclusão limpa de run não prova conhecimento**.
+- **LLMExtractor:** existe só como código (`client=None` → `RuntimeError`); nenhum ponto do código o instancia nem injeta client; `COLLECTOR_LLM_MODEL` só é lido no construtor. Nada o liga ao runtime.
+- **Contradição de docs:** nota do Bloco B marca `[x] LLMExtractor real` e “pipeline automático documento → claim” como entregue; `PLANEJAMENTO.md` (l.37/46) diz que o LLM não está ligado e `RuleExtractor` é o único produtor. Corrigido: Bloco B recebeu aviso de que o entregue é infraestrutura/idempotência/validação, não materialização real.
+- **Sem LLM/custo:** nenhuma chamada LLM habilitada, nenhuma execução alterada.
+- **Próximo (03b):** precisa de produtor real de candidatos (extractor com contrato fechado + client configurado sob autorização/cota) ou lote pequeno autorizado; decisão de custo/provedor é do proprietário.

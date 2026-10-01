@@ -55,6 +55,9 @@ Achado na auditoria 24/09: `knowledge.save_claim` só é chamado em rota admin m
 - Suite completa: 342 passed, 25 skipped, mesma falha pré-existente e não relacionada em `test_repository.py::test_actual_repository_gates` (diretório externo `.kilo/worktrees/dour-carver`).
 - Nota: o resolver existente (`knowledge_relations.decide()`) não tem um tipo de relação `updates` literal — mesmo subject/predicate com objeto diferente já cai em `challenges` com justificativa; não foi adicionado tipo novo ao resolver (fora do escopo desta rodada, nenhuma decisão do operador pedia isso).
 
+## Ressalva de reconciliação — 2026-09-30
+Entrega de 24/09 = infraestrutura (outbox, run idempotente, validação de evidência, fixtures determinísticas). Em runtime o worker usa só `RuleExtractor` e `LLMExtractor` não está ligado; o banco real tem 0 claims. Não tratar este bloco como prova de materialização real — ver [[03a-reconciliar-extractor-worker-e-documentacao]] e [[03b-materializar-lote-real-com-evidencias]].
+
 ## Fora de escopo nesta rodada
 pgvector, MongoDB, Graphiti, Redis, segunda fila genérica, UI nova, release/empacotamento, LGPD (decisão do operador, entram depois).
 
