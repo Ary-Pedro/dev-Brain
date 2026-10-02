@@ -93,3 +93,9 @@ Execução de revisão humana iniciada em 2026-10-02 00:10 -03:00.
 - Prova com dados reais: primeira aceitação criou `Internet das Coisas (IoT)` e retornou IDs; segunda usou `subject_entity_id` da resposta anterior. HTTP 200 em ambos e mesmo ID do sujeito. Três candidatos restantes foram rejeitados com razão explícita, sem gerar fatos.
 - Consulta real retornou dois registros suportados, `as_of` e duas citações ligadas a documento/revisão. Consulta dos objetos isoladamente retornou lacuna segura. Nenhuma revisão por escrita direta no banco.
 - **Ainda em progresso:** aliases/identificadores de produtores legados, fluxo próprio de `observation`/`event`/`assessment` e consumo da fila na UI MegaBrain continuam abertos. Não concluir subtarefa inteira.
+- Commit local após revisão do diff: `73e5e9a fix(knowledge): return resolved entity identifiers`. Suíte total: **490 passed, 27 skipped**; aviso conhecido de depreciação TestClient/httpx. Commit no worktree; sem push.
+
+### Gate de revisão da subtarefa
+
+- Revisão funcional/code: contrato devolve apenas IDs já resolvidos pela decisão; IDs foram consumidos numa segunda revisão live para reutilizar a entidade; testes cobrem IDs presentes; transação e imutabilidade da revisão existentes permanecem intactas. Sem finding no diff implementado.
+- Resultado: **não promover a `done`**. Escopo da tarefa segue in-progress por aliases/produtores legados, demais tipos de fato e UI MegaBrain. A prova valida fluxo de claim, não todo o requisito. Reabrir o gate quando esses itens forem tratados ou desmembrados formalmente.
