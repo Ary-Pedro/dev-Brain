@@ -5,7 +5,7 @@ parentId: "mb-live-story-flow-20260929"
 id: "mb-real-group-synopsis-20260929"
 title: "Gerar e auditar agrupamento/sinopse com rota autorizada"
 type: "subtask"
-status: "in-review"
+status: "in-progress"
 priority: "high"
 start: ""
 due: ""
@@ -15,7 +15,7 @@ tags: ["api", "historias", "collector", "e2e", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-live-integration-smoke-20260929", "mb-provider-cost-qualification-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T17:02:00-03:00"
+updatedAt: "2026-10-01T23:14:00-03:00"
 ---
 
 # Gerar e auditar agrupamento/sinopse com rota autorizada
@@ -48,3 +48,8 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Stack das branches atuais ativa. Grupo 2 continua `defined`: sinopse breve/longa tem começo, mentira, conflito real, perda, tentativa concreta de reparar com doação de ovelha e conclusão. Quatro materiais selecionados foram resolvidos via HTTP do Collector (4/4, 0 ausentes, 4 domínios); gate de passagem literal longa passou. Fontes servem de referência; gesto final é autoria da releitura, não atribuição falsa ao texto-fonte. A suficiência é para base narrativa, não para roteiro automaticamente aprovado.
 - Grupo 1 tinha três fontes integrais de sereias (3 domínios), mas sinopse meramente enciclopédica, sem protagonista, conflito ou desfecho. Revisão humana reprovou sua definição: `PATCH /story-groups/1` para `draft`, preservando fontes e texto para enriquecimento. API antes ignorava `draft` explícito quando a sinopse continha texto; corrigido em `groups.patch_group`, teste de regressão e commit `25fc3b8`. PATCH/GET reais retornaram `draft` e 3 referências preservadas.
 - Suíte completa MegaBrain: 795 passed, 54 skipped, 58 subtests; Ruff e diff check limpos. Um grupo adequado e outro retido corretamente, com edição/rejeição operacionais. `in-review` até revisão do grupo de tarefas; não confundir grupo definido com roteiro ou vídeo aprovado.
+
+
+## Revisão reaberta — 2026-10-01 23:14 -03:00
+
+- Reaberta por transição Todo → In-progress para conferir estado real dos dois grupos, referências via Collector, qualidade das sinopses e gates de edição, sem criar outro grupo ou gastar rota de IA.

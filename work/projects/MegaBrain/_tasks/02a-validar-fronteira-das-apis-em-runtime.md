@@ -5,7 +5,7 @@ parentId: "mb-live-story-flow-20260929"
 id: "mb-live-integration-smoke-20260929"
 title: "Validar fronteira das APIs em runtime"
 type: "subtask"
-status: "in-progress"
+status: "in-review"
 priority: "high"
 start: ""
 due: ""
@@ -50,3 +50,11 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 ## Revalidação iniciada — 2026-10-01 23:12 -03:00
 
 - Reaberta sob o fluxo Todo → In-progress para auditoria final do grupo; revalidar serviços e fronteira HTTP com runtime atual, sem consulta cruzada ao banco.
+
+
+## Revalidação real — 2026-10-01 23:14 -03:00
+
+- Com Docker atual: MegaBrain `/health` 200, Collector `/health/ready` 200, Studio `/historias` e `/integracoes` 200.
+- Proxy real MegaBrain→Collector: `GET /story-groups/categories` 200, 6 categorias; formatos 200, 16 perfis ativos e um formato de vídeo; listagem de grupos 200, 2 grupos. Resposta de categorias obtida via API, sem SQL/cruzamento de arquivos.
+- Fila admin Collector em smoke autenticado: pending 0, rejected 8; sem texto-fonte registrado no relatório.
+- Evidência antiga já cobre paginação, busca `stored_only` e resolução por cliente real; status vai para `in-review` para revisão de grupo, não `done` isolado.
