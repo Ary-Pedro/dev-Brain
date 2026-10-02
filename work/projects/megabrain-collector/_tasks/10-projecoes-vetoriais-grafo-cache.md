@@ -5,17 +5,17 @@ parentId: ""
 id: "cl-optional-projections-p9-20260929"
 title: "P9 — Prototipar projeções opcionais sem tocar a fonte da verdade"
 type: "task"
-status: "backlog"
+status: "blocked"
 priority: "medium"
 start: ""
 due: ""
-progress: 0
+progress: 40
 assignees: ["[[pedro cezar]]"]
 tags: ["architecture", "vector-search", "graph", "cache", "backlog-2026-09-29"]
 subtaskIds: ["cl-projection-contract-20260929", "cl-vector-real-benchmark-20260929", "cl-graph-cache-measurement-20260929", "cl-projection-go-no-go-20260929"]
 dependencies: []
 createdAt: "2026-09-29T13:47:00-03:00"
-updatedAt: "2026-09-29T13:47:00-03:00"
+updatedAt: "2026-10-02T15:27:00-03:00"
 ---
 
 # P9 — Prototipar projeções opcionais sem tocar a fonte da verdade
@@ -36,5 +36,11 @@ Provar com dados autorizados e uso real se busca vetorial, grafo ou cache melhor
 
 - [x] [[10a-contrato-de-projecoes-e-selecao-vetorial|Definir contrato, ciclo de vida e opções do protótipo]]
 - [ ] [[10b-benchmark-vetorial-com-conhecimento-real|Benchmark vetorial com conhecimento real autorizado]]
-- [ ] [[10c-medicao-grafo-e-cache|Medir necessidade real de grafo e cache]]
-- [ ] [[10d-decisao-de-adocao-de-projecoes|Registrar decisão go/no-go, adoção ou adiamento]]
+- [x] [[10c-medicao-grafo-e-cache|Medir necessidade real de grafo e cache]]
+- [ ] [[10d-decisao-de-adocao-de-projecoes|Registrar decisão go/no-go, adoção ou adiamento]] — bloqueado por 10b/01b/03b: corpus real autorizado e rotulado ausente; 01b/03b continuam bloqueadas.
+
+
+## Estado após retomada — 2026-10-02
+
+- 10c concluída: não há justificativa observada para grafo/cache; mantém-se a arquitetura canônica sem infraestrutura adicional.
+- 10b e 10d bloqueadas por pré-condição factual/restore; nenhum embedding/serviço foi selecionado nem texto enviado.

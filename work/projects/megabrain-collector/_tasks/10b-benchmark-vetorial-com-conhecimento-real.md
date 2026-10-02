@@ -5,17 +5,17 @@ parentId: "cl-optional-projections-p9-20260929"
 id: "cl-vector-real-benchmark-20260929"
 title: "Benchmark vetorial com conhecimento real autorizado"
 type: "subtask"
-status: "backlog"
+status: "blocked"
 priority: "medium"
 start: ""
 due: ""
-progress: 0
+progress: 20
 assignees: ["[[pedro cezar]]"]
 tags: ["vector-search", "data-quality", "benchmark", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-real-knowledge-batch-20260929", "cl-human-quality-sample-20260929", "cl-protect-search-benchmark-20260929", "cl-projection-contract-20260929", "cl-migration-backup-rollback-20260929"]
 createdAt: "2026-09-29T13:47:00-03:00"
-updatedAt: "2026-09-29T13:47:00-03:00"
+updatedAt: "2026-10-02T15:25:00-03:00"
 ---
 
 # Benchmark vetorial com conhecimento real autorizado
@@ -34,3 +34,9 @@ Comparar baseline real atual (FTS/query canônica) com FTS + pgvector, em clone 
 - [ ] Limiares de recall/precision@k ou nDCG, filtros, p50/p95, RAM/CPU/disk, lag, custo, rebuild e purge são definidos antes da execução.
 - [ ] Recupera IDs de evidência e carrega texto/proveniência do PostgreSQL; confirma autorização no canônico antes de exibir.
 - [ ] Vetor indisponível degrada para busca canônica; apagar projeção não altera resposta fundamentada.
+
+## Execução — bloqueio factual — 2026-10-02
+
+- Gate P1–P8 conferido no Vault: restore/rollback (`01b`) continua bloqueado; lote real completo (`03b`) segue bloqueado porque não existem Observation/Event/Assessment sustentados por fonte apropriada no banco real. Duas claims reais de IoT não fornecem corpus rotulado de evidências diversas para avaliar recall/precision.
+- Não instalei pgvector, não gerei embeddings, não enviei texto para serviço externo e não escrevi no PostgreSQL canônico. O benchmark protocolado exige corpus humano rotulado e clone isolado; sem isso, qualquer métrica seria falsa.
+- Bloqueio concreto: concluir `01b` e produzir lote/corpus real elegível com revisão humana; sem data ou fonte fabricada.

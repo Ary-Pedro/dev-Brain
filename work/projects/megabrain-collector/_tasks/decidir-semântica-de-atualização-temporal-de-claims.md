@@ -5,17 +5,17 @@ parentId: "cl-knowledge-pipeline-20260929"
 id: "cl-relation-semantics-20260929"
 title: "Decidir semântica de atualização temporal de claims"
 type: "subtask"
-status: "backlog"
+status: "blocked"
 priority: "medium"
 start: ""
 due: ""
-progress: 0
+progress: 20
 assignees: ["[[pedro cezar]]"]
 tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-real-knowledge-batch-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T01:43:49.307Z"
+updatedAt: "2026-10-02T15:32:00-03:00"
 ---
 
 # Decidir semântica de atualização temporal de claims
@@ -39,3 +39,8 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - [ ] Mudança de schema, se necessária, tem migration aditiva, rollback e compatibilidade provados.
 
 Parent: [[p1-—-provar-pipeline-real-de-documento-para-conhecimento-aud|P1 — Provar pipeline real de documento para conhecimento auditável]]
+## Gate e bloqueio factual — 2026-10-02
+
+- Dependência `03b` foi conferida e continua bloqueada. O banco real tem apenas duas claims apoiadas por evidência sobre IoT; não contém Observation/Event/Assessment nem revisões temporais comparáveis.
+- Sem dados reais de previsão→atualização, conflito ou valores com unidade/condição, não há exemplos válidos para confirmar relações temporais. Não criar arestas, dados sintéticos ou migrations para preencher a lacuna.
+- Retomar depois de lote real elegível e rotulado; neste estado, alterar semântica seria especulativo.
