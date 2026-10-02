@@ -5,17 +5,17 @@ parentId: "cl-api-contract-integration-20260929"
 id: "cl-research-search-bounds-20260929"
 title: "Validar busca combinada local + exploratória e limites"
 type: "subtask"
-status: "in-review"
+status: "in-progress"
 priority: "high"
 start: "2026-09-30"
 due: ""
-progress: 100
+progress: 90
 assignees: ["[[pedro cezar]]"]
 tags: ["api", "integracao", "contratos", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-api-contract-runtime-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T16:58:00-03:00"
+updatedAt: "2026-10-01T23:33:00-03:00"
 ---
 
 # Validar busca combinada local + exploratória e limites
@@ -77,3 +77,10 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 - Teste novo `test_research_policy_check_waits_for_concurrent_revocation` em `tests/test_postgres.py`, commit `524eac4`, rodou em PostgreSQL 16 real, banco isolado `collector_test_policy_20261001`: **1 passed**. Uma transação grava revogação ainda não confirmada sob o mesmo advisory lock; consulta concorrente de política permanece bloqueada até o commit e retorna veto verdadeiro. Demonstra que a verificação final não observa permissão obsoleta durante essa corrida.
 - Banco e contêiner temporários removidos; volume de produção não alterado. Ruff/diff check limpos. Evidência de modos real anterior + amostra nova e gate PG permitem `in-review`; revisão do grupo ainda necessária antes de `done`.
+
+
+## Revisão do artefato — 2026-10-01 23:33 -03:00
+
+- Código/API/nota de execução documentam busca local e exploração em chamadas reais; rechecagem de política e concorrência foram cobertas por testes PostgreSQL reais na evidência acima.
+- **Gate não passou:** dois critérios permanecem desmarcados: (1) fronteira entre candidatos exploratórios e materiais salvos/consumo explícito na história; (2) metadados suficientes para explainability de query/domínio/data/truncamento/dedupe. A entrada havia sido colocada `in-review`, mas a auditoria confirma que não pode ser concluída.
+- Status voltou para `in-progress`, progresso 90%. Próximo passo é validar/fechar os dois contratos ponta a ponta, inclusive UI MegaBrain e resposta real da API, antes de novo review. Não aprovar por evidência de search isolada.

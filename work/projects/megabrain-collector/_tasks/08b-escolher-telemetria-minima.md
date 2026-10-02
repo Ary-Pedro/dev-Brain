@@ -5,7 +5,7 @@ parentId: "cl-observability-slo-20260929"
 id: "cl-minimal-telemetry-20260929"
 title: "Escolher telemetria mínima e decidir OTel/SigNoz"
 type: "subtask"
-status: "in-review"
+status: "done"
 priority: "medium"
 start: "2026-10-01"
 due: ""
@@ -15,7 +15,7 @@ tags: ["observability", "slo", "operations", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-slo-definition-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T17:45:00-03:00"
+updatedAt: "2026-10-01T23:33:00-03:00"
 ---
 
 # Escolher telemetria mínima e decidir OTel/SigNoz
@@ -55,3 +55,9 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 **Gatilho para reabrir:** (a) p95 de uma rota crítica violar o SLO da 08a por causa não explicada por SQL/logs, ou (b) fronteira Collector↔MegaBrain precisar de correlação de request entre os dois serviços. Nesse caso instalar incrementalmente em ambiente descartável, com allowlist de atributos e prova request→worker→outbox sem payload.
 **Próximo passo barato (sem dependência):** expor idade do item `knowledge_outbox` pendente mais antigo e do `crawl_queue` `queued` mais antigo em um endpoint admin de leitura (insumo direto dos SLOs de fila da 08a) — tarefa 08c.
 **Dependência:** a 08a está `blocked` (baseline autenticado e metas do proprietário); esta decisão não depende das metas finais, mas deve ser revista quando elas existirem.
+
+
+## Revisão final — 2026-10-01 23:33 -03:00
+
+- Decisão revisada: evidência de experimento Jaeger limitado é descrita com seus limites; OTel/SigNoz são adiados por ausência atual de pergunta operacional/SLO que justifique dependência/custo; logs JSON, readiness, SQL e watchdog existem hoje. Gatilhos concretos de reabertura e a próxima ação barata (idade das filas na 08c) estão registrados.
+- Critérios desta decisão atendidos. A dependência 08a bloqueada impede fechar o parent de observabilidade, mas não invalida a decisão de adiar instrumentação nesta fase. Nenhuma dependência foi instalada.

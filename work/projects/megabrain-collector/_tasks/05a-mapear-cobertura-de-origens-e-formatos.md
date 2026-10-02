@@ -5,7 +5,7 @@ parentId: "cl-discovery-coverage-20260929"
 id: "cl-source-coverage-map-20260929"
 title: "Mapear cobertura de fontes, formatos e lacunas"
 type: "subtask"
-status: "in-review"
+status: "done"
 priority: "medium"
 start: "2026-10-01"
 due: ""
@@ -15,7 +15,7 @@ tags: ["discovery", "sources", "governance", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T02:40:00-03:00"
+updatedAt: "2026-10-01T23:33:00-03:00"
 ---
 
 # Mapear cobertura de fontes, formatos e lacunas
@@ -78,3 +78,10 @@ Categoria é filtro/rótulo editorial (`research_materials`: histórias/enquete/
 4. **Truncamento 12,5%** — avaliar limite de bytes/chars por formato (06b).
 5. **Formatos binários sem uso real** — rodar amostra autorizada de PDF/DOCX antes de declarar suporte (05c).
 6. **Idioma desconhecido/mismatch (334 docs)** — detector de idioma.
+
+
+## Revisão final — 2026-10-01 23:33 -03:00
+
+- Revalidação somente-leitura no PostgreSQL real: 51 materiais; 31 query runs distribuídos entre `combined=9`, `exploratory_only=6`, `legacy=9`, `stored_only=7`; 68 relações query-item. Categorias/formato/provider agregados sem imprimir texto: documentação 2, enquete 8, fábula 3, histórias 19, notícias 12 (7 URLs distintas, 1 truncado), novela_tropos 7. `crawl_queue`: 3.095 completed/1.151 archived. `exploration_domain_review` continua sem aprovação explícita registrada.
+- A matriz de capacidades e limitações segue válida; métricas antigas estão claramente marcadas como fotografia temporal. O estado atual acima foi adicionado, sem mascarar ausência de prova real de PDF/DOCX ou cobertura universal.
+- Critérios atendidos; aprovada como mapa de cobertura, sem alegar que todos formatos foram comprovados. Parent discovery continua aberto para revisão/governança/cobertura adicional.
