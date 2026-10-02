@@ -5,7 +5,7 @@ parentId: "cl-runtime-data-release-20260929"
 id: "cl-migration-backup-rollback-20260929"
 title: "Aplicar migrations aditivas e ensaiar backup/restore/rollback"
 type: "subtask"
-status: "blocked"
+status: "in-progress"
 priority: "high"
 start: "2026-09-30"
 due: ""
@@ -15,7 +15,7 @@ tags: ["runtime", "dba", "release", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-current-runtime-baseline-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T17:05:00-03:00"
+updatedAt: "2026-10-01T23:25:00-03:00"
 ---
 
 # Aplicar migrations aditivas e ensaiar backup/restore/rollback
@@ -60,3 +60,8 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - PG16 descartável com schema atual: 41 tabelas; `collector.recovery` permite 26 e 6/8 testes de recovery falham antes de reconciliar. Injetar allowlist 41 apenas em memória avança até `DELETE FROM entity`, que falha por FK com `claim`; logo ampliar allowlist isoladamente seria correção falsa. `claim_evidence.evidence_id` NOT NULL também falta no inventário legado.
 - Risco P0 adicional: tombstones de `changes/revoked` não redigem `knowledge_evidence.quote`, `claim_evidence.justification/locator` e outros derivados de conteúdo já expurgado. Filas `crawl_queue`, `knowledge_outbox` e `knowledge_refresh_queue` não têm política de retomada no recovery. `pg_restore` isolado (41 tabelas) funciona, mas reconciliação offline e release continuam NO-GO.
 - Plano: definir posse por tabela e manifesto de schema, cópia em ordem FK/staging, expurgo transacional com rotina de conhecimento, cancelamento das filas e validação de citações/checksums; repetir testes de revogação, expiração e rollback no PG descartável. Não alterar produção ou fingir gate concluído.
+
+
+## Retomada real — 2026-10-01 23:25 -03:00
+
+- Reaberta pela ordem do proprietário no fluxo Todo → In-progress. O Docker está ativo; prioridade: comprovar backup/restore isolado e corrigir ou conter o P0 de expurgo derivado antes de qualquer “done”. Nenhuma escrita destrutiva na base principal planejada.
