@@ -15,7 +15,7 @@ tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-extractor-status-reconcile-20260929", "cl-real-knowledge-batch-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T00:05:00-03:00"
+updatedAt: "2026-10-01T23:51:00-03:00"
 ---
 
 # Fechar revisão humana de resolução de entidades
@@ -74,7 +74,7 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Status retornou para `in-progress` como o fluxo exige; não promover a `done` apenas por testes de fixture. Próxima evidência necessária: material factual apropriado e vínculo de producers/UI, ou desmembrar esses critérios se não pertencerem à entrega.
 
 
-## Fechamento provisório de execução — 2026-10-02 00:05 -03:00
+## Fechamento provisório de execução — 2026-10-01 23:51 -03:00
 
 - Runtime read-only ainda mostra `entity/claim/evidence=0`; os 8 itens reais de review são candidatos de página/metadados e já estão rejeitados. Não há material factual apropriado para testar aceitação real sem inventar dado.
 - Implementação do endpoint foi auditada/testada; pendem critérios reais: claim de fonte adequada aceito por humano, identidade/alias para produtores legados, tipos observation/event/assessment, e consumo da fila na UI MegaBrain.
