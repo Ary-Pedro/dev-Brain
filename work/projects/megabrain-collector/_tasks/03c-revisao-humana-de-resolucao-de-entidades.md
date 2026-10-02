@@ -9,13 +9,13 @@ status: "in-progress"
 priority: "high"
 start: ""
 due: ""
-progress: 80
+progress: 90
 assignees: ["[[pedro cezar]]"]
 tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-extractor-status-reconcile-20260929", "cl-real-knowledge-batch-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T03:05:00-03:00"
+updatedAt: "2026-10-02T03:12:00-03:00"
 ---
 
 # Fechar revisão humana de resolução de entidades
@@ -107,3 +107,16 @@ Execução de revisão humana iniciada em 2026-10-02 00:10 -03:00.
 - Implementei API admin paginada para listar os legados isolados e endpoint CAS de rejeição auditável, sem aceitar ou materializar entidade/fato sem citação. Adicionei à coleção Postman e contrato OpenAPI.
 - Verificação funcional real: Collector readiness `ready`; GET de fila via API admin → HTTP 200, 8 itens; usei POST admin para rejeitar os 8 com justificativa explícita de ausência de citação/revisão rastreável; GET posterior → HTTP 200, 0 pendentes. Banco agora registra esses oito como rejeitados com reviewer/razão, sem criação de entidade; não fiz SQL direto para decisão.
 - Revisão por entidade existente agora insere alias de nome-fonte na mesma transação da aceitação, somente após escolha explícita do reviewer e respeitando conflito global de alias. Teste comprova reutilização subsequente pelo alias e resolução para o mesmo ID.
+
+
+## Revisão do fluxo — 2026-10-02 03:10 -03:00
+
+- Alias só é anexado quando reviewer seleciona entity ID existente no aceite de claim; criação + review + claim é transacional. `ON CONFLICT(namespace,alias) DO NOTHING` seguido de verificação impede corrida que roube alias de outra entidade; conflito aborta toda a aceitação.
+- Testes de rota/auth/idempotência/alias e fila legada; suíte final **494 passed, 28 skipped** (1 warning de depreciação), Ruff F e diff-check limpos. PostgreSQL 16 descartável validou que alias resolvido retorna o mesmo entity ID e tentativa conflitante preserva owner existente.
+- API reconstruída e ativa, readiness `ready`; fila legada live HTTP 200 com 0 itens após rejeição de 8 candidatos. Decisões registradas no DB sem inserção direta. Commits `315d0b5` (schema) e `2ce26e8` (review/legacy).
+- Revisão encontrou último gap: não existe operação administrativa de revogar alias com auditoria; decisão permanece imutável, mas alias incorreto não pode ser desfeito pelo mesmo fluxo. Aceites continuam limitados a claims; tipos temporais dependem de 03b. Não fechar `done` até política/revogação auditável e correção serem implementadas/testadas.
+
+
+## Saída do gate — 2026-10-02 03:12 -03:00
+
+- Review verificável aprovado para isolamento dos legados e alias em aceitação explícita; implementação/testes commitados. Gate global reprovado para fechamento por falta de revogação/correção de alias com auditoria e cobertura de dados não-claim. Status volta para `in-progress`; próximo passo é definir/aplicar revogação aditiva com trilha de auditoria antes de fechar essa subtarefa. Nenhuma pendência escondida como `done`.
