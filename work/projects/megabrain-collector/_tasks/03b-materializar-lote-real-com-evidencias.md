@@ -5,7 +5,7 @@ parentId: "cl-knowledge-pipeline-20260929"
 id: "cl-real-knowledge-batch-20260929"
 title: "Materializar lote real autorizado com evidências"
 type: "subtask"
-status: "in-progress"
+status: "todo"
 priority: "high"
 start: "2026-09-30"
 due: ""
@@ -15,7 +15,7 @@ tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-extractor-status-reconcile-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T00:10:00-03:00"
+updatedAt: "2026-10-02T02:35:00-03:00"
 ---
 
 # Materializar lote real autorizado com evidências
