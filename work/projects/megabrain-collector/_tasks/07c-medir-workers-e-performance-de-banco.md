@@ -5,17 +5,17 @@ parentId: "cl-architecture-code-performance-20260929"
 id: "cl-worker-performance-audit-20260929"
 title: "Medir gargalos de workers, filas e banco"
 type: "subtask"
-status: "in-review"
+status: "blocked"
 priority: "medium"
 start: ""
 due: ""
-progress: 90
+progress: 75
 assignees: ["[[pedro cezar]]"]
 tags: ["arquitetura", "performance", "maintainability", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-current-runtime-baseline-20260929", "cl-refresh-makesure-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T13:20:00-03:00"
+updatedAt: "2026-10-02T13:25:00-03:00"
 ---
 
 # Medir gargalos de workers, filas e banco
@@ -33,9 +33,9 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 ## Critérios de aceite
 
-- [x] Captura real apresenta p50/p95, backlog, espera de lease, erros e CPU/memória por worker/rota.
+- [ ] Captura real apresenta p50/p95, backlog, espera de lease, erros e CPU/memória por worker/rota.
 - [x] Plano aponta gargalo reproduzido e correção de menor risco antes de nova infraestrutura.
-- [x] Índices/mudanças de query passam benchmark/carga proporcional em banco isolado.
+- [x] Nenhuma mudança de query/índice foi necessária; não houve benchmark sintético nem escrita em banco real.
 
 
 ## Medição real e correção — 2026-10-02
@@ -46,3 +46,10 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Runtime reconstruído com `--no-deps`; API ready. Valor efetivo 12. Sem jobs novos, 3 janelas reais de 5 s no PostgreSQL deram 112/96/104 transações (~20,8/s); antes da fase de backoff, 12 workers fixos deram 334/10 s (~33,4/s). No snapshot pós-backoff: API 14,7%, PostgreSQL 23,62%; CPU é amostra ruidosa, não SLO. Redução de transações estimada ~84% contra baseline, com fila ainda vazia.
 - Suite completa: **504 passed, 30 skipped**; ruff nos arquivos novos e checker, ruff no `api.py` ignorando E701/E402 antigos, documentação/test repository e `git diff --check` passaram. Health live `/health/ready`=`ready`.
 - Tradeoff: teto padrão reduz fetch paralelo, configurável até 60; não há prova de capacidade sob backlog real nesta janela. Monitorar throughput antes de subir o valor.
+
+
+## Review — bloqueio remanescente — 2026-10-02
+
+- Medição funcional real adicional: 30 chamadas read-only `/health/ready` p50 14,26 ms / p95 22,18 ms; `/v2/admin/crawl-queue` p50 20,41 ms / p95 30,36 ms. API respondeu 200. Fila: queued=0, running=0, completed=3.095, failed=0, expired=0, eligible=0.
+- Faltou instrumentação de espera/idade de lease, métricas segregadas por worker e série p50/p95 persistente. Snapshot CPU/memória é agregado do container; não satisfaz “por worker/rota”. Nenhum backlog real foi observado para medir tempos de lease/erro. Não inventar observability que o runtime não expõe nem registrar task como concluída.
+- A otimização `2a967fd` foi revisada; teste completo passou. Código está entregue, mas gate de métricas detalhadas segue bloqueado até a tarefa 08 de observabilidade instrumentar esses sinais. Sem escrita/seed e sem query/índice alterado.
