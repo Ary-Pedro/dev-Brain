@@ -5,7 +5,7 @@ parentId: "mb-script-quality-20260929"
 id: "mb-approved-real-script-20260929"
 title: "Concluir uma história real até roteiro aprovado"
 type: "subtask"
-status: "blocked"
+status: "in-progress"
 priority: "high"
 start: ""
 due: ""
@@ -15,7 +15,7 @@ tags: ["roteiro", "qualidade", "workflow", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-gap-search-rewrite-20260929", "mb-script-quality-review-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T17:05:00-03:00"
+updatedAt: "2026-10-02T03:48:01-03:00"
 ---
 
 # Concluir uma história real até roteiro aprovado
@@ -77,3 +77,10 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - API, Temporal worker e Studio da branch `agent/backlog-loop` ativos; migration `20260930_01_script_approval_provenance` aplicada após backup e verificada (52 migrations, sem drift). Scripts 13–15 seguem `drafted`, gate falso, `approved_by/approved_at` nulos.
 - Rota explícita `text-cloudflare-brain2`, workflow `01a0f903-2c13-73e0-b8e3-e96becf67ee4`, terminou sem novo roteiro: 429 real do provider. Rota `text-cloudflare-brain1`, workflow `01a0f903-a5b7-79e6-a5b5-9c3c36a872d5`, retornou 6 cenas/86 palavras após revisão e reparos, mas sem problema concreto e payoff; gate recusou antes de gravar script. Nenhuma aprovação ou MP4. Ambas execuções foram `goal=narrative`, `auto_approve=false`, `prepare_distribution=false` e custo variável autorizado explicitamente para cada operação.
 - Estado `blocked`: quotas/qualidade do provedor atual impedem roteiro aprovado. Próximo passo é provider textual JSON de qualidade configurado explicitamente e uma execução real revisada, não afrouxar gate nem aprovar texto fraco. Seguir outras tarefas.
+
+
+## Retomada autorizada e correção do gate — 2026-10-02 03:48 -03:00
+
+- Dependências `02c` e `03b` confirmadas `done`; retomei `blocked → todo → in-progress`. Um uso real autorizado da rota Cloudflare brain1, com limite declarado de US$ 0,05 e consentimento `allow_unknown_cost=true`, retornou JSON válido, mas o guard de cópia literal rejeitou a sinopse antes de salvar qualquer grupo. DB confirmou `story_groups` sem novo registro; sem fallback/retentativa implícita.
+- Corrigi o prompt de agrupamento para tornar explícito o limiar do guard (nenhuma sequência literal de 10+ palavras), sem afrouxar proteção. Também corrigi a telemetria do adapter Cloudflare para preservar `usage` quando o provider o devolver; execução real observou usage/custo `NULL`, então nenhum valor foi inventado. Commit local MegaBrain `afb8c5f`; revisão unitária 3 testes relevantes passou, Ruff/compile/diff limpos. API reiniciada e readiness real OK.
+- Próximo passo: uma única repetição explícita da mesma ação de agrupamento após correção; se falhar novamente, parar e investigar sem disparar novas chamadas.
