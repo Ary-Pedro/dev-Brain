@@ -15,7 +15,7 @@ tags: ["provedores", "ux", "integracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-provider-inventory-20260929", "mb-provider-setup-ux-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T01:13:00-03:00"
+updatedAt: "2026-10-02T03:39:01-03:00"
 ---
 
 # Exibir custo, cotas e qualificação real das rotas
