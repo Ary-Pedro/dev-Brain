@@ -9,13 +9,13 @@ status: "todo"
 priority: "high"
 start: "2026-09-30"
 due: ""
-progress: 90
+progress: 100
 assignees: ["[[pedro cezar]]"]
 tags: ["api", "integracao", "contratos", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-api-contract-runtime-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T01:25:00-03:00"
+updatedAt: "2026-10-02T01:42:00-03:00"
 ---
 
 # Validar busca combinada local + exploratória e limites
@@ -99,3 +99,15 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Transição `blocked → todo → in-progress`: a distinção candidatos/materiais pode ser implementada no Collector com estado persistido, sem exigir nova decisão editorial.
 - Evidência de risco: a busca exploratória insere hoje em `research_materials` antes da escolha, e catálogo/categorias/busca local leem a mesma tabela. `resolve_materials` é invocado pelo MegaBrain depois da seleção explícita e pode funcionar como gate de promoção.
 - Implementação nesta retomada: status `candidate` versus `available`, ocultação dos candidatos em listagens e busca local, promoção transacional apenas na resolução explícita; compatibilidade para acervo legado e testes de query repetida/revisão devem ser auditados antes do release.
+
+
+## Implementação, runtime e entrada em revisão — 2026-10-02 01:42 -03:00
+
+- Adicionado `research_materials.status` com estados `candidate`/`available`, default compatível para o acervo legado, CHECK em PostgreSQL e migração idempotente. Materiais já existentes apenas por resultado exploratório foram isolados como `candidate`; material vinculado a uma origem `stored_material` permaneceu disponível. IDs, texto, query links e revisões não foram apagados.
+- Novos resultados exploratórios persistem em `candidate`; catálogo, categorias e busca local filtram somente `available`. Histórico explícito `query_id` continua acessível. `/materials/resolve` permanece somente leitura para permitir ao MegaBrain recuperar IDs que o usuário selecionou sem dar mutação a uma rota `read`.
+- Documentação README/OpenAPI/integration atualizada: Collector diferencia candidatos do catálogo; MegaBrain detém estado de seleção e deve resolver apenas IDs escolhidos explicitamente.
+- Evidência local: `pytest -q` **490 passed, 27 skipped**; foco de pesquisa **36 passed**; Ruff `--select F` e `git diff --check` passaram. Warnings conhecidos: depreciação Starlette `TestClient`/httpx.
+- Backup pré-migração real em `/tmp/collector-candidate-before-20261002.dump`, 18.193.482 bytes, SHA-256 `eada48cdc5660e751385f8568ba8f74b9037f1e8288d1dbb5c2aa1bace8435a4`; `pg_restore --list` executado dentro do container validou o dump. Migração PostgreSQL offline aplicada e API reconstruída/recriada. `/health/ready` 200.
+- Banco live após migração: **39 candidate / 12 available**. `/v2/research/categories` soma 12, catálogo devolve 12, todos `available`, interseção dos IDs do catálogo com os 39 candidatos = 0. Nenhum conteúdo ou credencial foi exportado.
+- Requisição real `stored_only`, categoria `historias`, query sobre sereias retornou 0 resultados: as referências da história são candidatas selecionadas em outra página, não material disponível para uma nova busca global. O teste não chamou web nem LLM. Consulta read-only ao grupo MegaBrain “Sereias na Mitologia” encontrou 3 IDs explicitamente selecionados; Collector resolveu os 3 via API HTTP 200, sem ausentes, cada texto com 6.895–7.754 caracteres e `text_truncated=false`. Isso valida seleção preservada e acesso por ID sem reintroduzir candidatos no catálogo.
+- **Entrada em `in-review`** para review separado do ciclo de status, migração, isolamento das listas e seleção existente real.
