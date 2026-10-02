@@ -5,17 +5,17 @@ parentId: ""
 id: "cl-observability-slo-20260929"
 title: "P2 — Definir SLOs e observabilidade mínima útil"
 type: "task"
-status: "in-progress"
+status: "done"
 priority: "medium"
 start: ""
 due: ""
-progress: 25
+progress: 100
 assignees: ["[[pedro cezar]]"]
 tags: ["observability", "slo", "operations", "backlog-2026-09-29"]
 subtaskIds: ["cl-slo-definition-20260929", "cl-minimal-telemetry-20260929", "cl-operational-diagnostics-20260929", "cl-local-dashboard-hardening-20260929"]
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T13:31:00-03:00"
+updatedAt: "2026-10-02T15:20:00-03:00"
 ---
 
 # P2 — Definir SLOs e observabilidade mínima útil
@@ -32,7 +32,7 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 ## Subtasks
 
-- [ ] [[08a-definir-slo-por-rota-e-fila|Definir SLO por API, worker e fila]]
-- [ ] [[08b-escolher-telemetria-minima|Escolher telemetria mínima e decidir OTel/SigNoz]]
-- [ ] [[08c-alertas-e-diagnostico-de-falhas|Fechar alertas e diagnóstico operacional acionável]]
+- [x] [[08a-definir-slo-por-rota-e-fila|Definir SLO por API, worker e fila]]
+- [x] [[08b-escolher-telemetria-minima|Escolher telemetria mínima e decidir OTel/SigNoz]]
+- [x] [[08c-alertas-e-diagnostico-de-falhas|Fechar alertas e diagnóstico operacional acionável]]
 - [x] [[08d-dashboard-local-seguro-e-responsivo|Endurecer UX e segurança do dashboard local]]
