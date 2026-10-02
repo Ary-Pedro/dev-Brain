@@ -5,17 +5,17 @@ parentId:
 id: "cl-knowledge-pipeline-20260929"
 title: "P1 — Provar pipeline real de documento para conhecimento auditável"
 type: "task"
-status: "backlog"
+status: "blocked"
 priority: "high"
 start: ""
 due: ""
-progress: 0
+progress: 25
 assignees: ["[[pedro cezar]]"]
 tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: ["cl-extractor-status-reconcile-20260929", "cl-real-knowledge-batch-20260929", "cl-human-entity-review-20260929", "cl-relation-semantics-20260929"]
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T01:43:17.892Z"
+updatedAt: "2026-10-02T11:52:00-03:00"
 ---
 
 # P1 — Provar pipeline real de documento para conhecimento auditável
@@ -37,3 +37,7 @@ Project: [[megabrain-collector|megabrain-collector]]
 - [ ] [[03b-materializar-lote-real-com-evidencias|Materializar lote real autorizado com evidências]]
 - [ ] [[03c-revisao-humana-de-resolucao-de-entidades|Fechar revisão humana de resolução de entidades]]
 - [ ] [[03d-decidir-semantica-de-atualizacao-temporal|Decidir semântica de atualização temporal de claims]]
+
+## Estado e impedimento — 2026-10-02
+
+Parent movido backlog → todo → in-progress → blocked após revisar subtarefas. `03a` e `03c` done; `03b` continua bloqueada mesmo após prova live anterior: existem claims IoT com citação, porém as seis tentativas existentes e o runtime atual não sustentam Observation/Event/Assessment; `COLLECTOR_LLM_ENABLED` permanece desligado no runtime, não repetir chamada nem fabricar/seedar fatos. Critério de lote amplo e qualidade ainda não está comprovado. Seguir outra tarefa sem contornar o gate.
