@@ -15,7 +15,7 @@ tags: ["api", "integracao", "contratos", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-api-contract-runtime-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T01:42:00-03:00"
+updatedAt: "2026-10-02T01:45:00-03:00"
 ---
 
 # Validar busca combinada local + exploratória e limites
@@ -111,3 +111,11 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Banco live após migração: **39 candidate / 12 available**. `/v2/research/categories` soma 12, catálogo devolve 12, todos `available`, interseção dos IDs do catálogo com os 39 candidatos = 0. Nenhum conteúdo ou credencial foi exportado.
 - Requisição real `stored_only`, categoria `historias`, query sobre sereias retornou 0 resultados: as referências da história são candidatas selecionadas em outra página, não material disponível para uma nova busca global. O teste não chamou web nem LLM. Consulta read-only ao grupo MegaBrain “Sereias na Mitologia” encontrou 3 IDs explicitamente selecionados; Collector resolveu os 3 via API HTTP 200, sem ausentes, cada texto com 6.895–7.754 caracteres e `text_truncated=false`. Isso valida seleção preservada e acesso por ID sem reintroduzir candidatos no catálogo.
 - **Entrada em `in-review`** para review separado do ciclo de status, migração, isolamento das listas e seleção existente real.
+
+
+## Review independente final — 2026-10-02 01:45 -03:00
+
+- Auditado diff, limites de escrita/leitura, filtros por status em busca local/categorias/catálogo, preservação de query history e caminho de IDs selecionados no MegaBrain. Nenhum candidato é promovido por `/resolve`; o estado de seleção pertence ao MegaBrain e o endpoint mantém escopo read sem mutação.
+- Compatibilidade verificada: materiais legados com relação `stored_material` mantêm `available`; external-only antigos viram `candidate`; linhas/revisões/IDs permanecem intactos; grupos existentes selecionados ainda resolvem pela API. CHECK PostgreSQL `research_materials_status_check` existe no banco live.
+- Evidência live final: Collector readiness HTTP 200, imagem `sha256:cc199b5394667ba06d459527eeb745e546cb83fa9c65892bb7711bbc92f1cca2`; 39 candidate, 12 available; catálogo contém somente os 12 disponíveis. Três referências realmente selecionadas do grupo “Sereias na Mitologia” resolveram por HTTP 200 com 0 ausentes e completude integral declarada.
+- Review aprovado; **`in-review → done`**. Resíduo conhecido: MegaBrain detém a seleção e não escreve esse estado no Collector; é fronteira intencional documentada.
