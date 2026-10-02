@@ -62,3 +62,11 @@ Filtros utilizados: nenhum filtro de categoria/status temporal para as contagens
 - Active/candidate/rejected/stale/unknown estão separados; `stale=0` limitado às três queries vivas e basis 30d não foi confundido com data editorial. `unknown` foi contabilizado sem converter nulidade em false. Materiais, journal/outbox e conhecimento têm grãos separados.
 - Resultado: os três critérios deste relatório foram atendidos; nenhum finding bloqueia o artefato. Os dados mostram riscos reais de frescor/completude, não acurácia geral.
 - Review aprovado: **done**. Este é snapshot operacional pontual; não é dashboard contínuo. Automação/alertas e remediação de frescor/truncamento continuam em tarefas próprias.
+
+
+## Snapshot live segmentado — 2026-10-02 03:33 -03:00
+
+- PostgreSQL do Collector consultado em transação `READ ONLY`; sem acesso a texto-fonte. Filtro: `research_materials.status='available'`; agregação por categoria, provider e host registrado na URL. 12 materiais ativos, todos SearXNG e 12 hosts distintos.
+- Integralidade por categoria: `enquete` 2 (false=0, true=0, unknown=2); `historias` 3 (false=2, true=0, unknown=1); `noticias` 7 (false=6, true=1, unknown=0). Total: false=8, true=1, unknown=3. Unknown preservado; não tratado como completo.
+- Frescor observável é `collected_at`, não idade editorial: materiais ativos foram coletados entre 28/09 e 01/10/2026. Esse campo não permite inferir quando a publicação ocorreu.
+- Separado do pipeline de conhecimento factual: quatro claims ativos têm quatro links de evidência, todos de `changes.source='web'`; nenhum campo relaciona essas evidências à categoria/ID de um material narrativo. Portanto, source/category cross-pipeline fica explicitamente **unknown/not-defined**, não estimado por URL ou texto.

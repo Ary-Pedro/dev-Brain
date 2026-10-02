@@ -15,7 +15,7 @@ tags: ["quality", "data", "freshness", "backlog-2026-09-29"]
 subtaskIds: ["cl-human-quality-sample-20260929", "cl-quality-thresholds-20260929", "cl-quality-dashboard-20260929"]
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T00:54:00-03:00"
+updatedAt: "2026-10-02T03:34:00-03:00"
 ---
 
 # P1/P2 — Medir qualidade, frescor e cobertura do conhecimento real
@@ -47,3 +47,12 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 - Gate reprovado para `done` por segmentação ausente: não há ligação persistida entre conhecimento revisado e categoria/origem de pesquisa. Relatório confirma a lacuna, mas não mede qualidade/frescor por esses grupos.
 - Status voltou de `in-review` para `in-progress`, conforme o fluxo. As subtarefas 04a/04b/04c ficam `done`; o próximo passo é tarefa de proveniência/relatório, sem alterar contagens artificiais nem inferir classificação.
+
+
+## Revisão arquitetural e snapshot segmentado — 2026-10-02 03:34 -03:00
+
+- Ao retomar a lacuna descrita às 00:54, auditei o fluxo e o contrato: `research_materials`/API narrativa são acervo de referência consultado pelo MegaBrain; journal + claims/evidências são outro bounded context. O contrato documenta explicitamente que texto-fonte é referencial, não entra no acervo autoral, e Collector não publica esse material no change feed/outbox (`docs/megabrain-integration.md`, seções pesquisa/resolver/fontes).
+- Corrijo a decisão anterior de exigir `document_id/revision_id → material/category`: não existe relação de domínio entre os dois tipos de material no desenho. Persistir uma FK ou aproximar por URL/texto criaria falsa proveniência, exatamente o que os critérios vedam. Relatórios preservam grãos separados e mostram ausência de associação como desconhecida.
+- Snapshot atual foi segmentado por categoria/provider/host e truncamento; factual knowledge foi reportado por source explícita do journal. Detalhes/contagens e filtros no 04c.
+- Critério de conclusão deste grupo: amostra humana válida, limiares e relatório operacional reais com frescor/completude unknown explícitos; segmentação feita somente quando há atributo nativo, sem cross-join artificial. Essa leitura respeita o desenho descrito no README e no contrato.
+- Pronto para revisão de grupo; nenhum código ou conteúdo de fonte alterado.
