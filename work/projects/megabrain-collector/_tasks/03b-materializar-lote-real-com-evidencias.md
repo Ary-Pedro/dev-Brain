@@ -5,7 +5,7 @@ parentId: "cl-knowledge-pipeline-20260929"
 id: "cl-real-knowledge-batch-20260929"
 title: "Materializar lote real autorizado com evidências"
 type: "subtask"
-status: "blocked"
+status: "in-progress"
 priority: "high"
 start: "2026-09-30"
 due: ""
@@ -15,7 +15,7 @@ tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-extractor-status-reconcile-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T22:58:00-03:00"
+updatedAt: "2026-10-02T00:10:00-03:00"
 ---
 
 # Materializar lote real autorizado com evidências
@@ -90,3 +90,12 @@ cd ~/devSpace/projeto/.worktrees/megabrain-collector
 - Sem execução nova de LLM e sem promoção artificial. As oito rejeições reais de 01/10 eram metadados/ambiguidade editorial da Wikipédia; foram encerradas como `rejected`, sem claim.
 - A rota administrativa agora permite triagem e replay humano apenas de claim elegível, mas não há fonte narrativa factual em `pending` para provar aceitação/replay real ponta a ponta.
 - 03b permanece `blocked` até lote real com claims/evidências de qualidade, escolhido entre documentos locais completos e sem aumentar cota às cegas.
+
+
+## Reabertura com fonte elegível e cota limitada — 2026-10-02 00:10 -03:00
+
+- Cloudflare foi explicitamente autorizado antes pelo proprietário. O Collector ainda não tem preset Cloudflare, mas seu adapter `custom` aceita o endpoint oficial OpenAI-compatible; não é necessário expor chave nem escrever segredo em arquivo.
+- Dry-run real sobre Postgres: 20 revisões de 20 hosts. Fonte selecionada para primeira tentativa: documento já salvo `doc:02b7a128920ee0703b5e39e30134f33a8be683516084ee3d38a12779bf081895`, revisão `rev:703d6e0e4ee4b345f38cc2874230845f5d117d4810742aac94b6de69132ed18e`, página educacional oficial da SME Goiânia sobre efeito estufa, classe de privacidade `public_reference`, 5.815 caracteres, flag histórica `text_truncated=null` (completude não comprovada). Corpo possui cabeçalho/navegação e fontes citadas (ONU/WWF); não serve como notícia atual, mas é material educacional de ciência.
+- Backup imediatamente anterior: `pre-batch.dump`, 18.186.156 bytes, SHA-256 `e605df3aae1b4d38ca555640d66793728f1a914f3127c06e1ac0ee8a79a56868`; `pg_restore --list` encontrou 199 itens. Uso do modelo limitado a **uma revisão**, modelo Cloudflare `@cf/meta/llama-3.3-70b-instruct-fp8-fast`; contador atual de tentativas LLM é 4, cap temporário será 5. Interromper após uma resposta; nada de retry/fallback pago.
+- Status retomado `blocked → todo → in-progress`. Fonte e limite definidos antes de qualquer envio.
+Execução real iniciada 2026-10-02 00:10 -03:00.
