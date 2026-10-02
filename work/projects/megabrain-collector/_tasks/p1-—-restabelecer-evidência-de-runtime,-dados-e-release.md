@@ -5,7 +5,7 @@ parentId:
 id: "cl-runtime-data-release-20260929"
 title: "P1 — Restabelecer evidência de runtime, dados e release"
 type: "task"
-status: "in-progress"
+status: "blocked"
 priority: "high"
 start: "2026-09-30"
 due: ""
@@ -15,7 +15,7 @@ tags: ["runtime", "dba", "release", "backlog-2026-09-29"]
 subtaskIds: ["cl-current-runtime-baseline-20260929", "cl-migration-backup-rollback-20260929", "cl-cross-service-readiness-20260929"]
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T01:39:18.191Z"
+updatedAt: "2026-10-02T04:03:01-03:00"
 ---
 
 # P1 — Restabelecer evidência de runtime, dados e release
@@ -36,3 +36,7 @@ Project: [[megabrain-collector|megabrain-collector]]
 - [ ] [[01a-levantar-runtime-e-banco-atuais|Levantar runtime e banco reais em modo seguro]]
 - [ ] [[01b-aplicar-migrations-e-ensaiar-rollback|Aplicar migrations aditivas e ensaiar backup/restore/rollback]]
 - [x] [[01c-readiness-e-smoke-cruzado|Validar readiness cruzada Collector ↔ MegaBrain]]
+
+## Gate P1 atualizado — 2026-10-02 04:03 -03:00
+
+- 01a/01c readiness concluídos; 01b permanece `blocked` porque o banco real não tem observações/eventos/claims multiversão suficientes para provar requisito temporal sem fabricar facts. Backup e restore físico/lógico ensaiados; release segue NO-GO. Parent bloqueado até dados reais; seguir outras tarefas independentes.

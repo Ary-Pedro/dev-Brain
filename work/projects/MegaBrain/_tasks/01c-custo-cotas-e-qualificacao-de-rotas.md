@@ -5,7 +5,7 @@ parentId: "mb-provider-catalog-20260929"
 id: "mb-provider-cost-qualification-20260929"
 title: "Exibir custo, cotas e qualificação real das rotas"
 type: "subtask"
-status: "in-progress"
+status: "blocked"
 priority: "high"
 start: "2026-09-30"
 due: ""
@@ -15,7 +15,7 @@ tags: ["provedores", "ux", "integracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-provider-inventory-20260929", "mb-provider-setup-ux-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T03:39:01-03:00"
+updatedAt: "2026-10-02T04:01:00-03:00"
 ---
 
 # Exibir custo, cotas e qualificação real das rotas
@@ -62,3 +62,17 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - O catálogo do AI Gateway não foi escrito: seu campo `pricing.amount` escalar não representa tarifa de entrada+saída ou cobrança por tile; manter `unknown` no campo impede cotação incorreta. Fonte/limites públicos ficam no painel e documentação, separados de valores declarados por operador.
 - `python3 tools/check_docs.py` e `git diff --check` passaram; Next build de produção passou. `npm run typecheck` fora do container não pôde executar porque dependências locais (`tsc`) não estão instaladas; o build Docker inclui a checagem de tipos.
 - **Permanece in-progress:** custo/saldo/limite efetivo da conta e crédito promocional continuam desconhecidos; nenhum artefato novo e custo real foram produzidos por uma operação externa. Guard de custo desconhecido continua obrigatório.
+
+
+## Operação real adicional — 2026-10-02 03:55 -03:00
+
+- O teste real usou a rota Cloudflare brain1 após consentimento por operação e cap declarado de US$ 0,05. Provider retornou JSON, mas o gate editorial rejeitou a saída por literalidade; nenhum artefato/sinopse foi salvo.
+- Tentativa registrada no banco: provedor/modelo/status conhecidos; `input_units`, `output_units` e `estimated_cost` vieram `NULL`. A resposta Cloudflare não expôs usage reconhecível; não inferimos custo. `scripts/14` e `scripts/15` antigos seguem drafts com gate falso/aprovação humana nula; não contam como qualidade aprovada.
+- Código agora preserva usage opcional top-level/`result.usage` se um provider o retornar. A execução live após deploy continuou sem usage; metadados de custo da conta e preço efetivo permanecem desconhecidos.
+
+
+## Review de aceite — 2026-10-02 04:00 -03:00
+
+- Critérios 1–2: organização por modalidade, preços públicos oficiais conhecidos e fontes no painel/inventário; cota/saldo/crédito efetivos separados como unknown; guard de custo variável e consentimento por operação estão ativos e foram exercidos conscientemente neste teste.
+- Critério 3 parcial: chamada real registrou rota/modelo/status, mas Cloudflare não devolveu usage/custo reconhecível e a resposta não criou artefato editorial porque o guard de originalidade rejeitou. Artefatos antigos 14/15 seguem reprovados, não qualificam qualidade editorial.
+- Resultado do review: não aprovado para `done`; continua faltando evidência de custo/limite efetivos e artefato de provider em fluxo completo. Status retorna `in-review → blocked`; não declarar custo zero nem sucesso editorial.

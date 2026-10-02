@@ -5,7 +5,7 @@ parentId: "cl-discovery-coverage-20260929"
 id: "cl-search-diversity-20260929"
 title: "Avaliar diversidade e eficácia das pesquisas exploratórias"
 type: "subtask"
-status: "backlog"
+status: "in-progress"
 priority: "medium"
 start: ""
 due: ""
@@ -15,7 +15,7 @@ tags: ["discovery", "sources", "governance", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-research-search-bounds-20260929", "cl-source-coverage-map-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-10-02T04:05:01-03:00"
 ---
 
 # Avaliar diversidade e eficácia das pesquisas exploratórias

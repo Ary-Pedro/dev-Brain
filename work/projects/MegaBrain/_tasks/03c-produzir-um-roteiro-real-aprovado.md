@@ -5,7 +5,7 @@ parentId: "mb-script-quality-20260929"
 id: "mb-approved-real-script-20260929"
 title: "Concluir uma história real até roteiro aprovado"
 type: "subtask"
-status: "in-progress"
+status: "blocked"
 priority: "high"
 start: ""
 due: ""
@@ -15,7 +15,7 @@ tags: ["roteiro", "qualidade", "workflow", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-gap-search-rewrite-20260929", "mb-script-quality-review-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T03:48:01-03:00"
+updatedAt: "2026-10-02T03:55:00-03:00"
 ---
 
 # Concluir uma história real até roteiro aprovado
@@ -84,3 +84,11 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Dependências `02c` e `03b` confirmadas `done`; retomei `blocked → todo → in-progress`. Um uso real autorizado da rota Cloudflare brain1, com limite declarado de US$ 0,05 e consentimento `allow_unknown_cost=true`, retornou JSON válido, mas o guard de cópia literal rejeitou a sinopse antes de salvar qualquer grupo. DB confirmou `story_groups` sem novo registro; sem fallback/retentativa implícita.
 - Corrigi o prompt de agrupamento para tornar explícito o limiar do guard (nenhuma sequência literal de 10+ palavras), sem afrouxar proteção. Também corrigi a telemetria do adapter Cloudflare para preservar `usage` quando o provider o devolver; execução real observou usage/custo `NULL`, então nenhum valor foi inventado. Commit local MegaBrain `afb8c5f`; revisão unitária 3 testes relevantes passou, Ruff/compile/diff limpos. API reiniciada e readiness real OK.
 - Próximo passo: uma única repetição explícita da mesma ação de agrupamento após correção; se falhar novamente, parar e investigar sem disparar novas chamadas.
+
+
+## Revalidação real após correção — 2026-10-02 03:55 -03:00
+
+- Uma repetição explícita, mesma rota `text-cloudflare-brain1`, `allow_unknown_cost=true`, limite US$ 0,05. Provider retornou sucesso técnico; API respondeu 409 porque a nova sinopse ainda contém sequência literal longa da fonte. Nenhum grupo foi gravado (contagem permaneceu 2). Não foi aprovado, não houve fallback nem outra repetição.
+- Telemetria live: route 2, Cloudflare Llama 3.3 70B, `generate_json/success`; tokens e custo permaneceram `NULL` mesmo após preservar usage opcional do envelope. Cloudflare não forneceu usage consumível nesta resposta; preço efetivo não pode ser inferido.
+- Prompt alinhado ao limiar de 10 palavras não foi suficiente. O texto gerado não fica persistido, então não é possível atribuir com segurança qual material causa a sobreposição; não enfraqueci gate nem alterei fonte.
+- **Status bloqueado** por qualidade repetida de saída do provider Cloudflare nesta operação; sem roteiro/sinopse aprovada. Próximo passo: auditar estratégia de síntese/originalidade por bloco e capacidade de obter outra rota real antes de novo consentimento de geração. Não disparar chamada automática.

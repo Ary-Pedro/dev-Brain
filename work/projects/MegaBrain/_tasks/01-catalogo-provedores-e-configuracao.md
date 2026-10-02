@@ -5,7 +5,7 @@ parentId: ""
 id: "mb-provider-catalog-20260929"
 title: "P1 — Catálogo e configuração clara de provedores por modalidade"
 type: "task"
-status: "in-progress"
+status: "blocked"
 priority: "high"
 start: "2026-09-29"
 due: ""
@@ -15,7 +15,7 @@ tags: ["provedores", "ux", "integracao", "backlog-2026-09-29"]
 subtaskIds: ["mb-provider-inventory-20260929", "mb-provider-setup-ux-20260929", "mb-provider-cost-qualification-20260929"]
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T19:22:00-03:00"
+updatedAt: "2026-10-02T04:02:00-03:00"
 ---
 
 # P1 — Catálogo e configuração clara de provedores por modalidade
@@ -35,3 +35,10 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - [ ] [[01a-inventariar-provedores-por-modalidade|Inventariar provedores e capacidades por modalidade]]
 - [ ] [[01b-configurar-provedor-no-painel|Simplificar configuração de provedor no painel]]
 - [ ] [[01c-custo-cotas-e-qualificacao-de-rotas|Exibir custo, cotas e qualificação real das rotas]]
+
+
+## Review do grupo 01 — 2026-10-02 04:01 -03:00
+
+- 01a e 01b continuam `done` após inventário e auditoria live do setup; 01c revisada e bloqueada pelos critérios de custo/qualificação/artefato ainda incompletos.
+- O produto está organizado por modalidade; OmniRoute segue fora do catálogo funcional; adapter OpenAI-compatible só é opção genérica realmente implementada. Preços públicos conhecidos são fonteados; preço/cota/crédito desconhecidos aparecem como desconhecidos e exigem consentimento por operação.
+- Group review reprova conclusão total porque nenhuma geração nova gerou artefato útil/custo verificável; corrigir transparência não prova qualidade. Grupo retorna `in-review → blocked`; seguir backlog não dependente.

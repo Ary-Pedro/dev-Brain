@@ -5,7 +5,7 @@ parentId: ""
 id: "cl-api-contract-integration-20260929"
 title: "P1 — Garantir contrato de API claro e confiável para MegaBrain"
 type: "task"
-status: "in-progress"
+status: "blocked"
 priority: "high"
 start: "2026-09-30"
 due: ""
@@ -15,7 +15,7 @@ tags: ["api", "integracao", "contratos", "backlog-2026-09-29"]
 subtaskIds: ["cl-api-contract-runtime-20260929", "cl-research-search-bounds-20260929", "cl-api-docs-sync-20260929", "cl-knowledge-query-contract-20260929"]
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-30T18:20:46-03:00"
+updatedAt: "2026-10-02T04:03:00-03:00"
 ---
 
 # P1 — Garantir contrato de API claro e confiável para MegaBrain
@@ -36,3 +36,8 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - [ ] [[02b-busca-combinada-e-limites-de-descoberta|Validar busca combinada local + exploratória e limites]]
 - [ ] [[02c-sincronizar-openapi-readme-postman|Sincronizar contrato, OpenAPI, README e Postman]]
 - [ ] [[02d-contrato-de-consulta-de-conhecimento|Fechar contrato de consulta com evidências, limites e lacunas]]
+
+
+## Gate do grupo — 2026-10-02 04:03 -03:00
+
+- 02a/02b/02c `done`; 02d está `blocked` pelo fato de nenhum cliente MegaBrain consumir knowledge query no fluxo factual ainda inexistente. Contrato Collector está validado; parent permanece bloqueado até modo factual/cliente, sem adaptar ficção.
