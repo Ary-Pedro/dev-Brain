@@ -5,17 +5,17 @@ parentId: "mb-live-story-flow-20260929"
 id: "mb-real-group-synopsis-20260929"
 title: "Gerar e auditar agrupamento/sinopse com rota autorizada"
 type: "subtask"
-status: "done"
+status: "in-progress"
 priority: "high"
 start: ""
 due: ""
-progress: 100
+progress: 80
 assignees: ["[[pedro cezar]]"]
 tags: ["api", "historias", "collector", "e2e", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-live-integration-smoke-20260929", "mb-provider-cost-qualification-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T23:20:00-03:00"
+updatedAt: "2026-10-02T13:34:00-03:00"
 ---
 
 # Gerar e auditar agrupamento/sinopse com rota autorizada
@@ -66,3 +66,10 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 ## Revisão do grupo — 2026-10-01 23:24 -03:00
 
 - Critérios desta subtarefa rechecados contra runtime atual, API, dados existentes, evidência de execução anterior e testes do fluxo. Sem falha impeditiva; conclusão mantida com a ressalva de que grupo definido/sinopse não equivale a roteiro nem vídeo aprovado.
+
+## Reaberta após auditoria do estado atual — 2026-10-02
+
+- A tarefa havia passado revisão em 01/10, mas a base viva foi alterada depois: o grupo 2 teve fontes desmarcadas/selecionadas novamente e agora está com `synopsis_stale=true`. A sinopse registrada não representa mais exatamente o conjunto atual de referências; não serve como saída atual para roteiro até ser regenerada e revisada.
+- Código marca corretamente sinopse obsoleta quando muda a base. Isso é comportamento seguro, não erro do endpoint. O critério de resultado atual não está satisfeito.
+- Volta para `in-progress`; próxima ação é atualizar a sinopse pelo fluxo interno e auditar referências/truncamento. Esta auditoria não disparou IA nem alterou dados de produção.
+

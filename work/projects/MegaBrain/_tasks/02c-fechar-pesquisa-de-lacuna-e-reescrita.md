@@ -5,17 +5,17 @@ parentId: "mb-live-story-flow-20260929"
 id: "mb-gap-search-rewrite-20260929"
 title: "Fechar ciclo de lacuna, candidatos e reescrita"
 type: "subtask"
-status: "done"
+status: "in-progress"
 priority: "high"
 start: ""
 due: ""
-progress: 100
+progress: 85
 assignees: ["[[pedro cezar]]"]
 tags: ["api", "historias", "collector", "e2e", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-real-group-synopsis-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-30T21:35:00-03:00"
+updatedAt: "2026-10-02T13:34:00-03:00"
 ---
 
 # Fechar ciclo de lacuna, candidatos e reescrita
@@ -48,3 +48,10 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - API real: pedido de enriquecimento 1 `completed`, 10 termos, 3 queries rastreáveis, 5 candidatos; seleção explícita de 1 e desmarcação de 2 originais. Grupo 2 manteve quatro referências selecionadas e nenhuma foi apagada do Collector.
 - Reescrita revisão 2 incorporou a lacuna, mas auditoria detectou moral copiada. Gate de 10 palavras literais foi adicionado a agrupamento/reescrita; revisão 4 passou pelo gate e foi auditada contra os quatro textos resolvidos: zero janelas exatas de dez palavras. Versão anterior preservada no histórico, pauta da revisão 4 materializada separadamente (ideia 263 supersede 262).
 - 24 testes do workflow passaram. Qualidade audiovisual e agrupamento temático são gates separados ainda abertos.
+
+## Reaberta após auditoria do estado atual — 2026-10-02
+
+- Pesquisa e reescrita foram de fato executadas antes e os registros/versionamento permanecem. Porém, depois da mudança de seleção de materiais do grupo 2, a sinopse atual ficou `synopsis_stale=true`; a última versão não reflete a base de referências escolhida hoje.
+- Logo, o fluxo funcionou historicamente, mas a entrega atual não está pronta para seguir a roteiro. Reabrir para reconciliar a nova base, gerar revisão e validar que ela integra lacuna e materiais selecionados sem cópia literal.
+- Nenhuma chamada paga ou alteração de dados foi feita nesta auditoria.
+

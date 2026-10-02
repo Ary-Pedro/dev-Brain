@@ -5,17 +5,17 @@ parentId: "cl-architecture-code-performance-20260929"
 id: "cl-refresh-makesure-20260929"
 title: "Atualizar Makesure/C4 a partir do código e do runtime atuais"
 type: "subtask"
-status: "done"
+status: "in-progress"
 priority: "medium"
 start: "2026-10-01"
 due: ""
-progress: 100
+progress: 80
 assignees: ["[[pedro cezar]]"]
 tags: ["arquitetura", "performance", "maintainability", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T18:10:00-03:00"
+updatedAt: "2026-10-02T13:34:00-03:00"
 ---
 
 # Atualizar Makesure/C4 a partir do código e do runtime atuais
@@ -48,3 +48,10 @@ Pasta: `/home/pedroczar/devSpace/projeto/makesure/raspagem` (fora de git).
 
 ## Review final — 2026-10-01 (orquestrador)
 Conferido: `_historico/2026-09-29/` (4,4 MB) preserva o estado anterior; `05-comparacao/REGENERACAO-2026-10-01.md` registra HEAD/dirty/hora/comandos/versões; fluxos 1–7 e C4 regenerados (fluxo 7 = convergência, desenho curado porque o callgraph por AST não enxerga a aresta SQL `journal.publish → knowledge_outbox`). **Ressalva honesta:** os artefatos refletem o snapshot imutável do commit `f14ee03`; o HEAD atual (`b6bfe17`) tem 1 commit a mais (aresta `journal.purge → knowledge_records.redact_document` e a rota de expurgo derivada) que ainda não está nos diagramas — regenerar antes de usar como referência de release. `04-runtime/` (OTel) segue histórico por exigir subir a stack.
+
+## Reaberta após auditoria do estado atual — 2026-10-02
+
+- O relatório documenta corretamente que os diagramas foram gerados do snapshot imutável `f14ee03`, mas já registra que o HEAD era `b6bfe17` e continha ao menos o fluxo `journal.purge → knowledge_records.redact_document` ausente dos desenhos. Portanto, os artefatos não representam nem mesmo o HEAD observado no review.
+- Estado atual do worktree do Collector diverge mais: runtime worktree `agent/backlog-loop` em `743a611`; árvore local `513030c` tem alterações não commitadas. Os diagramas não devem ser tratados como arquitetura atual até regeneração a partir de um snapshot explícito do código alvo e nova evidência de runtime.
+- Não houve alteração em código/Makesure nesta auditoria. `in-progress`, não `blocked`: faltam atualizar os artefatos e registrar proveniência correta.
+
