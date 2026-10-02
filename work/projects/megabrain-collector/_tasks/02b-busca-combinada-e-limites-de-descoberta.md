@@ -5,7 +5,7 @@ parentId: "cl-api-contract-integration-20260929"
 id: "cl-research-search-bounds-20260929"
 title: "Validar busca combinada local + exploratória e limites"
 type: "subtask"
-status: "in-progress"
+status: "done"
 priority: "high"
 start: "2026-09-30"
 due: ""
@@ -15,7 +15,7 @@ tags: ["api", "integracao", "contratos", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-api-contract-runtime-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T03:28:00-03:00"
+updatedAt: "2026-10-02T03:31:00-03:00"
 ---
 
 # Validar busca combinada local + exploratória e limites
@@ -34,8 +34,8 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 ## Critérios de aceite
 
 - [x] Pesquisa pontual: HTTPS/DNS-IP público pinado/robots/sem redirect/limites fail-closed e veto explícito `rejected`/`revoked`; domínio pendente não é aprovado. Crawl contínuo segue exigindo aprovação de domínio; categoria é filtro/editorial, não whitelist de site.
-- [ ] Candidatos são separados do material já salvo e só seleção explícita pode ser consumida como fonte pela história.
-- [ ] Retorno informa query, domínio, data e truncamento; resultados repetidos/dedupe são explicáveis.
+- [x] Candidatos são separados do material já salvo e só seleção explícita pode ser consumida como fonte pela história.
+- [x] Retorno informa query (query_ids), domínio (source_url), data (collected_at), truncamento (text_truncated); hash/revisão e vínculos por query tornam dedupe/revisões rastreáveis.
 
 
 ## Execução real — 2026-09-30
@@ -119,3 +119,20 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Compatibilidade verificada: materiais legados com relação `stored_material` mantêm `available`; external-only antigos viram `candidate`; linhas/revisões/IDs permanecem intactos; grupos existentes selecionados ainda resolvem pela API. CHECK PostgreSQL `research_materials_status_check` existe no banco live.
 - Evidência live final: Collector readiness HTTP 200, imagem `sha256:cc199b5394667ba06d459527eeb745e546cb83fa9c65892bb7711bbc92f1cca2`; 39 candidate, 12 available; catálogo contém somente os 12 disponíveis. Três referências realmente selecionadas do grupo “Sereias na Mitologia” resolveram por HTTP 200 com 0 ausentes e completude integral declarada.
 - Review aprovado; **`in-review → done`**. Resíduo conhecido: MegaBrain detém a seleção e não escreve esse estado no Collector; é fronteira intencional documentada.
+
+## Revalidação live e ciclo de status — 2026-10-02 03:30 -03:00
+
+- O artefato continha evidência final anterior (`in-review → done`) mas frontmatter continuava `todo`; corrigido pelo fluxo solicitado, sem repetir busca exploratória.
+- Collector `/health/ready` respondeu HTTP 200. Catálogo real `historias` listou quatro itens `available`; metadados apenas (sem imprimir textos-fonte).
+- Uma consulta real `stored_only`, escopo `collect`, por título de material existente retornou HTTP 201, 1 query, 1 material salvo, 0 exploratórios, `scan_truncated=false`; o item continuou `candidate` (`stored_material`, categoria `historias`, `text_truncated=false`). Isso confirma busca local não promove candidatos para catálogo automaticamente.
+- Consulta local anterior sobre sereias retornou zero candidatos, corretamente; nenhum dado ou fallback foi fabricado. A distinção local/exploratória, ciclo `combined`/`exploratory_only`, limites e resolução por IDs também permanecem cobertos por evidência real anterior datada acima.
+- Transição para `in-review` após execução e inspeção de contrato; review independente deste ciclo ainda pendente.
+
+
+## Gate de review final — 2026-10-02 03:31 -03:00
+
+- Review independente confirmou os dois critérios com código e runtime: estado `candidate` oculto do catálogo/busca local, acervo existente `available`, `/materials/resolve` recupera somente IDs enviados pelo consumidor; MegaBrain mantém a seleção explícita do usuário.
+- Contrato de explainability verificado: query IDs referem às consultas executadas; `source_url` identifica origem/host; `collected_at`, `text_truncated`, `content_hash` e `revision` são retornados. Dedupe liga o material às queries distintas; revisões mantêm histórico.
+- Evidência real atual: readiness 200; consulta `stored_only` HTTP 201 retornou 1 candidato local e nenhum resultado exploratório, sem truncamento de varredura. Busca vazia também foi preservada como resultado real, sem fallback. Nenhuma coleta web ou chamada LLM nesta revalidação.
+- QA: `pytest -q tests/test_research_materials.py tests/test_v2_contracts.py` — **61 passed**; Ruff `--select F` passou; `git diff --check` limpo. Warning conhecido: depreciação de `TestClient`/httpx.
+- Sem findings no escopo. Tarefa aprovada e transicionada `in-review → done`.
