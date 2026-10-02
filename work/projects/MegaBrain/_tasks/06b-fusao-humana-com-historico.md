@@ -5,17 +5,17 @@ parentId: "mb-reconciliation-and-legacy-20260929"
 id: "mb-human-merge-preserve-refs-20260929"
 title: "Permitir fusão/importação humana com histórico"
 type: "subtask"
-status: "backlog"
+status: "in-progress"
 priority: "medium"
 start: ""
 due: ""
-progress: 0
+progress: 10
 assignees: ["[[pedro cezar]]"]
 tags: ["acervo", "integridade", "legado", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-cross-page-discovery-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-10-02T15:51:00-03:00"
 ---
 
 # Permitir fusão/importação humana com histórico
@@ -36,3 +36,10 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - [ ] Operação exige confirmação e mostra impacto antes de salvar.
 - [ ] Histórico registra material adicionado/removido e permite corrigir operação sem apagar história fonte.
 - [ ] Uma mesma fonte usada em sucessivas lacunas não gera relação artificial 1:1 com vídeo.
+
+
+## Auditoria de implementação atual — 2026-10-02
+
+- O fluxo importa IDs por duas requisições separadas (attach e select), sem confirmação explícita do impacto; operação idempotente por PK, mas pode ficar parcialmente anexada se a seleção falhar.
+- `DELETE /materials/{id}` na verdade desmarca `selected`, não remove vínculo; não existe log histórico de anexar/desmarcar. Texto UI hoje promete “removida da base ativa”, mas não explica que volta como candidata.
+- Para cumprir histórico reversível, é necessária migration aditiva e mudança no contrato/API/UI. Não tocar material real sem migration compatível/reversível.
