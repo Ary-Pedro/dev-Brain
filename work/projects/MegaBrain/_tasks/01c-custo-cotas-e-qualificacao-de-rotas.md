@@ -9,13 +9,13 @@ status: "in-progress"
 priority: "high"
 start: "2026-09-30"
 due: ""
-progress: 80
+progress: 85
 assignees: ["[[pedro cezar]]"]
 tags: ["provedores", "ux", "integracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-provider-inventory-20260929", "mb-provider-setup-ux-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T01:03:00-03:00"
+updatedAt: "2026-10-02T01:13:00-03:00"
 ---
 
 # Exibir custo, cotas e qualificação real das rotas
@@ -57,3 +57,8 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Fontes oficiais abertas sem autenticação: Cloudflare Workers AI pricing/limits; Groq models/rate-limits; Pollinations API docs. Foram registrados no inventário (docs) em 02/10: preços públicos do Cloudflare Llama (`$0.293/M input`, `$2.253/M output`), Flux Klein 4B (`$0.000059/input tile` e `$0.000287/output tile`, 512×512), e Groq GPT-OSS-120B (`$0.15/M input`, `$0.60/M output`). Groq publica Free Plan `30 RPM`, `1K RPD`, `8K TPM`, `200K TPD`; os limites efetivos da organização são consultados na conta e continuam desconhecidos. Pollinations docs não expõem tarifa/quota utilizável no conteúdo público acessível; deixado `unknown`.
 - Preços públicos têm unidade múltipla ou variável; não podem ser reduzidos fielmente ao escalar `pricing.amount`. Saldo/crédito de teste da conta, plano, cobrança real por operação e cotas efetivas não foram exibidos por fonte pública; mantidos como `unknown`, guard de consentimento continua. Não fiz chamada de geração paga nem aleguei artefato.
 - Validação segura: a checagem HTTP foi `GET` só em documentação oficial. Não houve acesso a portal autenticado, alteração de cotas/comerciais nem chamada de geração. Critério de fonte/data avançou no inventário; ainda não satisfeito no cadastro/UI por rota nem na qualificação do saldo/geração.
+- A UI `/integracoes` agora mostra preços públicos oficiais por modelo quando correspondem exatamente à rota (Cloudflare Llama, Flux Klein e Groq OSS), links da fonte e data da consulta; Groq mostra limites publicados do Free Plan em separado. O texto distingue tarifa pública, valor cadastrado, cota/saldo/crédito da conta e deixa claro que o plano real não foi verificado. Pollinations permanece “não declarado” em vez de inventar valor.
+- Verificação real: Docker `studio-next` reconstruído com Next production build + checagem TypeScript; página `/integracoes` e proxy `/api/ai/routes` retornaram HTTP 200 e renderizaram as 7 rotas reais. Playwright na página live confirmou 5 blocos de preço público (rotas de modelos conhecidos), o limite Free Plan, cota/crédito da conta como desconhecidos e sem overflow em viewport de 390 px (`document.scrollWidth=390`). Sem chamadas de geração.
+- O catálogo do AI Gateway não foi escrito: seu campo `pricing.amount` escalar não representa tarifa de entrada+saída ou cobrança por tile; manter `unknown` no campo impede cotação incorreta. Fonte/limites públicos ficam no painel e documentação, separados de valores declarados por operador.
+- `python3 tools/check_docs.py` e `git diff --check` passaram; Next build de produção passou. `npm run typecheck` fora do container não pôde executar porque dependências locais (`tsc`) não estão instaladas; o build Docker inclui a checagem de tipos.
+- **Permanece in-progress:** custo/saldo/limite efetivo da conta e crédito promocional continuam desconhecidos; nenhum artefato novo e custo real foram produzidos por uma operação externa. Guard de custo desconhecido continua obrigatório.
