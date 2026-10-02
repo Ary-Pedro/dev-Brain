@@ -5,7 +5,7 @@ parentId: "mb-live-story-flow-20260929"
 id: "mb-live-integration-smoke-20260929"
 title: "Validar fronteira das APIs em runtime"
 type: "subtask"
-status: "in-review"
+status: "in-progress"
 priority: "high"
 start: ""
 due: ""
@@ -15,7 +15,7 @@ tags: ["api", "historias", "collector", "e2e", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T16:49:00-03:00"
+updatedAt: "2026-10-01T23:12:00-03:00"
 ---
 
 # Validar fronteira das APIs em runtime
@@ -45,3 +45,8 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Banco MegaBrain: grupos 1/2 têm 3/10 vínculos por ID; 0 scripts com `render_spec.source_snapshot`. Tabela de vínculos guarda ID opaco, query ID, seleção e origem; não possui campo de texto-fonte. Respostas com texto foram consumidas só em memória e omitidas desta evidência.
 - Cliente Collector autenticado com escopo `read`: categorias 200 (5/40 materiais), catálogo 200 com `limit=3`, `/v2/knowledge/query` 200 e lacuna explícita sem inventar resposta. Fluxo exploratório de coleta não foi exercitado neste gate de fronteira; pertence à tarefa 02b/02c.
 - Revisão de código e runtime: fronteira atende critérios desta subtarefa; aguarda revisão do grupo antes de `done`.
+
+
+## Revalidação iniciada — 2026-10-01 23:12 -03:00
+
+- Reaberta sob o fluxo Todo → In-progress para auditoria final do grupo; revalidar serviços e fronteira HTTP com runtime atual, sem consulta cruzada ao banco.
