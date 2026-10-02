@@ -5,17 +5,17 @@ parentId: "mb-reconciliation-and-legacy-20260929"
 id: "mb-cross-page-discovery-20260929"
 title: "Localizar possíveis histórias repetidas entre páginas"
 type: "subtask"
-status: "backlog"
+status: "in-progress"
 priority: "medium"
 start: ""
 due: ""
-progress: 0
+progress: 10
 assignees: ["[[pedro cezar]]"]
 tags: ["acervo", "integridade", "legado", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-10-02T15:37:00-03:00"
 ---
 
 # Localizar possíveis histórias repetidas entre páginas
@@ -36,3 +36,8 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - [ ] Todos os cursores/lotes relevantes podem ser comparados sem truncar o estado.
 - [ ] Candidato mostra razão da correspondência e mantém histórias separadas até decisão humana.
 - [ ] Testes com duas histórias parecidas e duas histórias idênticas provam que similaridade não aciona merge.
+
+
+## Implementação iniciada — 2026-10-02
+
+- Runtime real tem 2 histórias salvas, mas API/painel só listavam `limit=100` sem next page. Vou tornar a navegação completa e oferecer apenas candidatos com motivo; sem fusão automática.
