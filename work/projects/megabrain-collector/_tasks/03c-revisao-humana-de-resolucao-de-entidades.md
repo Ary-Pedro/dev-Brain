@@ -5,7 +5,7 @@ parentId: "cl-knowledge-pipeline-20260929"
 id: "cl-human-entity-review-20260929"
 title: "Fechar revisão humana de resolução de entidades"
 type: "subtask"
-status: "blocked"
+status: "in-progress"
 priority: "high"
 start: ""
 due: ""
@@ -15,7 +15,7 @@ tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-extractor-status-reconcile-20260929", "cl-real-knowledge-batch-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T23:51:00-03:00"
+updatedAt: "2026-10-02T00:10:00-03:00"
 ---
 
 # Fechar revisão humana de resolução de entidades
@@ -79,3 +79,9 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Runtime read-only ainda mostra `entity/claim/evidence=0`; os 8 itens reais de review são candidatos de página/metadados e já estão rejeitados. Não há material factual apropriado para testar aceitação real sem inventar dado.
 - Implementação do endpoint foi auditada/testada; pendem critérios reais: claim de fonte adequada aceito por humano, identidade/alias para produtores legados, tipos observation/event/assessment, e consumo da fila na UI MegaBrain.
 - **Status `blocked` por dependência de 03b (materialização real)**. Nada foi aceito ou simulado; liberar só após lote factual válido ou desmembrar formalmente escopo de suporte dos tipos.
+
+
+## Reabertura por evidência real — 2026-10-02 00:10 -03:00
+
+- 03b gerou agora seis candidatos de claim reais sobre texto `public_reference` salvo no Collector; citações estão literais e revisáveis pela API. Reabro a subtarefa para revisar claims e testar resolução explícita usando a fila real, não fixtures.
+Execução de revisão humana iniciada em 2026-10-02 00:10 -03:00.
