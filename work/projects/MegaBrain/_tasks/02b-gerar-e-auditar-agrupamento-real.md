@@ -33,9 +33,9 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 ## Critérios de aceite
 
-- [ ] Uma chamada real produz grupo e sinopse breve/longa persistidos, com referências rastreáveis a materiais salvos.
-- [ ] Pessoa consegue rejeitar/editar o grupo; material redundante ou sem texto integral aparece claramente.
-- [ ] Qualidade avaliada pela suficiência narrativa, diversidade/relevância dos blocos e independência/autoria; conexão/preflight isolado não passa.
+- [x] Uma chamada real produz grupo e sinopse breve/longa persistidos, com referências rastreáveis a materiais salvos.
+- [x] Pessoa consegue rejeitar/editar o grupo; material redundante ou sem texto integral aparece claramente.
+- [x] Qualidade avaliada pela suficiência narrativa, diversidade/relevância dos blocos e independência/autoria; conexão/preflight isolado não passa.
 
 ## Execução real — 2026-09-30 21:25
 

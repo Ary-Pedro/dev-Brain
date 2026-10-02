@@ -33,9 +33,9 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 ## Critérios de aceite
 
-- [ ] MegaBrain e Collector respondem health/readiness e a chamada cruzada passa pelo endpoint público da API, não acesso ao banco/arquivo do outro projeto.
-- [ ] São registrados status HTTP, categoria, IDs opacos, query IDs, paginação e estado de truncamento, sem copiar texto-fonte para banco MegaBrain.
-- [ ] No levantamento de 29/09 atual, serviços não estavam rodando: não marcar este item concluído por causa do relatório anterior.
+- [x] MegaBrain e Collector respondem health/readiness e a chamada cruzada passa pelo endpoint público da API, não acesso ao banco/arquivo do outro projeto.
+- [x] São registrados status HTTP, categoria, IDs opacos, query IDs, paginação e estado de truncamento, sem copiar texto-fonte para banco MegaBrain.
+- [x] A evidência antiga de 29/09 não foi tratada como prova; os serviços e a fronteira HTTP foram revalidados em 01/10, com chamadas reais documentadas abaixo.
 
 ## Validação real — 2026-10-01 16:44–16:48 -03:00
 

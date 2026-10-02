@@ -9,7 +9,7 @@ status: "done"
 priority: "high"
 start: "2026-09-29"
 due: ""
-progress: 85
+progress: 100
 assignees: ["[[pedro cezar]]"]
 tags: ["provedores", "ux", "integracao", "backlog-2026-09-29"]
 subtaskIds: []
@@ -33,9 +33,9 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 ## Critérios de aceite
 
-- [ ] Formulário mostra modalidade, modelo, endpoint/base URL quando aplicável e origem segura da credencial.
-- [ ] Ajuda distingue teste de conexão, chamada de geração e teste de qualidade; estados e erros orientam próximo passo.
-- [ ] Nenhuma chave é exibida em claro após salvar; teste não dispara conteúdo nem custo inesperado.
+- [x] Formulário mostra modalidade, modelo, endpoint/base URL quando aplicável e origem segura da credencial.
+- [x] Ajuda distingue teste de conexão, chamada de geração e teste de qualidade; estados e erros orientam próximo passo.
+- [x] Nenhuma chave é exibida em claro após salvar; teste não dispara conteúdo nem custo inesperado.
 
 ## Execução e bloqueio — 2026-09-29
 

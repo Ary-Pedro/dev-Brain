@@ -32,10 +32,10 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 ## Subtasks
 
-- [ ] [[07a-limites-custo-idempotencia-e-anti-fanout|Limitar custo, duplicação e fan-out de geração]]
-- [ ] [[07b-tratar-429-sem-fallback-ou-retry-silencioso|Tratar 429 e recovery sem fallback silencioso]]
-- [ ] [[07c-auditar-codigo-morto-e-gargalos-reais|Auditar código morto, redundâncias e gargalos com evidência]]
-- [ ] [[07d-alinhar-deploy-documentacao-e-gates|Alinhar deploy, documentação e gates de release]]
+- [x] [[07a-limites-custo-idempotencia-e-anti-fanout|Limitar custo, duplicação e fan-out de geração]]
+- [x] [[07b-tratar-429-sem-fallback-ou-retry-silencioso|Tratar 429 e recovery sem fallback silencioso]]
+- [x] [[07c-auditar-codigo-morto-e-gargalos-reais|Auditar código morto, redundâncias e gargalos com evidência]]
+- [x] [[07d-alinhar-deploy-documentacao-e-gates|Alinhar deploy, documentação e gates de release]]
 
 
 ## Review do grupo — 2026-10-02

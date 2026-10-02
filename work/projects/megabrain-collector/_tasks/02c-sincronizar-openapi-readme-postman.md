@@ -9,7 +9,7 @@ status: "done"
 priority: "high"
 start: "2026-10-01"
 due: ""
-progress: 85
+progress: 100
 assignees: ["[[pedro cezar]]"]
 tags: ["api", "integracao", "contratos", "backlog-2026-09-29"]
 subtaskIds: []

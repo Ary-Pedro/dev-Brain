@@ -5,11 +5,11 @@ parentId: "mb-video-modes-20260929"
 id: "mb-content-mode-contracts-20260929"
 title: "Modelar modos e subtópicos de projeto"
 type: "subtask"
-status: "done"
+status: "blocked"
 priority: "medium"
 start: "2026-10-02"
 due: ""
-progress: 100
+progress: 70
 assignees: ["[[pedro cezar]]"]
 tags: ["formatos", "produto", "ux", "backlog-2026-09-29"]
 subtaskIds: []
@@ -52,3 +52,11 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 3. **Migração preserva narrativa legada — atendido como plano aditivo verificável.** Sem update destrutivo, rewrite de IDs ou troca automática de gates/profile.
 
 Validação: `git diff --check`; links locais README→doc conferidos; leitura comparativa do README, `content_profiles`, migrations `projects/taxonomy_nodes` e rotas de taxonomia. Nenhuma chamada externa, geração ou mutação no banco real. API/UI runtime intencionalmente não alteradas nesta subtask de modelagem.
+
+
+## Auditoria cruzada de status e código — 2026-10-02
+
+- O contrato/modelo documental foi entregue em `docs/content-mode-contracts.md`; narrativa, notícia, vlog e coletânea estão especificados. Essa parte permanece válida.
+- A tarefa, porém, não satisfaz todos os critérios de aceite marcados no frontmatter: o runtime ainda não expõe registry de modos, `/historias` restringe o formato a `short_45s`, e taxonomia/API não permite associar modo/perfil por subtópico. O próprio review anterior registra essas limitações.
+- Evidência estática no worktree `agent/backlog-loop`: `workers/megabrain/story/group_routes.py` restringe perfil a `Literal["short_45s"]`; `groups.py` só publica esse formato; UI de `/historias` filtra perfis narrativos.
+- Reaberta como `blocked`, não `done`: a documentação/spec é conclusão parcial; implementação de schema/API/gates e fluxo UI é necessária para cumprir o aceite. Dependência real está no trabalho de `05d`; não criar UI falsa antes da API.

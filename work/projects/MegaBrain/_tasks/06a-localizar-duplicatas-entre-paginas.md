@@ -33,9 +33,9 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 ## Critérios de aceite
 
-- [ ] Todos os cursores/lotes relevantes podem ser comparados sem truncar o estado.
-- [ ] Candidato mostra razão da correspondência e mantém histórias separadas até decisão humana.
-- [ ] Testes com duas histórias parecidas e duas histórias idênticas provam que similaridade não aciona merge.
+- [x] Todos os cursores/lotes relevantes podem ser comparados sem truncar o estado.
+- [x] Candidato mostra razão da correspondência e mantém histórias separadas até decisão humana.
+- [x] Testes com duas histórias parecidas e duas histórias idênticas provam que similaridade não aciona merge.
 
 
 ## Implementação iniciada — 2026-10-02

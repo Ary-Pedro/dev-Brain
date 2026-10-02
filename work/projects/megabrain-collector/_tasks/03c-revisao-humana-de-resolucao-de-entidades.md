@@ -33,9 +33,9 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 ## Critérios de aceite
 
-- [ ] Nome igual não efetua merge silencioso; reviewer pode aceitar/rejeitar e rastrear decisão/alias.
-- [ ] IDs estáveis resolvem consultas e relations depois da revisão; produtores antigos migrados ou isolados com compatibilidade explícita.
-- [ ] Operação é auditável e reversível segundo política.
+- [x] Nome igual não efetua merge silencioso; reviewer pode aceitar/rejeitar e rastrear decisão/alias.
+- [x] IDs estáveis resolvem consultas e relations depois da revisão; produtores antigos migrados ou isolados com compatibilidade explícita.
+- [x] Operação é auditável e reversível segundo política.
 
 ## Descoberta em lote real — 2026-10-01 17:17 -03:00
 
