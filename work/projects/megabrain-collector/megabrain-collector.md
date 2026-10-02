@@ -5,13 +5,13 @@ title: "megabrain-collector"
 description: "API independente para pesquisa e coleta autorizada, armazenamento versionado com proveniência e consulta por consumidores como MegaBrain; também pretende materializar conhecimento temporal com entidades, claims, evidências, relações e freshness. Não cria roteiro nem vídeo."
 color: "#7bd1bf"
 icon: "lucide-shovel"
-taskIds: ["collector-domains-e2e-20260923", "collector-api-e2e-postman-20260923", "collector-api-use-cases-20260924", "collector-operational-validation-20260924", "collector-crawl-approval-gate-20260924", "collector-knowledge-extraction-pipeline-20260924", "collector-source-gateway-20260924", "collector-artifact-extractor-20260924", "collector-quality-framework-20260924", "collector-discovery-gap-priority-20260924", "cl-runtime-data-release-20260929", "cl-api-contract-integration-20260929", "cl-knowledge-pipeline-20260929", "cl-data-quality-20260929", "cl-discovery-coverage-20260929", "cl-idempotency-freshness-20260929", "cl-architecture-code-performance-20260929", "cl-observability-slo-20260929", "cl-security-retention-20260929", "cl-optional-projections-p9-20260929", "cl-local-dashboard-hardening-20260929"]
+taskIds: ["collector-domains-e2e-20260923", "collector-api-e2e-postman-20260923", "collector-api-use-cases-20260924", "collector-operational-validation-20260924", "collector-crawl-approval-gate-20260924", "collector-knowledge-extraction-pipeline-20260924", "collector-source-gateway-20260924", "collector-artifact-extractor-20260924", "collector-quality-framework-20260924", "collector-discovery-gap-priority-20260924", "cl-runtime-data-release-20260929", "cl-api-contract-integration-20260929", "cl-knowledge-pipeline-20260929", "cl-data-quality-20260929", "cl-discovery-coverage-20260929", "cl-idempotency-freshness-20260929", "cl-architecture-code-performance-20260929", "cl-observability-slo-20260929", "cl-security-retention-20260929", "cl-optional-projections-p9-20260929", "cl-local-dashboard-hardening-20260929", "cl-prevent-blockers-20261002"]
 parent: "[[work/projects/MegaBrain/MegaBrain]]"
 customFields: []
 teamMembers: ["[[pedro cezar]]"]
 savedViews: []
 createdAt: "2026-09-10T16:56:27.909Z"
-updatedAt: "2026-10-01T01:43:49.350Z"
+updatedAt: "2026-10-02T09:15:00-03:00"
 ---
 
 # lucide-shovel megabrain-collector
@@ -40,3 +40,4 @@ API independente para pesquisa e coleta autorizada, armazenamento versionado com
 - [ ] [[09-seguranca-retencao-e-governanca-de-dados|P1/P2 — Fechar segurança, retenção e governança do acervo]]
 - [ ] [[10-projecoes-vetoriais-grafo-cache|P9 — Prototipar projeções opcionais sem tocar a fonte da verdade]]
 - [x] [[08d-dashboard-local-seguro-e-responsivo|Endurecer UX e segurança do dashboard local]]
+- [ ] [[11-prevencao-de-impedimentos-recorrentes|P0 — Prevenção de impedimentos recorrentes]]

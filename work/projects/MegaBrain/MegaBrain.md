@@ -5,12 +5,12 @@ title: "MegaBrain"
 description: "Estúdio de criação audiovisual: organiza ideias, referências consultadas pela API do Collector, projetos/universos e formatos; conduz roteiro, revisão humana, mídia, montagem e validação de MP4. Não coleta fontes, não trata referência como cânone e não publica automaticamente."
 color: "#c78ea5"
 icon: "lucide-brain-circuit"
-taskIds: ["mb-provider-catalog-20260929", "mb-live-story-flow-20260929", "mb-script-quality-20260929", "mb-audiovisual-mp4-20260929", "mb-video-modes-20260929", "mb-reconciliation-and-legacy-20260929", "mb-reliability-quality-audit-20260929"]
+taskIds: ["mb-provider-catalog-20260929", "mb-live-story-flow-20260929", "mb-script-quality-20260929", "mb-audiovisual-mp4-20260929", "mb-video-modes-20260929", "mb-reconciliation-and-legacy-20260929", "mb-reliability-quality-audit-20260929", "mb-prevent-blockers-20261002"]
 customFields: []
 teamMembers: ["[[pedro cezar]]"]
 savedViews: []
 createdAt: "2026-09-10T16:53:23.328Z"
-updatedAt: "2026-09-29T15:38:10.628Z"
+updatedAt: "2026-10-02T09:15:00-03:00"
 ---
 
 # lucide-brain-circuit MegaBrain
@@ -25,3 +25,4 @@ Estúdio de criação audiovisual: organiza ideias, referências consultadas pel
 - [ ] [[05-modos-proprios-noticias-vlogs-coletaneas|P2 — Criar modos de vídeo próprios, sem herdar regras de ficção]]
 - [ ] [[06-reconciliacao-global-e-renders-legados|P2 — Reconciliar histórias paginadas e proteger artefatos legados]]
 - [ ] [[07-confiabilidade-custo-auditoria-e-documentacao|P1/P2 — Controlar custo, velocidade, código morto e documentação]]
+- [ ] [[11-prevencao-de-impedimentos-recorrentes|P0 — Prevenção de impedimentos recorrentes]]
