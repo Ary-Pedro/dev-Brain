@@ -5,7 +5,7 @@ parentId: "cl-architecture-code-performance-20260929"
 id: "cl-worker-performance-audit-20260929"
 title: "Medir gargalos de workers, filas e banco"
 type: "subtask"
-status: "blocked"
+status: "in-progress"
 priority: "medium"
 start: ""
 due: ""
@@ -15,7 +15,7 @@ tags: ["arquitetura", "performance", "maintainability", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-current-runtime-baseline-20260929", "cl-refresh-makesure-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T13:25:00-03:00"
+updatedAt: "2026-10-02T07:10:30-03:00"
 ---
 
 # Medir gargalos de workers, filas e banco
@@ -53,3 +53,8 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Medição funcional real adicional: 30 chamadas read-only `/health/ready` p50 14,26 ms / p95 22,18 ms; `/v2/admin/crawl-queue` p50 20,41 ms / p95 30,36 ms. API respondeu 200. Fila: queued=0, running=0, completed=3.095, failed=0, expired=0, eligible=0.
 - Faltou instrumentação de espera/idade de lease, métricas segregadas por worker e série p50/p95 persistente. Snapshot CPU/memória é agregado do container; não satisfaz “por worker/rota”. Nenhum backlog real foi observado para medir tempos de lease/erro. Não inventar observability que o runtime não expõe nem registrar task como concluída.
 - A otimização `2a967fd` foi revisada; teste completo passou. Código está entregue, mas gate de métricas detalhadas segue bloqueado até a tarefa 08 de observabilidade instrumentar esses sinais. Sem escrita/seed e sem query/índice alterado.
+
+
+## Retomada após fechar diagnóstico operacional — 2026-10-02
+
+- A task 08 de observabilidade foi concluída; reabri esta tarefa para verificar se a nova rota read-only cobre as métricas que faltavam (p95, leases, erros e CPU/memória por worker). Vou usar somente leituras do runtime, sem benchmark sintético ou escrita.
