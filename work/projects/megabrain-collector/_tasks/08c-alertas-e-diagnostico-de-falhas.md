@@ -5,17 +5,17 @@ parentId: "cl-observability-slo-20260929"
 id: "cl-operational-diagnostics-20260929"
 title: "Fechar alertas e diagnóstico operacional acionável"
 type: "subtask"
-status: "in-progress"
+status: "in-review"
 priority: "medium"
 start: ""
 due: ""
-progress: 20
+progress: 90
 assignees: ["[[pedro cezar]]"]
 tags: ["observability", "slo", "operations", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-slo-definition-20260929", "cl-minimal-telemetry-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T14:26:00-03:00"
+updatedAt: "2026-10-02T15:10:00-03:00"
 ---
 
 # Fechar alertas e diagnóstico operacional acionável
@@ -36,3 +36,9 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - [ ] Alerta aponta ação diagnóstica, serviço/rota e severidade.
 - [ ] Saúde/readiness não chama serviço saudável quando schema ou integração crítica está indisponível.
 - [ ] Relatórios são read-only e não disparam coleta/retry por si mesmos.
+
+## Implementação em revisão — 2026-10-02
+
+- Diagnóstico administrativo read-only agrega schema, filas, códigos de falha sanitizados, 429/cooldown conhecido; não chama origens, migra nem reprocessa.
+- Readiness falha fechada quando storage/schema crítico não está disponível. Painel apresenta alertas acessíveis sem inserir texto remoto no DOM.
+- Testes: 507 passed, 30 skipped; Ruff nos arquivos alterados passou. Docker real ainda está sendo atualizado e precisa de smoke antes de concluir.
