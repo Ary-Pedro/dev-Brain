@@ -9,7 +9,7 @@ status: "in-progress"
 priority: "high"
 start: ""
 due: ""
-progress: 70
+progress: 80
 assignees: ["[[pedro cezar]]"]
 tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
@@ -85,3 +85,11 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 - 03b gerou agora seis candidatos de claim reais sobre texto `public_reference` salvo no Collector; citações estão literais e revisáveis pela API. Reabro a subtarefa para revisar claims e testar resolução explícita usando a fila real, não fixtures.
 Execução de revisão humana iniciada em 2026-10-02 00:10 -03:00.
+
+## Prova live de resolução e reutilização — 2026-10-02 00:29 -03:00
+
+- Ajuste local identificado durante a revisão: API não retornava IDs das entidades resolvidas, impedindo consumidor de reutilizar com segurança identidade recém-criada. `knowledge_reviews.review` agora inclui `subject_entity_id` e `object_entity_id`; teste da aceitação verifica ambos. Imagem Collector reconstruída/reiniciada; `/health/ready` = 200; OpenAPI expõe 48 rotas.
+- Testes focados `test_knowledge_extraction.py -k 'admin_accept_replays_claim or admin_rejection_review'`: **2 passed**. Ruff `--select F` e `git diff --check` passaram.
+- Prova com dados reais: primeira aceitação criou `Internet das Coisas (IoT)` e retornou IDs; segunda usou `subject_entity_id` da resposta anterior. HTTP 200 em ambos e mesmo ID do sujeito. Três candidatos restantes foram rejeitados com razão explícita, sem gerar fatos.
+- Consulta real retornou dois registros suportados, `as_of` e duas citações ligadas a documento/revisão. Consulta dos objetos isoladamente retornou lacuna segura. Nenhuma revisão por escrita direta no banco.
+- **Ainda em progresso:** aliases/identificadores de produtores legados, fluxo próprio de `observation`/`event`/`assessment` e consumo da fila na UI MegaBrain continuam abertos. Não concluir subtarefa inteira.

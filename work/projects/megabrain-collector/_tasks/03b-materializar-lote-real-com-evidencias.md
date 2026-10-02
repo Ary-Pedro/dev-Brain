@@ -9,7 +9,7 @@ status: "in-progress"
 priority: "high"
 start: "2026-09-30"
 due: ""
-progress: 60
+progress: 75
 assignees: ["[[pedro cezar]]"]
 tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
@@ -99,3 +99,11 @@ cd ~/devSpace/projeto/.worktrees/megabrain-collector
 - Backup imediatamente anterior: `pre-batch.dump`, 18.186.156 bytes, SHA-256 `e605df3aae1b4d38ca555640d66793728f1a914f3127c06e1ac0ee8a79a56868`; `pg_restore --list` encontrou 199 itens. Uso do modelo limitado a **uma revisão**, modelo Cloudflare `@cf/meta/llama-3.3-70b-instruct-fp8-fast`; contador atual de tentativas LLM é 4, cap temporário será 5. Interromper após uma resposta; nada de retry/fallback pago.
 - Status retomado `blocked → todo → in-progress`. Fonte e limite definidos antes de qualquer envio.
 Execução real iniciada 2026-10-02 00:10 -03:00.
+
+## Execução real e consulta ponta a ponta — 2026-10-02 00:29 -03:00
+
+- Após duas chamadas autorizadas do Cloudflare (lote real, sem seed/mock), a fila de revisão continha cinco propostas da página pública da Prefeitura de São Paulo sobre IoT, além das seis propostas anteriores da referência educacional pública sobre efeito estufa. Datas de publicação das páginas não estavam identificadas; limite registrado, sem apresentá-las como notícias recentes.
+- Revisão humana pela API Collector: duas afirmações literais sobre definição/escopo conceitual de IoT foram aceitas; ambas usam a mesma entidade explícita `Internet das Coisas (IoT)`. Três candidatos foram rejeitados com justificativas auditáveis: previsão futura, afirmação de produto potencialmente desatualizada e citação que não corresponde literalmente ao texto salvo.
+- Consulta live `POST /v2/knowledge/query` para `Internet das Coisas (IoT)`: HTTP 200, `as_of` preenchido, dois registros suportados e duas citações apontando ao mesmo `document_id`/`revision_id` persistidos. Consultas pelos objetos isoladamente retornaram lacuna; nenhuma resposta foi inventada.
+- Resultado: primeira prova end-to-end real concluída (fonte salva → extração LLM autorizada → revisão humana → claim/evidência → consulta/citações). Backups pré-lote registrados acima; nenhuma alteração direta de banco para revisão.
+- A tarefa permanece `in-progress`: critérios amplos ainda pedem suporte/validação para demais tipos de conhecimento, idempotência/versionamento completo e amostra de qualidade/diversidade maior. Duas páginas não representam o acervo; nem a completude nem atualidade desses textos foi comprovada.
