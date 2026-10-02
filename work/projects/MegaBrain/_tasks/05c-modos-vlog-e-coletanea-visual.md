@@ -5,9 +5,9 @@ parentId: "mb-video-modes-20260929"
 id: "mb-vlog-collection-modes-20260929"
 title: "Projetar modos de vlog e coletânea visual"
 type: "subtask"
-status: "backlog"
+status: "in-progress"
 priority: "medium"
-start: ""
+start: "2026-10-02"
 due: ""
 progress: 0
 assignees: ["[[pedro cezar]]"]
@@ -15,7 +15,7 @@ tags: ["formatos", "produto", "ux", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-content-mode-contracts-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-10-02T06:55:01-03:00"
 ---
 
 # Projetar modos de vlog e coletânea visual
