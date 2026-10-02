@@ -5,7 +5,7 @@ parentId: "cl-api-contract-integration-20260929"
 id: "cl-research-search-bounds-20260929"
 title: "Validar busca combinada local + exploratória e limites"
 type: "subtask"
-status: "blocked"
+status: "todo"
 priority: "high"
 start: "2026-09-30"
 due: ""
@@ -15,7 +15,7 @@ tags: ["api", "integracao", "contratos", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-api-contract-runtime-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T23:35:00-03:00"
+updatedAt: "2026-10-02T01:25:00-03:00"
 ---
 
 # Validar busca combinada local + exploratória e limites
@@ -92,3 +92,10 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Porém a implementação Collector também persiste resultados exploratórios em `research_materials` e o catálogo geral lista essa mesma tabela; não existe estado durável `candidate`/`promoted` nem endpoint de promoção/seleção. Assim, o resultado candidato fica visível como material salvo fora da história antes da escolha, contrariando o primeiro critério. Isso é limitação de arquitetura real, não apenas teste pendente.
 - O esquema mantém `retrieval_source`, query IDs, datas e truncamento nas associações; a resposta de candidatos retorna domínio por URL, IDs de consulta, fonte de recuperação, hash/revisão/data/truncamento. A distinção está parcialmente presente, mas o ciclo de vida não está fechado.
 - **Status `blocked`:** precisa mudança coordenada de modelo/contrato Collector + integração MegaBrain para separar persistência de candidato e promoção explícita (compatibilidade com catálogo legado e IDs já salvos). Fazer mudança superficial no catálogo sem endpoint/estado canônico pode quebrar IDs e histórias existentes. Próxima tarefa independente pode seguir; parent 02 permanece aberto. Nenhum dado real alterado nesta auditoria.
+
+
+## Retomada de implementação — 2026-10-02 01:25 -03:00
+
+- Transição `blocked → todo → in-progress`: a distinção candidatos/materiais pode ser implementada no Collector com estado persistido, sem exigir nova decisão editorial.
+- Evidência de risco: a busca exploratória insere hoje em `research_materials` antes da escolha, e catálogo/categorias/busca local leem a mesma tabela. `resolve_materials` é invocado pelo MegaBrain depois da seleção explícita e pode funcionar como gate de promoção.
+- Implementação nesta retomada: status `candidate` versus `available`, ocultação dos candidatos em listagens e busca local, promoção transacional apenas na resolução explícita; compatibilidade para acervo legado e testes de query repetida/revisão devem ser auditados antes do release.
