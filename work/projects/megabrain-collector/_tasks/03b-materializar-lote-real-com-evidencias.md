@@ -5,7 +5,7 @@ parentId: "cl-knowledge-pipeline-20260929"
 id: "cl-real-knowledge-batch-20260929"
 title: "Materializar lote real autorizado com evidências"
 type: "subtask"
-status: "todo"
+status: "in-review"
 priority: "high"
 start: "2026-09-30"
 due: ""
@@ -15,7 +15,7 @@ tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-extractor-status-reconcile-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T02:35:00-03:00"
+updatedAt: "2026-10-02T02:42:00-03:00"
 ---
 
 # Materializar lote real autorizado com evidências
@@ -107,3 +107,11 @@ Execução real iniciada 2026-10-02 00:10 -03:00.
 - Consulta live `POST /v2/knowledge/query` para `Internet das Coisas (IoT)`: HTTP 200, `as_of` preenchido, dois registros suportados e duas citações apontando ao mesmo `document_id`/`revision_id` persistidos. Consultas pelos objetos isoladamente retornaram lacuna; nenhuma resposta foi inventada.
 - Resultado: primeira prova end-to-end real concluída (fonte salva → extração LLM autorizada → revisão humana → claim/evidência → consulta/citações). Backups pré-lote registrados acima; nenhuma alteração direta de banco para revisão.
 - A tarefa permanece `in-progress`: critérios amplos ainda pedem suporte/validação para demais tipos de conhecimento, idempotência/versionamento completo e amostra de qualidade/diversidade maior. Duas páginas não representam o acervo; nem a completude nem atualidade desses textos foi comprovada.
+
+
+## Schema hardening e revisão — 2026-10-02 02:42 -03:00
+
+- Encontrei uma lacuna concreta na validação da saída do extrator: campos desconhecidos eram aceitos, `negation` podia chegar como string e tipo/tamanho de quote/localizador/contexto não tinham limites. Implementei allowlist por tipo, validação de tipos JSON, limites de payload/campo/quote/localizador e teto de 50 candidatos por revisão. Candidato malformado agora falha com código auditável em vez de virar claim ambígua ou explodir num write downstream.
+- Testes focados de extração: **37 passed**; suíte completa: **492 passed, 28 skipped**, aviso já conhecido de `StarletteDeprecationWarning`; Ruff F nos arquivos modificados e `git diff --check` limpos. Build/recreate real do Collector; `/health/ready=ready`, container healthy. Commits locais `a9c0e6d` (recovery anterior) e `315d0b5` (schema).
+- Auditoria de dados atuais: 6 runs LLM persistidos, não aumentei cota nem reenviei fonte. A API live não tem `COLLECTOR_LLM_ENABLED=1`; DB real continua sem Observation/Event/Assessment (0) e sem claim com duas revisões. Não usar seed/mock para cumprir critério factual.
+- Gate: **não aprovada para done**. Restam prova real de materialização para tipos temporais/assessment, consulta com fonte/revisão e idempotência/versionamento em dados reais. Status de revisão retorna a `blocked` até lote autorizado com fonte que sustente esses tipos e runtime configurado; dependência deve avançar via 03c/revisão de claims existentes sem chamadas externas adicionais.
