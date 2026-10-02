@@ -9,13 +9,13 @@ status: "in-progress"
 priority: "high"
 start: "2026-09-30"
 due: ""
-progress: 70
+progress: 80
 assignees: ["[[pedro cezar]]"]
 tags: ["provedores", "ux", "integracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-provider-inventory-20260929", "mb-provider-setup-ux-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T22:25:00-03:00"
+updatedAt: "2026-10-02T01:03:00-03:00"
 ---
 
 # Exibir custo, cotas e qualificação real das rotas
@@ -50,3 +50,10 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Suíte MegaBrain: 796 passed/54 skipped; Ruff e build Next de produção passaram. API e Studio reconstruídos no Docker: `/health` 200, `/integracoes` 200, rota real MegaBrain→Collector `/v2/research/categories` 200. HTTP real `GET /ai/routes` 200 expôs os 3 campos; `PATCH /ai/routes/{id}/commercial` com fonte HTTP insegura retornou 422 sem alteração. Sete rotas reais continuam com preço/crédito `unknown`; não inventamos preços nem crédito.
 - **Ainda aberto:** consultar fonte comercial oficial de cada rota/modelo e qualificar cota/saldo da conta real; executar geração com consentimento e registrar custo/artefato por operação. Não marcar `done` nem presumir “grátis”.
 - Entrega Git: commits locais em `agent/backlog-loop`; `git push` foi rejeitado pela política de execução (`approval required by policy`, `AskForApproval=Never`). Não pedir nova permissão nem alegar push remoto.
+
+## Rechecagem oficial dos modelos ativos — 2026-10-02 01:03 -03:00
+
+- Runtime live consultado com escopo admin sem imprimir credencial: 7 rotas permanecem com `pricing`, `quota` e `trial_credit` todos `unknown`: Cloudflare Llama 3.3 70B (2 texto), Cloudflare Flux.2 Klein 4B (2 imagem), Groq GPT-OSS 120B (1 texto), Pollinations zimage (1 imagem), Pollinations wan-fast (1 vídeo). Enabled/configurada não quer dizer custo/conta qualificado.
+- Fontes oficiais abertas sem autenticação: Cloudflare Workers AI pricing/limits; Groq models/rate-limits; Pollinations API docs. Foram registrados no inventário (docs) em 02/10: preços públicos do Cloudflare Llama (`$0.293/M input`, `$2.253/M output`), Flux Klein 4B (`$0.000059/input tile` e `$0.000287/output tile`, 512×512), e Groq GPT-OSS-120B (`$0.15/M input`, `$0.60/M output`). Groq publica Free Plan `30 RPM`, `1K RPD`, `8K TPM`, `200K TPD`; os limites efetivos da organização são consultados na conta e continuam desconhecidos. Pollinations docs não expõem tarifa/quota utilizável no conteúdo público acessível; deixado `unknown`.
+- Preços públicos têm unidade múltipla ou variável; não podem ser reduzidos fielmente ao escalar `pricing.amount`. Saldo/crédito de teste da conta, plano, cobrança real por operação e cotas efetivas não foram exibidos por fonte pública; mantidos como `unknown`, guard de consentimento continua. Não fiz chamada de geração paga nem aleguei artefato.
+- Validação segura: a checagem HTTP foi `GET` só em documentação oficial. Não houve acesso a portal autenticado, alteração de cotas/comerciais nem chamada de geração. Critério de fonte/data avançou no inventário; ainda não satisfeito no cadastro/UI por rota nem na qualificação do saldo/geração.
