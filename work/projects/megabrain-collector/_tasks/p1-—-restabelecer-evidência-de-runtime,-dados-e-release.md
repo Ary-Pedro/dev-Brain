@@ -9,7 +9,7 @@ status: "blocked"
 priority: "high"
 start: "2026-09-30"
 due: ""
-progress: 10
+progress: 65
 assignees: ["[[pedro cezar]]"]
 tags: ["runtime", "dba", "release", "backlog-2026-09-29"]
 subtaskIds: ["cl-current-runtime-baseline-20260929", "cl-migration-backup-rollback-20260929", "cl-cross-service-readiness-20260929"]
@@ -33,10 +33,17 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 Project: [[megabrain-collector|megabrain-collector]]
 
 ## Subtasks
-- [ ] [[01a-levantar-runtime-e-banco-atuais|Levantar runtime e banco reais em modo seguro]]
+- [x] [[01a-levantar-runtime-e-banco-atuais|Levantar runtime e banco reais em modo seguro]]
 - [ ] [[01b-aplicar-migrations-e-ensaiar-rollback|Aplicar migrations aditivas e ensaiar backup/restore/rollback]]
 - [x] [[01c-readiness-e-smoke-cruzado|Validar readiness cruzada Collector ↔ MegaBrain]]
 
 ## Gate P1 atualizado — 2026-10-02 04:03 -03:00
 
 - 01a/01c readiness concluídos; 01b permanece `blocked` porque o banco real não tem observações/eventos/claims multiversão suficientes para provar requisito temporal sem fabricar facts. Backup e restore físico/lógico ensaiados; release segue NO-GO. Parent bloqueado até dados reais; seguir outras tarefas independentes.
+
+
+## Auditoria cruzada de bloqueio — 2026-10-02
+
+- A justificativa inicial (API/UI indisponíveis) ficou obsoleta. Runtime real agora respondeu: MegaBrain `/health` 200, Collector `/health/ready` 200, Studio `/historias` 200; containers API/Studio/Collector/PostgreSQL ativos. Não manter ausência de runtime como blocker.
+- `01a` e `01c` estão concluídas; checklist do pai agora reflete isso. `01b` continua `blocked` pelo impeditivo atual: não há evidência factual temporal suficiente (Observation/Event/Assessment e versões comparáveis) para validar o requisito sem inventar dados.
+- Parent permanece `blocked` por dados/release, não por serviço parado. Nenhuma escrita, migração ou geração foi realizada nesta auditoria.
