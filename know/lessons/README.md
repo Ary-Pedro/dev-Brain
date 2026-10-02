@@ -92,3 +92,4 @@ Ver [[routing]] · [[_strategy]] · daily em `daily/`.
 | [[outbox-ack-tardio-preservar-resultado]] | outbox, ack, corrida, erro-terminal, idempotencia, lease |
 
 - [[criterio-aceite-nao-e-estrategia-implementacao]] — aceite, escopo, restrição gratuita, planejamento, evidências
+| [[evidencia-antes-da-identidade-em-extracao-llm]] | llm, evidence, entity-resolution, quote, transaction, html-boilerplate |
