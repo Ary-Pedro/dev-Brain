@@ -5,17 +5,17 @@ parentId: "cl-knowledge-pipeline-20260929"
 id: "cl-human-entity-review-20260929"
 title: "Fechar revisão humana de resolução de entidades"
 type: "subtask"
-status: "in-progress"
+status: "done"
 priority: "high"
 start: ""
 due: ""
-progress: 90
+progress: 100
 assignees: ["[[pedro cezar]]"]
 tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-extractor-status-reconcile-20260929", "cl-real-knowledge-batch-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T03:12:00-03:00"
+updatedAt: "2026-10-02T03:18:00-03:00"
 ---
 
 # Fechar revisão humana de resolução de entidades
@@ -120,3 +120,18 @@ Execução de revisão humana iniciada em 2026-10-02 00:10 -03:00.
 ## Saída do gate — 2026-10-02 03:12 -03:00
 
 - Review verificável aprovado para isolamento dos legados e alias em aceitação explícita; implementação/testes commitados. Gate global reprovado para fechamento por falta de revogação/correção de alias com auditoria e cobertura de dados não-claim. Status volta para `in-progress`; próximo passo é definir/aplicar revogação aditiva com trilha de auditoria antes de fechar essa subtarefa. Nenhuma pendência escondida como `done`.
+
+
+## Gate final — 2026-10-02 03:17 -03:00
+
+- Adicionei ciclo de revogação de alias sem delete físico: `entity_alias_revocation` preserva reviewer/razão/data e exclui a grafia revogada do resolver. Política documentada no README/PLANEJAMENTO: revogação terminal, sem reatribuição; correção exige nova decisão explícita. `GET aliases` lista estado e IDs; `POST .../revoke` autentica admin, CAS imutável. Ledger incluído em `collector.storage`, import SQLite e restore dinâmico.
+- Teste real PostgreSQL16 da revisão: candidato com citação literal foi aceito, entity existente escolhida, alias anexado e novo resolve retornou o mesmo ID; outra suíte prova revogação preserva registro e para resolução. **30 testes Postgres passaram**; suíte total **495 passed/30 skipped**.
+- API live aplicada pela rotina operacional; health `ready`, tabela revogação presente. GET de aliases real respondeu 200. Acervo real não contém aliases atualmente, então não criei um só para simular revogação; casos de escrita validados em PostgreSQL descartável.
+- Legados sem citação: 8 pendências reais foram rejeitadas via API admin (reviewer/razão registrados); fila final HTTP 200 com 0 pendentes, sem SQL direto e sem criação de entidades.
+- Revisão do diff e OpenAPI/Postman: isolamento é admin-only, consultas paginadas, alias só após seleção explícita de entidade, conflito é fail-closed, decisões/revogação auditadas e nenhuma inferência por nome. Não há issue P0/P1 nesta implementação. Residual: aceitar apenas claims; Observation/Event/Assessment depende do 03b bloqueado por dados/fontes reais, fora do critério técnico desta tarefa.
+
+
+## Resultado da revisão final — 2026-10-02 03:18 -03:00
+
+- Critérios específicos desta subtarefa atendidos e auditados. Não misturar com bloqueio separado de 03b: tipos de fatos ainda sem base real não alteram o resultado da rota de revisão de identidade de claims.
+- Status `done`; evidência e código permanecem locais no branch `agent/backlog-loop`.

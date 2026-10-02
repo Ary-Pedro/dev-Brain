@@ -121,3 +121,10 @@ Execução real iniciada 2026-10-02 00:10 -03:00.
 
 - A parte de contrato técnico avançou; a suíte final do momento ainda será repetida após endpoints/admin. Bloqueio não é teste: API de runtime está com LLM desabilitado e as 6 tentativas previamente registradas não justificam outra chamada sem revisar a fonte/cota. Há 2 claims reais citados via IoT, mas Observation/Event/Assessment permanecem 0 no banco atual; sem fonte que sustente esses tipos não vou fabricar conteúdo nem promover fatos.
 - Retomar com material salvo completo, elegível, que literalmente sustente medidas/eventos/avaliações, e um teto de chamada/provider previamente configurado. Dependência impede concluir o lote 03b e segue bloqueada; outra tarefa do backlog continua em paralelo.
+
+
+## Estado após validação atual — 2026-10-02 03:17 -03:00
+
+- Contrato de saída agora falha fechado para campo extra, tipo errado, evidência/localizador/contexto acima do limite e acima de 50 candidatos. Build implantado no Collector real; suíte 495 pass/30 skip e 30/30 PostgreSQL16.
+- Execução factual continua sem Observation/Event/Assessment; LLM está desativado no runtime e o histórico registra seis execuções LLM. Não disparei novas chamadas, não há prova para gerar esses tipos sem selecionar material salvo apropriado e configurar quota.
+- Status permanece `blocked`; falta o lote factual vivo requerido, não código de teste.
