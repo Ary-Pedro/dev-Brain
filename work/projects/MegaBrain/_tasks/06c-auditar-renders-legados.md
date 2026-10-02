@@ -5,17 +5,17 @@ parentId: "mb-reconciliation-and-legacy-20260929"
 id: "mb-legacy-render-audit-20260929"
 title: "Auditar renders legados antes de validação ou publicação"
 type: "subtask"
-status: "backlog"
+status: "in-progress"
 priority: "medium"
 start: ""
 due: ""
-progress: 0
+progress: 10
 assignees: ["[[pedro cezar]]"]
 tags: ["acervo", "integridade", "legado", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-10-02T06:45:30-03:00"
 ---
 
 # Auditar renders legados antes de validação ou publicação
@@ -36,3 +36,8 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - [ ] Cada artefato auditado tem ffprobe, inspeção de quadros e revisão de áudio/conteúdo.
 - [ ] Artefatos com crédito/fonte incorporados, sem proveniência ou sem revisão ficam claramente pendentes/arquivados.
 - [ ] Nada é apagado/publicado automaticamente; registrar decisão de manter, corrigir ou retirar.
+
+
+## Execução iniciada — 2026-10-02
+
+- Vou identificar os renders persistidos no banco/volumes reais, inventariar origem e estado, então inspecionar arquivo com `ffprobe`, quadros e áudio. Sem publicar ou apagar artefato.
