@@ -5,7 +5,7 @@ parentId: "cl-knowledge-pipeline-20260929"
 id: "cl-human-entity-review-20260929"
 title: "Fechar revisão humana de resolução de entidades"
 type: "subtask"
-status: "in-progress"
+status: "blocked"
 priority: "high"
 start: ""
 due: ""
@@ -15,7 +15,7 @@ tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-extractor-status-reconcile-20260929", "cl-real-knowledge-batch-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T23:30:00-03:00"
+updatedAt: "2026-10-02T00:05:00-03:00"
 ---
 
 # Fechar revisão humana de resolução de entidades
@@ -72,3 +72,10 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Auditoria do escopo implementado: auth admin está aplicada; decisão duplicada retorna conflito; revisão exige quote validada e decision/reviewer/reason; registros reais estão auditáveis. Não encontrei regressão dentro deste caminho.
 - **Gate da tarefa reprovado para conclusão:** critérios continuam incompletos (aliases/identidade após revisão para produtores legados; semântica para observation/event/assessment; integração de fila na UI MegaBrain). O endpoint é operacional, mas as 8 propostas reais eram metadados e foram corretamente rejeitadas; não há claim factual real para provar fluxo positivo em runtime.
 - Status retornou para `in-progress` como o fluxo exige; não promover a `done` apenas por testes de fixture. Próxima evidência necessária: material factual apropriado e vínculo de producers/UI, ou desmembrar esses critérios se não pertencerem à entrega.
+
+
+## Fechamento provisório de execução — 2026-10-02 00:05 -03:00
+
+- Runtime read-only ainda mostra `entity/claim/evidence=0`; os 8 itens reais de review são candidatos de página/metadados e já estão rejeitados. Não há material factual apropriado para testar aceitação real sem inventar dado.
+- Implementação do endpoint foi auditada/testada; pendem critérios reais: claim de fonte adequada aceito por humano, identidade/alias para produtores legados, tipos observation/event/assessment, e consumo da fila na UI MegaBrain.
+- **Status `blocked` por dependência de 03b (materialização real)**. Nada foi aceito ou simulado; liberar só após lote factual válido ou desmembrar formalmente escopo de suporte dos tipos.
