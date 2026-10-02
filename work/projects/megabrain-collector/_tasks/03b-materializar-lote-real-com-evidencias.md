@@ -15,7 +15,7 @@ tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-extractor-status-reconcile-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T17:17:00-03:00"
+updatedAt: "2026-10-01T22:14:00-03:00"
 ---
 
 # Materializar lote real autorizado com evidências
@@ -76,3 +76,9 @@ cd ~/devSpace/projeto/.worktrees/megabrain-collector
 - Uma execução adicional autorizada, com teto global aumentado apenas de 3 para 4, reprocessou revisão pública já salva da Wikipédia sobre o Pastor Mentiroso. `llm:groq` v3 **completed** com JSON parseado, 8 candidatos e 8 rejeições `unresolved_entity`; `persisted=0`. Portanto correção JSON funciona no provedor real, mas contrato de identidade impede afirmar conhecimento sem revisão.
 - Oito propostas auditáveis foram criadas: 3 vezes “O Pastor Mentiroso e o Lobo” (`work`), 2 “Esta página” (`webpage`) e 3 genéricas isoladas (`artwork`, `content`, `source`). Nenhum merge automático ou claim. Conteúdo não serve como prova factual conhecida; não promover.
 - Inspeção da fila de fontes: documentos BBC recentes no journal têm só 81–279 caracteres (snippets RSS), embora títulos pareçam artigos completos; não usar essa fila para provar extração de texto integral. Materiais de pesquisa separados podem ter artigo completo, mas não entram automaticamente no outbox de conhecimento. Próximo passo: rota de revisão/replay de candidatos com identidade estável (03c) e lote de documentos de conteúdo completo, não snippets.
+
+## Extração HTML real e gate de identidade — 2026-10-01 22:14 -03:00
+
+- `88e1184`: parser HTML agora seleciona contêiner de corpo de artigo (`article`/JSON-LD/contêiner de conteúdo) antes de `<main>` amplo. Busca **real** via `POST /v2/research/search` retornou 201 e salvou 3 materiais de 3 domínios. Página pública da fábula caiu de 4.476 caracteres de revisão antiga com navegação/rodapé para 2.054 caracteres de corpo; texto novo ficou em `research_materials`, não foi falsamente anunciado como claim no journal.
+- `cc79dbd`: candidato sem identidade só vira proposta após quote literal na revisão; proposta e rejeição usam mesma transação, evitando lock SQLite e proposta órfã. Suíte Collector: 488 passed/27 skipped; Docker atualizado; `/health/ready` 200.
+- **Continua bloqueada** a materialização: 8 propostas antigas carecem de revisão individual; não há decisão/replay auditável por rejeição. Não aprovar metadados de página como fatos narrativos. Dados de pesquisa e outbox de conhecimento ainda não compartilham ponte automática.
