@@ -9,13 +9,13 @@ status: "in-progress"
 priority: "high"
 start: ""
 due: ""
-progress: 20
+progress: 60
 assignees: ["[[pedro cezar]]"]
 tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-extractor-status-reconcile-20260929", "cl-real-knowledge-batch-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T22:14:00-03:00"
+updatedAt: "2026-10-01T22:58:00-03:00"
 ---
 
 # Fechar revisão humana de resolução de entidades
@@ -46,3 +46,14 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Auditoria dos 8 candidatos reais: rejeições guardam `run_id`/`revision_id`/JSON; `entity_resolution_candidate` guarda documento/nome, mas **não referencia a rejeição**. `confirm()` cria/vincula entidade sem reprocessar claim. `find_claim()` depende de stable key; replay ingênuo criaria homônimo/duplicata. Não expor confirmação HTTP antes de corrigir isso.
 - Implementar revisão por `knowledge_extraction_rejection.id`: lista admin paginada com run, documento/revisão, citação e contexto; decisão CAS pending→accepted(existing `entity_id` ou nova entidade distinta)/rejected, reviewer/justificativa obrigatórios, 409 concorrente. Revalidar quote literal e política da revisão salva. Replay **sem nova LLM**, por `entity_id` aprovado, mesma transação para decisão/evidence/record e idempotência única por rejeição. Objeto também ambíguo permanece pendente. Revogação preserva auditoria.
 - `cc79dbd` adiantou dois gates: valida citação antes da proposta; proposta/rejeição atômicas. Ainda falta o vínculo, decisão/replay e rota. Status `in-progress`: gates iniciais implementados; decisão/replay ainda abertos, 03b segue `blocked`.
+
+
+## Implementação e validação — 2026-10-01 22:58 -03:00
+
+- Implementadas rotas admin paginadas `GET /v2/admin/knowledge/rejections` e `POST /v2/admin/knowledge/rejections/{id}/review`; escopo `admin`, decisões imutáveis e idempotência por rejeição.
+- Rejeitar fecha candidato sem gerar fato. Aceitar suporta somente claim com identidade de sujeito não resolvida; exige decisão humana explícita para sujeitos/objetos, revisa citação literal e retenção, e persiste entidade, `knowledge_evidence`, claim, vínculo e auditoria na mesma transação. Não gera alias e não aceita observation/event/assessment.
+- Vínculo rejeição↔proposta agora é por ID, produção PostgreSQL migrada; decisão tem constraint accepted/rejected. Adicionados testes de autorização, quote/contexto, rejeição, aceitação e replay idempotente.
+- Prova live em 01/10: imagem atualizada, schema migrado com backup anterior já validado; `/health/ready` 200, fila pending 0, rejected 8. Os oito registros reais de página/metadados foram rejeitados, sem claims. Nenhum candidato factual válido aceito em produção.
+- Verificação: suíte atual em execução após ajustes de catálogo Postman/docs e conciliação dos pins `idna`/`starlette`; testes focados já passaram (64).
+- **Aberto:** aceitar claim de fonte narrativa real apropriada sem inferir além da citação; identidade/aliases em claims não ambíguos e produtores legados; expandir revisão para observation/event/assessment com semântica própria; UI MegaBrain ainda não consome fila. Não marcar o lote 03b como materializado.
+- Status fica `in-progress`; progresso estimado 60%.

@@ -15,7 +15,7 @@ tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-extractor-status-reconcile-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T22:14:00-03:00"
+updatedAt: "2026-10-01T22:58:00-03:00"
 ---
 
 # Materializar lote real autorizado com evidências
@@ -83,3 +83,10 @@ cd ~/devSpace/projeto/.worktrees/megabrain-collector
 - `cc79dbd`: candidato sem identidade só vira proposta após quote literal na revisão; proposta e rejeição usam mesma transação, evitando lock SQLite e proposta órfã. Suíte Collector: 488 passed/27 skipped; Docker atualizado; `/health/ready` 200.
 - **Continua bloqueada** a materialização: 8 propostas antigas carecem de revisão individual; não há decisão/replay auditável por rejeição. Não aprovar metadados de página como fatos narrativos. Dados de pesquisa e outbox de conhecimento ainda não compartilham ponte automática.
 - Entrega Git: commits locais em `agent/backlog-loop`; `git push` foi rejeitado pela política de execução (`approval required by policy`, `AskForApproval=Never`). Não pedir nova permissão nem alegar push remoto.
+
+
+## Retomada — 2026-10-01 22:58 -03:00
+
+- Sem execução nova de LLM e sem promoção artificial. As oito rejeições reais de 01/10 eram metadados/ambiguidade editorial da Wikipédia; foram encerradas como `rejected`, sem claim.
+- A rota administrativa agora permite triagem e replay humano apenas de claim elegível, mas não há fonte narrativa factual em `pending` para provar aceitação/replay real ponta a ponta.
+- 03b permanece `blocked` até lote real com claims/evidências de qualidade, escolhido entre documentos locais completos e sem aumentar cota às cegas.
