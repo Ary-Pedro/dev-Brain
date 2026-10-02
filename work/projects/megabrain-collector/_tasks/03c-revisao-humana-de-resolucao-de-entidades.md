@@ -15,7 +15,7 @@ tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-extractor-status-reconcile-20260929", "cl-real-knowledge-batch-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T00:10:00-03:00"
+updatedAt: "2026-10-02T03:05:00-03:00"
 ---
 
 # Fechar revisão humana de resolução de entidades
@@ -99,3 +99,11 @@ Execução de revisão humana iniciada em 2026-10-02 00:10 -03:00.
 
 - Revisão funcional/code: contrato devolve apenas IDs já resolvidos pela decisão; IDs foram consumidos numa segunda revisão live para reutilizar a entidade; testes cobrem IDs presentes; transação e imutabilidade da revisão existentes permanecem intactas. Sem finding no diff implementado.
 - Resultado: **não promover a `done`**. Escopo da tarefa segue in-progress por aliases/produtores legados, demais tipos de fato e UI MegaBrain. A prova valida fluxo de claim, não todo o requisito. Reabrir o gate quando esses itens forem tratados ou desmembrados formalmente.
+
+
+## Retomada do gate de compatibilidade legada — 2026-10-02 03:05 -03:00
+
+- Iniciada depois de ciclo explícito `in-progress → todo → in-progress`. Inspeção read-only do PostgreSQL real revelou 8 propostas `pending` sem `rejection_id`, não rastreáveis à citação da revisão moderna. Outras 4 estavam confirmadas/aceitas e 6 rejeitadas; não alterar esses registros.
+- Implementei API admin paginada para listar os legados isolados e endpoint CAS de rejeição auditável, sem aceitar ou materializar entidade/fato sem citação. Adicionei à coleção Postman e contrato OpenAPI.
+- Verificação funcional real: Collector readiness `ready`; GET de fila via API admin → HTTP 200, 8 itens; usei POST admin para rejeitar os 8 com justificativa explícita de ausência de citação/revisão rastreável; GET posterior → HTTP 200, 0 pendentes. Banco agora registra esses oito como rejeitados com reviewer/razão, sem criação de entidade; não fiz SQL direto para decisão.
+- Revisão por entidade existente agora insere alias de nome-fonte na mesma transação da aceitação, somente após escolha explícita do reviewer e respeitando conflito global de alias. Teste comprova reutilização subsequente pelo alias e resolução para o mesmo ID.

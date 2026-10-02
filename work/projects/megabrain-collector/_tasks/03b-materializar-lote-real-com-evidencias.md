@@ -5,7 +5,7 @@ parentId: "cl-knowledge-pipeline-20260929"
 id: "cl-real-knowledge-batch-20260929"
 title: "Materializar lote real autorizado com evidências"
 type: "subtask"
-status: "in-review"
+status: "blocked"
 priority: "high"
 start: "2026-09-30"
 due: ""
@@ -15,7 +15,7 @@ tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-extractor-status-reconcile-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T02:42:00-03:00"
+updatedAt: "2026-10-02T03:05:00-03:00"
 ---
 
 # Materializar lote real autorizado com evidências
@@ -115,3 +115,9 @@ Execução real iniciada 2026-10-02 00:10 -03:00.
 - Testes focados de extração: **37 passed**; suíte completa: **492 passed, 28 skipped**, aviso já conhecido de `StarletteDeprecationWarning`; Ruff F nos arquivos modificados e `git diff --check` limpos. Build/recreate real do Collector; `/health/ready=ready`, container healthy. Commits locais `a9c0e6d` (recovery anterior) e `315d0b5` (schema).
 - Auditoria de dados atuais: 6 runs LLM persistidos, não aumentei cota nem reenviei fonte. A API live não tem `COLLECTOR_LLM_ENABLED=1`; DB real continua sem Observation/Event/Assessment (0) e sem claim com duas revisões. Não usar seed/mock para cumprir critério factual.
 - Gate: **não aprovada para done**. Restam prova real de materialização para tipos temporais/assessment, consulta com fonte/revisão e idempotência/versionamento em dados reais. Status de revisão retorna a `blocked` até lote autorizado com fonte que sustente esses tipos e runtime configurado; dependência deve avançar via 03c/revisão de claims existentes sem chamadas externas adicionais.
+
+
+## Gate após auditoria — 2026-10-02 03:05 -03:00
+
+- A parte de contrato técnico avançou; a suíte final do momento ainda será repetida após endpoints/admin. Bloqueio não é teste: API de runtime está com LLM desabilitado e as 6 tentativas previamente registradas não justificam outra chamada sem revisar a fonte/cota. Há 2 claims reais citados via IoT, mas Observation/Event/Assessment permanecem 0 no banco atual; sem fonte que sustente esses tipos não vou fabricar conteúdo nem promover fatos.
+- Retomar com material salvo completo, elegível, que literalmente sustente medidas/eventos/avaliações, e um teto de chamada/provider previamente configurado. Dependência impede concluir o lote 03b e segue bloqueada; outra tarefa do backlog continua em paralelo.
