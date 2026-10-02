@@ -5,17 +5,17 @@ parentId: "cl-api-contract-integration-20260929"
 id: "cl-knowledge-query-contract-20260929"
 title: "Fechar contrato de consulta com evidências, limites e lacunas"
 type: "subtask"
-status: "blocked"
+status: "in-progress"
 priority: "high"
 start: "2026-10-01"
 due: ""
-progress: 55
+progress: 75
 assignees: ["[[pedro cezar]]"]
 tags: ["api", "knowledge", "provenance", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-api-contract-runtime-20260929", "cl-real-knowledge-batch-20260929"]
 createdAt: "2026-09-29T13:47:00-03:00"
-updatedAt: "2026-10-01T12:30:00-03:00"
+updatedAt: "2026-10-02T00:34:00-03:00"
 ---
 
 # Fechar contrato de consulta de conhecimento
@@ -31,7 +31,7 @@ Consolidar o contrato estável de `POST /v2/knowledge/query`: plano determiníst
 
 - [x] Resposta distingue answer, registros, citações com source/document/revision/locator, limitations, `as_of`, gaps e erros parciais.
 - [x] Cobertura/freshness são explícitas; ausência de evidência resulta em gap/“não sei”, sem conclusão inferida.
-- [ ] Consulta conhecida e lacuna são validadas usando material real auditado; fixtures servem apenas para regressão.
+- [x] Consulta conhecida e lacuna são validadas usando material real auditado; fixtures servem apenas para regressão.
 - [ ] Cliente MegaBrain consome leitura com scope correto, paginação e contrato documentado/OpenAPI/Postman alinhados.
 
 
@@ -52,3 +52,10 @@ Consolidar o contrato estável de `POST /v2/knowledge/query`: plano determiníst
 
 ## Auditoria do orquestrador — 2026-10-01
 Contrato verificado (477 passed; diff de `knowledge_query.py` lido: `answer` nulo sem citação ativa, `record_without_citation`, `partial_errors` para falha de `source`). **Critério 4 não satisfazível hoje:** o cliente MegaBrain (`radar/collector.py`) não possui nenhuma função que chame `POST /v2/knowledge/query` ou `/v2/knowledge/search`; “cliente consome leitura com scope correto e paginação” exige implementar esse consumidor em outra frente (MegaBrain) ou rebaixar o critério. **Critério 3** continua dependendo do lote real de 03b. Permanece `blocked`; contrato do lado Collector está pronto e mesclado em `agent/backlog-loop`.
+
+## Retomada após lote real — 2026-10-02 00:34 -03:00
+
+- Transição aplicada `blocked → todo → in-progress`: dependência de lote real 03b avançou e pode ser revalidada com dados de produção salvos.
+- Consulta live com credencial `read` (não admin), para `Internet das Coisas (IoT)`: HTTP 200, `as_of` presente, `coverage.records=2`, `cited_records=2`, `citations=2`, `documents=1`, sem gaps; freshness informou `claims_only`, `max_age_days=30` e `refresh_pending=false`. Duas citações apontaram ao documento e revisão reais materializados pela decisão humana.
+- Consulta live de termo inexistente: HTTP 200, `answer=null`, zero records/citações, gap `entity_or_evidence_missing`, cobertura zero e `as_of` presente. Contrato fail-closed com material real validado; primeiro critério operacional completo.
+- Critério de cliente MegaBrain ainda aberto: código `/historias` não chama `/v2/knowledge/query`; consome endpoints de pesquisa/blocos. Pesquisa narrativa não deve receber claims estruturados como resposta ficcional sem desenho factual específico. Não alterar agora fluxo narrativo fechado; decidir extensão junto do modo factual de notícias (MegaBrain 05b/05d) e só então definir auth/read, contrato de paginação e UI. Task permanece `in-progress`, não `done`.
