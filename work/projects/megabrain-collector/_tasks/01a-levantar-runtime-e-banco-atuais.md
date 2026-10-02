@@ -5,17 +5,17 @@ parentId: "cl-runtime-data-release-20260929"
 id: "cl-current-runtime-baseline-20260929"
 title: "Levantar runtime e banco reais em modo seguro"
 type: "subtask"
-status: "in-review"
+status: "done"
 priority: "high"
 start: "2026-09-30"
 due: ""
-progress: 1000
+progress: 100
 assignees: ["[[pedro cezar]]"]
 tags: ["runtime", "dba", "release", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T16:49:00-03:00"
+updatedAt: "2026-10-01T23:31:10-03:00"
 ---
 
 # Levantar runtime e banco reais em modo seguro
@@ -54,3 +54,11 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Collector da branch `agent/backlog-loop` (`b0e6ee3`) reconstruído e ativo, `/health/ready` 200; OpenAPI 46 paths. PostgreSQL atual com 41 tabelas públicas, `knowledge-integrity-v1` aplicado, `claim_evidence.evidence_id` e `knowledge_evidence.revision_id` NOT NULL.
 - API autenticada: 5 categorias, 40 materiais de pesquisa (documentacao 2, enquete 8, historias 16, noticias 7, novela_tropos 7); catálogo paginado 200. `/v2/knowledge/query` sobre sereias retornou `answer=null`, 0 citações, lacuna `entity_or_evidence_missing`; logo material de pesquisa não implica conhecimento factual materializado.
 - Backup real `/home/pedroczar/.codex/tmp/megabrain-reconcile-20261001/collector.pgcustom`, SHA-256 `d9ddcf9efbb4b54326848fd8254ef638e9896817c620b2e1f6ac24e6bd4ddd`, restaurado em banco isolado (41 tabelas) e banco temporário removido. Não há evidência de texto/chave no Vault. Baseline revisado; aguarda revisão do grupo.
+
+
+## Revisão final da subtarefa — 2026-10-01 23:31 -03:00
+
+- Revalidação em Docker atual (Collector commit `43eff64`): `/health` 200, `/health/ready` 200, `/openapi.json` 200 com 48 paths; PostgreSQL ativo com 42 tabelas públicas.
+- Consulta agregada somente-leitura: `research_materials=51`, `research_query_runs=31`, `research_query_items=68`, `knowledge_extraction_run=3154`, `knowledge_outbox=3150`; `entity/claim/claim_evidence/knowledge_evidence=0`. Sem conteúdo-fonte nem segredo lido/imprimido.
+- Audit trail/logs prévios e critérios de baseline permanecem consistentes; corrigido erro de metadado `progress: 1000` para 100. Não houve alteração de banco.
+- **Resultado:** aprovada e `done` como baseline independente. O grupo P1 de runtime/dados/release permanece aberto/bloqueado por 01b; este `done` não declara recovery/release aprovado.
