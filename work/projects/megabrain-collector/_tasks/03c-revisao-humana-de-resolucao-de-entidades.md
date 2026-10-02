@@ -5,17 +5,17 @@ parentId: "cl-knowledge-pipeline-20260929"
 id: "cl-human-entity-review-20260929"
 title: "Fechar revisão humana de resolução de entidades"
 type: "subtask"
-status: "in-review"
+status: "in-progress"
 priority: "high"
 start: ""
 due: ""
-progress: 60
+progress: 70
 assignees: ["[[pedro cezar]]"]
 tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-extractor-status-reconcile-20260929", "cl-real-knowledge-batch-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T23:28:35-03:00"
+updatedAt: "2026-10-01T23:30:00-03:00"
 ---
 
 # Fechar revisão humana de resolução de entidades
@@ -63,3 +63,12 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 ## Entrada em revisão — 2026-10-01 23:28 -03:00
 
 - Implementação commitada localmente em `43eff64`; API real exposta no Docker atual. Revisão deve validar authorization/scopes, quote source, integridade transacional/idempotência e semântica de limites. Aprovação final depende também de cobertura dos critérios remanescentes (produtores legados, demais tipos de fato e UI do MegaBrain).
+
+
+## Revisão de código e runtime — 2026-10-01 23:30 -03:00
+
+- Testes focados: `tests/test_knowledge_extraction.py -k 'admin_rejection_review or admin_accept_replays_claim' tests/test_v2_contracts.py`: **2 passed**, warning de depreciação do `TestClient/httpx`.
+- API Docker atual consultada com credencial admin apenas dentro do container: `GET /v2/admin/knowledge/rejections?limit=10` → 200, 0 pendentes; `status=all` → 200, 8 itens, todos rejeitados, 8 revisões ainda disponíveis. Nenhuma alteração de fatos foi feita.
+- Auditoria do escopo implementado: auth admin está aplicada; decisão duplicada retorna conflito; revisão exige quote validada e decision/reviewer/reason; registros reais estão auditáveis. Não encontrei regressão dentro deste caminho.
+- **Gate da tarefa reprovado para conclusão:** critérios continuam incompletos (aliases/identidade após revisão para produtores legados; semântica para observation/event/assessment; integração de fila na UI MegaBrain). O endpoint é operacional, mas as 8 propostas reais eram metadados e foram corretamente rejeitadas; não há claim factual real para provar fluxo positivo em runtime.
+- Status retornou para `in-progress` como o fluxo exige; não promover a `done` apenas por testes de fixture. Próxima evidência necessária: material factual apropriado e vínculo de producers/UI, ou desmembrar esses critérios se não pertencerem à entrega.
