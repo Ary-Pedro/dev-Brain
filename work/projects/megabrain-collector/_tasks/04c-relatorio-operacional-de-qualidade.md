@@ -5,17 +5,17 @@ parentId: "cl-data-quality-20260929"
 id: "cl-quality-dashboard-20260929"
 title: "Produzir relatório operacional de qualidade do acervo"
 type: "subtask"
-status: "backlog"
+status: "in-progress"
 priority: "medium"
 start: ""
 due: ""
-progress: 0
+progress: 40
 assignees: ["[[pedro cezar]]"]
 tags: ["quality", "data", "freshness", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-quality-thresholds-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-10-02T00:55:00-03:00"
 ---
 
 # Produzir relatório operacional de qualidade do acervo

@@ -5,17 +5,17 @@ parentId: "cl-data-quality-20260929"
 id: "cl-quality-thresholds-20260929"
 title: "Definir limiares de qualidade e cobertura"
 type: "subtask"
-status: "in-review"
+status: "done"
 priority: "medium"
 start: ""
 due: ""
-progress: 90
+progress: 100
 assignees: ["[[pedro cezar]]"]
 tags: ["quality", "data", "freshness", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-human-quality-sample-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T00:47:00-03:00"
+updatedAt: "2026-10-02T00:51:00-03:00"
 ---
 
 # Definir limiares de qualidade e cobertura
@@ -59,3 +59,4 @@ O reporte 04a mede apenas `4/4` accepted retrievable por query dos sujeitos can�
 - Critérios conferidos: cada limiar apresenta unidade/grão, fonte de dado, janela ou evento de avaliação, responsável e ação diante de falha; query tem envelope `as_of` e gap confirmados em dados reais; threshold ruim pausa expansão, sem médias que escondam origem ruim.
 - A matriz separa meta da funcionalidade entregue: regras de query/freshness que ainda não têm implementação não foram alegadas como gates ativos. Frescor de notícias ficou como decisão de formato futuro, não herdado por fatos evergreen.
 - Sem findings neste artefato de definição. Implementar/reportar automaticamente estes thresholds permanece fora deste escopo e segue no pai 04c/observabilidade.
+- Review aprovado: **done**. Decisão é uma política provisória e explicitamente baseada em amostra pequena; expansão só pode ocorrer após amostra independente conforme o n e gates definidos. Nenhum runtime alterado.
