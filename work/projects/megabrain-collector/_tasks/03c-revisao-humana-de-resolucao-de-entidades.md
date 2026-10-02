@@ -5,7 +5,7 @@ parentId: "cl-knowledge-pipeline-20260929"
 id: "cl-human-entity-review-20260929"
 title: "Fechar revisão humana de resolução de entidades"
 type: "subtask"
-status: "in-progress"
+status: "in-review"
 priority: "high"
 start: ""
 due: ""
@@ -15,7 +15,7 @@ tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-extractor-status-reconcile-20260929", "cl-real-knowledge-batch-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T22:58:00-03:00"
+updatedAt: "2026-10-01T23:28:35-03:00"
 ---
 
 # Fechar revisão humana de resolução de entidades
@@ -58,3 +58,8 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - **Aberto:** aceitar claim de fonte narrativa real apropriada sem inferir além da citação; identidade/aliases em claims não ambíguos e produtores legados; expandir revisão para observation/event/assessment com semântica própria; UI MegaBrain ainda não consome fila. Não marcar o lote 03b como materializado.
 - Commit local `43eff64` (`feat: add audited admin review for knowledge claims`), branch `agent/backlog-loop`. Push bloqueado pelo guard de execução (`approval required by policy`, `AskForApproval=Never`); sem alegar sincronização remota.
 - Status fica `in-progress`; progresso estimado 60%.
+
+
+## Entrada em revisão — 2026-10-01 23:28 -03:00
+
+- Implementação commitada localmente em `43eff64`; API real exposta no Docker atual. Revisão deve validar authorization/scopes, quote source, integridade transacional/idempotência e semântica de limites. Aprovação final depende também de cobertura dos critérios remanescentes (produtores legados, demais tipos de fato e UI do MegaBrain).
