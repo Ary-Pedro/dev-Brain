@@ -5,17 +5,17 @@ parentId: "cl-architecture-code-performance-20260929"
 id: "cl-worker-performance-audit-20260929"
 title: "Medir gargalos de workers, filas e banco"
 type: "subtask"
-status: "in-progress"
+status: "blocked"
 priority: "medium"
 start: ""
 due: ""
-progress: 75
+progress: 85
 assignees: ["[[pedro cezar]]"]
 tags: ["arquitetura", "performance", "maintainability", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-current-runtime-baseline-20260929", "cl-refresh-makesure-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T07:10:30-03:00"
+updatedAt: "2026-10-02T07:13:00-03:00"
 ---
 
 # Medir gargalos de workers, filas e banco
@@ -58,3 +58,10 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 ## Retomada após fechar diagnóstico operacional — 2026-10-02
 
 - A task 08 de observabilidade foi concluída; reabri esta tarefa para verificar se a nova rota read-only cobre as métricas que faltavam (p95, leases, erros e CPU/memória por worker). Vou usar somente leituras do runtime, sem benchmark sintético ou escrita.
+
+
+## Rechecagem após observabilidade 08 — 2026-10-02 07:13 -03:00
+
+- Snapshot real autenticado `GET /v2/admin/operational-diagnostics`: schema ready, read-only, zero network probes; fila crawl `queued=0/running=0/eligible=0/failed=0/expired=0`, outbox `pending=0/running=0/failed=0`. A rota não expõe `workers` nem `latency_p95`.
+- `docker stats` é só agregado dos containers: Collector API 7,30% CPU/62,64 MiB; PostgreSQL 23,41%/165,7 MiB neste instante. Não é atribuição por worker/rota nem latência persistente.
+- Resultado continua **blocked**: requisitos de latência p50/p95/lease por worker e telemetria por worker não existem no contrato. Não acrescentei métrica sintética nem infraestrutura sem dados que justifiquem. Sem fila ativa, não há latência real de lease para medir.
