@@ -5,7 +5,7 @@ parentId: "cl-runtime-data-release-20260929"
 id: "cl-migration-backup-rollback-20260929"
 title: "Aplicar migrations aditivas e ensaiar backup/restore/rollback"
 type: "subtask"
-status: "in-review"
+status: "blocked"
 priority: "high"
 start: "2026-09-30"
 due: ""
@@ -15,7 +15,7 @@ tags: ["runtime", "dba", "release", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-current-runtime-baseline-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T02:23:00-03:00"
+updatedAt: "2026-10-02T02:33:00-03:00"
 ---
 
 # Aplicar migrations aditivas e ensaiar backup/restore/rollback
@@ -89,3 +89,11 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Confirmei a época e contagens da autoridade intactas após o ensaio; descartei o banco e dump temporários do container. Reiniciei API; `/health/ready` retornou `ready`. Backup local continua disponível para recuperação.
 - Regressão: `.venv/bin/pytest -q` → **491 passed, 27 skipped**; Ruff F nos cinco arquivos alterados e `git diff --check` passaram. Aviso existente: `StarletteDeprecationWarning` de TestClient/httpx. O Ruff global acusa três F401 preexistentes fora deste diff (`collector/feeds.py`, `tests/test_collector.py`, `tests/test_quality.py`).
 - A inspeção factual do banco live ainda encontra 0 Observation/Event/Assessment; há 4 vínculos de evidência, porém nenhuma claim tem duas revisões evidenciais temporais. Os campos aditivos/migration permanecem; não fabriquei fatos para satisfazer critério. Esse critério de evidência temporal continua sem prova e impede fechar P1/release.
+
+
+## Review independente e gate — 2026-10-02 02:33 -03:00
+
+- Revisão do diff: identificadores SQL dinâmicos são derivados de `information_schema` e compostos com `psycopg.sql.Identifier`; manifesto falha fechado quando tabelas, colunas/tipos/nullability ou constraints diferem; cópia executa em ordem de FKs e transação única. Redação participa da transação do recovery e testes cobrem tombstone/redação, schema drift, cliente concorrente, rollback e filas.
+- PostgreSQL 16 descartável: `tests/test_postgres.py` → **28 passed**, incluindo novo caso em que somente uma constraint diverge; teste rejeitou schema e preservou target. Foi identificado e corrigido erro de adaptação após incluir constraints no manifesto.
+- Dump real restaurado e `reconcile()` executado novamente com build final; 42 tabelas copiadas, receipt `reconciled_not_started`, fontes desabilitadas, API reiniciada e readiness `ready`; target temporário removido.
+- Resultado: recuperação/back-up aprovado nesta revisão técnica, mas **task não vai para done** enquanto critério de evidência factual temporal não tiver prova real. Banco live possui 0 observations, 0 events e 0 assessments; 4 vínculos de evidência e zero claims sustentadas por duas revisões distintas. Não inventar dado para fechar gate. Status `blocked`; desbloqueia com lote factual real auditável e prova de duas revisões preservadas (subtask `cl-real-knowledge-batch-20260929`). Release permanece NO-GO até evidência + aprovação do proprietário.
