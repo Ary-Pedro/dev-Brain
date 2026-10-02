@@ -5,17 +5,17 @@ parentId: "cl-data-quality-20260929"
 id: "cl-human-quality-sample-20260929"
 title: "Amostrar e rotular conhecimento real"
 type: "subtask"
-status: "blocked"
+status: "in-progress"
 priority: "high"
 start: ""
 due: ""
-progress: 10
+progress: 70
 assignees: ["[[pedro cezar]]"]
 tags: ["quality", "data", "freshness", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-real-knowledge-batch-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T23:49:00-03:00"
+updatedAt: "2026-10-02T00:38:00-03:00"
 ---
 
 # Amostrar e rotular conhecimento real
@@ -43,3 +43,12 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Seguindo Todo → In-progress, consultei agregados somente-leitura da base atual do Collector: `entity=0`, `claim=0`, `claim_evidence=0`, `knowledge_evidence=0`; `knowledge_outbox=3150` e `knowledge_extraction_run=3154` não provam materialização factual. Amostragem sem fatos.
 - Sem claims/evidências reais, não existe amostra humana válida; usar fixtures/contagem de candidatos violaria critério explícito.
 - **Status blocked** com dependência em `cl-real-knowledge-batch-20260929`; sem seed/mock/falsa conclusão. Reabrir após persistir fato real rastreável, por revisão humana apropriada.
+
+## Reabertura com lote revisado real — 2026-10-02 00:38 -03:00
+
+- Transição aplicada `blocked → todo → in-progress` após a tarefa 03b materializar quatro claims com evidência real. Unidade amostral: 19 propostas de LLM revisadas humanamente, provenientes de três páginas já salvas (SME Goiânia sobre efeito estufa, Cate/Prefeitura de São Paulo sobre IoT e uma página Wikipédia da fábula do pastor já no acervo). Critério: incluir todas as propostas reais disponíveis desse lote, não amostrar fixtures nem resultados gerados para teste. Avaliador: Codex em revisão autorizada; não houve segundo avaliador independente.
+- Resultado da revisão: 4/19 aceitos como claims limitados e 15/19 rejeitados. Rendimento aceito 21,1% não equivale à precisão geral nem à cobertura/recall; universo pequeno e selecionado por disponibilidade. Os 4 aceitos têm citação literal conferida, sem duplicata textual exata, e foram revisados com a fonte/contexto salvo. Dois claims de IoT reutilizam a mesma entidade estável; sem mesclagem automática por semelhança lexical.
+- Métricas observadas neste lote: evidência literalmente coincidente em 18/19 propostas (94,7%); uma proposta de Smart TV falhou literalidade e foi rejeitada. Claims aceitos: 4/4 literais e considerados semanticamente sustentados dentro do escopo da frase, revisão de um avaliador. Há 0 divergências **observadas** (não significa concordância interavaliador; n=1). Duplicata exata aceita: 0/4. Revisão editorial descartou metadados de Wikipédia, previsões, alegação de produto potencialmente desatualizada e frase com problema de literalidade.
+- Consulta de conhecimento, credencial `read`, provou recuperação dos quatro IDs aceitos em consultas pelos sujeitos canônicos, com citações source/document/revision; consulta de termo inexistente retornou `answer=null` e gap. Não inferir recall a partir disso.
+- Limites ainda abertos: a data de publicação dos dois textos educacionais não foi identificada; `text_truncated`/completude dos textos históricos não foi persistida de forma confiável no registro desta amostra. A página Wikipédia produz apenas propostas editoriais/metadados, rejeitadas como fatos. Amostra não é representativa do Collector nem apta para estimar qualidade global.
+- **Status in-progress:** existe primeira amostra real auditada, mas falta repetição com protocolo/segundo avaliador e metadados confiáveis de truncamento/frescor. Não marcar `done` nem promover 21,1% a acurácia.
