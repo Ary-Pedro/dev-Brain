@@ -5,17 +5,17 @@ parentId: "cl-runtime-data-release-20260929"
 id: "cl-migration-backup-rollback-20260929"
 title: "Aplicar migrations aditivas e ensaiar backup/restore/rollback"
 type: "subtask"
-status: "in-progress"
+status: "in-review"
 priority: "high"
 start: "2026-09-30"
 due: ""
-progress: 85
+progress: 95
 assignees: ["[[pedro cezar]]"]
 tags: ["runtime", "dba", "release", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-current-runtime-baseline-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T01:48:00-03:00"
+updatedAt: "2026-10-02T02:23:00-03:00"
 ---
 
 # Aplicar migrations aditivas e ensaiar backup/restore/rollback
@@ -80,3 +80,12 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Transição `blocked → todo → in-progress` (concluída): runtime real continua ativo; foi identificado que o gate falha antes da lógica funcional porque `recovery.py` compara as 40 tabelas atuais com o manifesto SQLite legado (`TABLES`) e depois apaga entidades antes dos filhos FK.
 - Schema PostgreSQL atual inclui claims/evidências, observations, events, assessments, identidades, research materials/query links, filas, catálogo e migrações, além do journal. A compatibilidade não pode ser corrigida só ampliando uma allowlist rasa: há 18 FKs em relações de conhecimento/pesquisa e expurgo de derivados precisa ser transacional.
 - Recorte de implementação: manifesto de tabelas/colunas validado entre autoridade e restore; ordenação FK para cópia/substituição de tabelas de estado corrente; journal de restore preservado, tombstones atuais re-aplicados, texto derivado revogado/expirado redigido no mesmo target; filas ativas neutralizadas e rollback transacional. O banco live permanece fora desta execução; ensaios serão em PostgreSQL descartável a partir de dump real validado.
+
+
+## Ensaio com backup PostgreSQL real — 2026-10-02 02:22 -03:00
+
+- Criei e validei um dump físico do banco de runtime; SHA-256 `ee0c1e10df32d84f8204608a286799da389b271bf2490a5cb1d97585d45ae565`, `pg_restore --list` válido. Restaurei em `collector_restore_20261002` isolado (42 tabelas), sem escrever na autoridade de produção.
+- Executei a reconciliação offline com a imagem construída do worktree e dois DSNs distintos. Resultado `reconciled_not_started`; nova época UUID; 0 tombstones para reaplicar, 0 revisões de autoridade ausentes, filas ativas zeradas, fontes explícitas desabilitadas; 50.025 candidatos/4.246 itens de crawl foram copiados. Não houve aprovação de produção.
+- Confirmei a época e contagens da autoridade intactas após o ensaio; descartei o banco e dump temporários do container. Reiniciei API; `/health/ready` retornou `ready`. Backup local continua disponível para recuperação.
+- Regressão: `.venv/bin/pytest -q` → **491 passed, 27 skipped**; Ruff F nos cinco arquivos alterados e `git diff --check` passaram. Aviso existente: `StarletteDeprecationWarning` de TestClient/httpx. O Ruff global acusa três F401 preexistentes fora deste diff (`collector/feeds.py`, `tests/test_collector.py`, `tests/test_quality.py`).
+- A inspeção factual do banco live ainda encontra 0 Observation/Event/Assessment; há 4 vínculos de evidência, porém nenhuma claim tem duas revisões evidenciais temporais. Os campos aditivos/migration permanecem; não fabriquei fatos para satisfazer critério. Esse critério de evidência temporal continua sem prova e impede fechar P1/release.
