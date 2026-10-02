@@ -5,9 +5,9 @@ parentId: "mb-video-modes-20260929"
 id: "mb-content-mode-contracts-20260929"
 title: "Modelar modos e subtópicos de projeto"
 type: "subtask"
-status: "backlog"
+status: "in-progress"
 priority: "medium"
-start: ""
+start: "2026-10-02"
 due: ""
 progress: 0
 assignees: ["[[pedro cezar]]"]
@@ -15,7 +15,7 @@ tags: ["formatos", "produto", "ux", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-10-02T05:25:01-03:00"
 ---
 
 # Modelar modos e subtópicos de projeto
