@@ -5,7 +5,7 @@ parentId: "cl-api-contract-integration-20260929"
 id: "cl-knowledge-query-contract-20260929"
 title: "Fechar contrato de consulta com evidências, limites e lacunas"
 type: "subtask"
-status: "in-progress"
+status: "blocked"
 priority: "high"
 start: "2026-10-01"
 due: ""
@@ -15,7 +15,7 @@ tags: ["api", "knowledge", "provenance", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-api-contract-runtime-20260929", "cl-real-knowledge-batch-20260929"]
 createdAt: "2026-09-29T13:47:00-03:00"
-updatedAt: "2026-10-02T00:34:00-03:00"
+updatedAt: "2026-10-02T01:24:00-03:00"
 ---
 
 # Fechar contrato de consulta de conhecimento
@@ -59,3 +59,10 @@ Contrato verificado (477 passed; diff de `knowledge_query.py` lido: `answer` nul
 - Consulta live com credencial `read` (não admin), para `Internet das Coisas (IoT)`: HTTP 200, `as_of` presente, `coverage.records=2`, `cited_records=2`, `citations=2`, `documents=1`, sem gaps; freshness informou `claims_only`, `max_age_days=30` e `refresh_pending=false`. Duas citações apontaram ao documento e revisão reais materializados pela decisão humana.
 - Consulta live de termo inexistente: HTTP 200, `answer=null`, zero records/citações, gap `entity_or_evidence_missing`, cobertura zero e `as_of` presente. Contrato fail-closed com material real validado; primeiro critério operacional completo.
 - Critério de cliente MegaBrain ainda aberto: código `/historias` não chama `/v2/knowledge/query`; consome endpoints de pesquisa/blocos. Pesquisa narrativa não deve receber claims estruturados como resposta ficcional sem desenho factual específico. Não alterar agora fluxo narrativo fechado; decidir extensão junto do modo factual de notícias (MegaBrain 05b/05d) e só então definir auth/read, contrato de paginação e UI. Task permanece `in-progress`, não `done`.
+
+
+## Gate de continuidade — 2026-10-02 01:24 -03:00
+
+- API Collector permanece válida e testada com dados reais; os critérios de resposta e lacuna já foram satisfeitos.
+- O único critério restante exige o cliente MegaBrain consumindo leitura `read`, incluindo contrato alinhado. A pesquisa narrativa atual consome materiais de referência e não deve tratar claims factuais como roteiro; modo factual de notícias ainda está em backlog (`MegaBrain/05b-modo-noticias-factuais.md`, `mb-news-mode-20260929`).
+- **Status `in-progress → blocked`**: integração é dependência funcional do projeto MegaBrain, não correção pendente no endpoint Collector. Desbloquear após implementar e validar o modo factual e seu consumidor; então testar scope `read`, paginação/limites realmente definidos e docs sincronizados. Não adaptar a história ficcional para consumir claims como fatos nem declarar critério completo sem cliente real.
