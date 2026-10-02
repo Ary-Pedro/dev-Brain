@@ -5,7 +5,7 @@ parentId: "cl-runtime-data-release-20260929"
 id: "cl-migration-backup-rollback-20260929"
 title: "Aplicar migrations aditivas e ensaiar backup/restore/rollback"
 type: "subtask"
-status: "blocked"
+status: "in-progress"
 priority: "high"
 start: "2026-09-30"
 due: ""
@@ -15,7 +15,7 @@ tags: ["runtime", "dba", "release", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-current-runtime-baseline-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T23:28:35-03:00"
+updatedAt: "2026-10-02T01:48:00-03:00"
 ---
 
 # Aplicar migrations aditivas e ensaiar backup/restore/rollback
@@ -73,3 +73,10 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Reexecutei `tests/test_postgres.py -k offline_recovery` em PostgreSQL descartável: **2 passaram, 4 falharam**. Os casos de revogação/política, rollback por tombstone ausente, recusa de clientes ativos e expiração/cancelamento param em `collector/recovery.py:42` (`Unexpected schema; use matching recovery version`) antes de atingir as verificações esperadas.
 - Isso confirma o impedimento conhecido: `reconcile()` aceita somente o inventário legado de tabelas, não o schema atual de 42 tabelas. Só ampliar a allowlist não resolve: auditoria anterior avançou até uma violação de FK (`entity` referenciada por `claim`). A ordem segura de cópia/reconciliação, posse das tabelas e política de redaction das projeções derivadas ainda não estão definidas/implementadas.
 - **Status: blocked**, não `done`. Backup físico e restore isolado estão provados; recuperação lógica do schema atual não está. Gate de release permanece NO-GO. Próxima ação: definir manifesto/posse por tabela e reconciliação FK-safe com expurgo das projeções, então repetir o conjunto de recovery no PG descartável. Nenhuma tentativa de contornar o gate em produção.
+
+
+## Retomada e auditoria de schema — 2026-10-02 01:47 -03:00
+
+- Transição `blocked → todo → in-progress` (concluída): runtime real continua ativo; foi identificado que o gate falha antes da lógica funcional porque `recovery.py` compara as 40 tabelas atuais com o manifesto SQLite legado (`TABLES`) e depois apaga entidades antes dos filhos FK.
+- Schema PostgreSQL atual inclui claims/evidências, observations, events, assessments, identidades, research materials/query links, filas, catálogo e migrações, além do journal. A compatibilidade não pode ser corrigida só ampliando uma allowlist rasa: há 18 FKs em relações de conhecimento/pesquisa e expurgo de derivados precisa ser transacional.
+- Recorte de implementação: manifesto de tabelas/colunas validado entre autoridade e restore; ordenação FK para cópia/substituição de tabelas de estado corrente; journal de restore preservado, tombstones atuais re-aplicados, texto derivado revogado/expirado redigido no mesmo target; filas ativas neutralizadas e rollback transacional. O banco live permanece fora desta execução; ensaios serão em PostgreSQL descartável a partir de dump real validado.
