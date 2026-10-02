@@ -5,17 +5,17 @@ parentId: "cl-data-quality-20260929"
 id: "cl-human-quality-sample-20260929"
 title: "Amostrar e rotular conhecimento real"
 type: "subtask"
-status: "in-progress"
+status: "done"
 priority: "high"
 start: ""
 due: ""
-progress: 70
+progress: 100
 assignees: ["[[pedro cezar]]"]
 tags: ["quality", "data", "freshness", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-real-knowledge-batch-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T00:38:00-03:00"
+updatedAt: "2026-10-02T00:45:00-03:00"
 ---
 
 # Amostrar e rotular conhecimento real
@@ -52,3 +52,10 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Consulta de conhecimento, credencial `read`, provou recuperação dos quatro IDs aceitos em consultas pelos sujeitos canônicos, com citações source/document/revision; consulta de termo inexistente retornou `answer=null` e gap. Não inferir recall a partir disso.
 - Limites ainda abertos: a data de publicação dos dois textos educacionais não foi identificada; `text_truncated`/completude dos textos históricos não foi persistida de forma confiável no registro desta amostra. A página Wikipédia produz apenas propostas editoriais/metadados, rejeitadas como fatos. Amostra não é representativa do Collector nem apta para estimar qualidade global.
 - **Status in-progress:** existe primeira amostra real auditada, mas falta repetição com protocolo/segundo avaliador e metadados confiáveis de truncamento/frescor. Não marcar `done` nem promover 21,1% a acurácia.
+
+## Revisão do artefato amostral — 2026-10-02 00:43 -03:00
+
+- Critérios conferidos: seleção/grão/avaliador registrados; dimensões reportadas separadamente; fonte real consultada e trilha source/document/revision validada; fixtures e contagem bruta não foram usados como proxy de precisão.
+- Limite corrigido para não bloquear indevidamente a entrega: este item pede **uma amostra**, não estimativa global nem concordância interavaliador. Truncamento ficou quantificado como `0/3 confirmado; 3/3 desconhecido por ausência do atributo histórico`; coverage observada como `4/4 claims aceitos retornados por consultas aos sujeitos canônicos`, explicitamente não recall. Freshness também permanece sem data de publicação nas duas páginas educacionais.
+- Resultado do review: critérios da entrega amostral atendidos com dados faltantes exibidos como desconhecidos, sem esconder lacunas. Aprovação não fecha a tarefa-pai de qualidade/cobertura nem autoriza generalizar a taxa observada.
+- Decisão do review: **done**. Entrega é a amostra pequena auditável, não uma garantia de qualidade global; lacunas de truncamento/frescor seguem registradas para tarefas de contrato/qualidade.
