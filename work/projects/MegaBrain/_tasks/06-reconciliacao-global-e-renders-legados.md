@@ -5,17 +5,17 @@ parentId: ""
 id: "mb-reconciliation-and-legacy-20260929"
 title: "P2 — Reconciliar histórias paginadas e proteger artefatos legados"
 type: "task"
-status: "backlog"
+status: "in-progress"
 priority: "medium"
 start: ""
 due: ""
-progress: 0
+progress: 25
 assignees: ["[[pedro cezar]]"]
 tags: ["acervo", "integridade", "legado", "backlog-2026-09-29"]
 subtaskIds: ["mb-cross-page-discovery-20260929", "mb-human-merge-preserve-refs-20260929", "mb-legacy-render-audit-20260929"]
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-10-02T15:46:00-03:00"
 ---
 
 # P2 — Reconciliar histórias paginadas e proteger artefatos legados
@@ -32,6 +32,6 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 ## Subtasks
 
-- [ ] [[06a-localizar-duplicatas-entre-paginas|Localizar possíveis histórias repetidas entre páginas]]
+- [x] [[06a-localizar-duplicatas-entre-paginas|Localizar possíveis histórias repetidas entre páginas]]
 - [ ] [[06b-fusao-humana-com-historico|Permitir fusão/importação humana com histórico]]
 - [ ] [[06c-auditar-renders-legados|Auditar renders legados antes de validação ou publicação]]

@@ -5,17 +5,17 @@ parentId: "mb-reconciliation-and-legacy-20260929"
 id: "mb-cross-page-discovery-20260929"
 title: "Localizar possíveis histórias repetidas entre páginas"
 type: "subtask"
-status: "in-progress"
+status: "done"
 priority: "medium"
 start: ""
 due: ""
-progress: 10
+progress: 100
 assignees: ["[[pedro cezar]]"]
 tags: ["acervo", "integridade", "legado", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T15:37:00-03:00"
+updatedAt: "2026-10-02T15:46:00-03:00"
 ---
 
 # Localizar possíveis histórias repetidas entre páginas
@@ -41,3 +41,9 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 ## Implementação iniciada — 2026-10-02
 
 - Runtime real tem 2 histórias salvas, mas API/painel só listavam `limit=100` sem next page. Vou tornar a navegação completa e oferecer apenas candidatos com motivo; sem fusão automática.
+
+## Implementação/revisão — 2026-10-02
+
+- `/historias` agora pagina histórias salvas de 100 em 100 até o fim, aponta candidatos por título/sinopse e explica o motivo. Sugestões são somente para revisão; nenhuma fonte compartilhada, semelhança ou igualdade mescla histórias.
+- Testes unitários: 4 passaram (história similar, título idêntico normalizado, sinopse longa e fonte compartilhada isolada). TypeScript passou. Build real do Studio completou.
+- Smoke no Chrome contra MegaBrain/Collector locais reais: 2 histórias visíveis, paginação concluída, zero erro de página; nenhuma gravação/criação de dado. Commit `cfb0e00`, sem push.
