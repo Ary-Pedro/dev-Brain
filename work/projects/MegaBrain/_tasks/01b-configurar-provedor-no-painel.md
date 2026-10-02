@@ -5,7 +5,7 @@ parentId: "mb-provider-catalog-20260929"
 id: "mb-provider-setup-ux-20260929"
 title: "Simplificar configuração de provedor no painel"
 type: "subtask"
-status: "blocked"
+status: "in-progress"
 priority: "high"
 start: "2026-09-29"
 due: ""
@@ -15,7 +15,7 @@ tags: ["provedores", "ux", "integracao", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-provider-inventory-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T19:22:00-03:00"
+updatedAt: "2026-10-02T00:00:00-03:00"
 ---
 
 # Simplificar configuração de provedor no painel
@@ -42,3 +42,10 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Setup agora coleta endpoint, Account ID e Hugging Face Space em campos rotulados quando aplicável; configuração JSON avançada ficou recolhida. Ajuda separa credenciais, conexão, geração e qualidade. Senha segue mascarada e preflight não gera conteúdo.
 - npm run typecheck passou. Playwright abriu o painel real e confirmou campos de endpoint/Space/Account ID por modalidade; não enviei criação nem credenciais.
 - Bloqueio de validação integrada: o proxy real /api/ai/routes responde 503 Integrações IA não configuradas neste ambiente porque AI_GATEWAY_ADMIN_KEY não está configurada no processo Studio; API/DB também não estão ativos neste host. Portanto não validei persistência de rota, segredo no cofre ou preflight real. Não vou substituir por mock nem gravar rota de teste. Retomar quando o ambiente MegaBrain estiver configurado/ativo.
+
+
+## Retomada — 2026-10-01 23:59 -03:00
+
+- O blocker original (API/Studio sem execução) não se aplica: Docker está ativo e API/Studio estão acessíveis; reaberta como `todo` para testar proxy/UX usando rotas existentes, sem criar credencial ou disparar geração paga.
+
+Execução iniciada em 2026-10-02 00:00 -03:00.
