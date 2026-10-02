@@ -15,7 +15,7 @@ tags: ["quality", "data", "freshness", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-human-quality-sample-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T00:51:00-03:00"
+updatedAt: "2026-10-02T03:36:00-03:00"
 ---
 
 # Definir limiares de qualidade e cobertura
@@ -33,9 +33,9 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 ## Critérios de aceite
 
-- [ ] Cada limiar tem unidade/grão, fonte de dado, janela e responsável.
-- [ ] Query mostra lacuna e `as_of`; freshness não significa verdade.
-- [ ] Limiar ruim bloqueia expansão de coleta/extractor em vez de ser ocultado por média.
+- [x] Cada limiar tem unidade/grão, fonte de dado, janela e responsável.
+- [x] Query mostra lacuna e `as_of`; freshness não significa verdade.
+- [x] Limiar ruim bloqueia expansão de coleta/extractor em vez de ser ocultado por média.
 
 ## Proposta baseada na primeira amostra real — 2026-10-02 00:47 -03:00
 

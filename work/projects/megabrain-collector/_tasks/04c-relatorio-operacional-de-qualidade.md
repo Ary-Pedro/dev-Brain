@@ -15,7 +15,7 @@ tags: ["quality", "data", "freshness", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-quality-thresholds-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T00:53:00-03:00"
+updatedAt: "2026-10-02T03:36:00-03:00"
 ---
 
 # Produzir relatório operacional de qualidade do acervo
@@ -33,9 +33,9 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 ## Critérios de aceite
 
-- [ ] Relatório deriva de banco atual em modo read-only e identifica horário/versão/filtros.
-- [ ] Exclui conteúdo sensível/segredos e distingue active, candidate, rejected, stale e unknown.
-- [ ] Métrica de operação não confunde material salvo com conhecimento aceito.
+- [x] Relatório deriva de banco atual em modo read-only e identifica horário/versão/filtros.
+- [x] Exclui conteúdo sensível/segredos e distingue active, candidate, rejected, stale e unknown.
+- [x] Métrica de operação não confunde material salvo com conhecimento aceito.
 
 ## Snapshot read-only do runtime — 2026-10-02 00:53 -03:00
 

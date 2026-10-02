@@ -15,7 +15,7 @@ tags: ["quality", "data", "freshness", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-real-knowledge-batch-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T00:45:00-03:00"
+updatedAt: "2026-10-02T03:36:00-03:00"
 ---
 
 # Amostrar e rotular conhecimento real
@@ -33,9 +33,9 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 
 ## Critérios de aceite
 
-- [ ] Amostra registra critério de seleção, quantidade/grão, avaliadores e divergências.
-- [ ] Métricas separam precisão de claim, validade de evidência, duplicata, truncamento e cobertura.
-- [ ] Não se usa fixture ou número de candidatos como proxy de acurácia.
+- [x] Amostra registra critério de seleção, quantidade/grão, avaliadores e divergências.
+- [x] Métricas separam precisão de claim, validade de evidência, duplicata, truncamento e cobertura.
+- [x] Não se usa fixture ou número de candidatos como proxy de acurácia.
 
 
 ## Tentativa e impedimento — 2026-10-01 23:49 -03:00
