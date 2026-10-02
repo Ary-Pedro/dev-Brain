@@ -5,17 +5,17 @@ parentId: "cl-observability-slo-20260929"
 id: "cl-slo-definition-20260929"
 title: "Definir SLO por API, worker e fila"
 type: "subtask"
-status: "blocked"
+status: "in-progress"
 priority: "medium"
 start: "2026-10-01"
 due: ""
-progress: 50
+progress: 55
 assignees: ["[[pedro cezar]]"]
 tags: ["observability", "slo", "operations", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T11:10:00-03:00"
+updatedAt: "2026-10-02T13:33:00-03:00"
 ---
 
 # Definir SLO por API, worker e fila
