@@ -5,17 +5,17 @@ parentId: "cl-architecture-code-performance-20260929"
 id: "cl-worker-performance-audit-20260929"
 title: "Medir gargalos de workers, filas e banco"
 type: "subtask"
-status: "backlog"
+status: "in-progress"
 priority: "medium"
 start: ""
 due: ""
-progress: 0
+progress: 15
 assignees: ["[[pedro cezar]]"]
 tags: ["arquitetura", "performance", "maintainability", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-current-runtime-baseline-20260929", "cl-refresh-makesure-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-10-02T12:38:00-03:00"
 ---
 
 # Medir gargalos de workers, filas e banco

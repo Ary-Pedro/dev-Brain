@@ -5,17 +5,17 @@ parentId: "cl-security-retention-20260929"
 id: "cl-source-policy-quotas-20260929"
 title: "Governar origens, quotas e revisão de coleta"
 type: "subtask"
-status: "backlog"
+status: "blocked"
 priority: "medium"
 start: ""
 due: ""
-progress: 0
+progress: 35
 assignees: ["[[pedro cezar]]"]
 tags: ["security", "data-governance", "retention", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-source-coverage-map-20260929", "cl-discovery-policy-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-10-02T12:24:00-03:00"
 ---
 
 # Governar origens, quotas e revisão de coleta
@@ -36,3 +36,8 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - [ ] Cada source/domain tem estado/policy/limite e recusa explicável; operação respeita quota.
 - [ ] Descoberta, consulta local e crawl seguem autorização e custos separados.
 - [ ] Documentação comunica suporte real por origem sem amarrar API à única categoria ou site.
+
+
+## Auditoria de dependências — 2026-10-02
+
+Bloqueada pela dependência `05b` (policy discovery/crawl), que registra 0 domínios aprovados e exige aprovação específica de um domínio e quota antes de crawl real. Não autoaprovar nem presumir que permissão geral para trabalhar substitui autorização de origem. O mapa de cobertura `05a` está done. Retomar quando existir domínio aprovado ou ajustar a tarefa para só governança documental sem prova de crawl.

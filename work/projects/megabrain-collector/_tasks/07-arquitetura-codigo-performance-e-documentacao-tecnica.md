@@ -5,17 +5,17 @@ parentId: ""
 id: "cl-architecture-code-performance-20260929"
 title: "P2 — Reauditar arquitetura, código morto e gargalos com evidência atual"
 type: "task"
-status: "backlog"
+status: "in-progress"
 priority: "medium"
 start: ""
 due: ""
-progress: 0
+progress: 25
 assignees: ["[[pedro cezar]]"]
 tags: ["arquitetura", "performance", "maintainability", "backlog-2026-09-29"]
 subtaskIds: ["cl-refresh-makesure-20260929", "cl-dead-code-cycle-audit-20260929", "cl-worker-performance-audit-20260929", "cl-protect-search-benchmark-20260929"]
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T13:47:00-03:00"
+updatedAt: "2026-10-02T12:36:00-03:00"
 ---
 
 # P2 — Reauditar arquitetura, código morto e gargalos com evidência atual
