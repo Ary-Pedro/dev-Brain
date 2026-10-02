@@ -5,17 +5,17 @@ parentId: "mb-video-modes-20260929"
 id: "mb-mode-specific-ui-20260929"
 title: "Construir UI e gates específicos por formato"
 type: "subtask"
-status: "backlog"
+status: "blocked"
 priority: "medium"
-start: ""
+start: "2026-10-02"
 due: ""
-progress: 0
+progress: 25
 assignees: ["[[pedro cezar]]"]
 tags: ["formatos", "produto", "ux", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-content-mode-contracts-20260929", "mb-news-mode-20260929", "mb-vlog-collection-modes-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-10-02T07:50:00-03:00"
 ---
 
 # Construir UI e gates específicos por formato
@@ -36,3 +36,9 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - [ ] Cada modo apresenta etapas e formulários pertinentes com loading/erro/vazio/sucesso.
 - [ ] Alternar modo não perde conteúdo nem reaproveita aprovações incompatíveis.
 - [ ] Fluxos verificados no painel real e por contrato API; não só em protótipo.
+
+## Impedimento — 2026-10-02
+
+Estado real no worktree: `apps/studio/app/historias/page.tsx` fixa `videoFormat` em `short_45s` e filtra somente profiles `narrative_enabled` + capability `narrative`; backend `workers/megabrain/story/group_routes.py` aceita `Literal["short_45s"]`, e `groups.py` anuncia somente esse formato. Não há `content_mode`/versioned registry no schema/API, modelo de recurso nem gate factual, vlog ou coletânea. Renderizar formulários falsos no painel criaria modos sem persistência/validação server-side; não implementei isso.
+
+Subtasks de modelagem foram concluídas, mas documentam contratos alvo, não endpoints runtime. Este item requer primeiro o contrato/registry aditivo em backend e persistência dos modos/versões para então expor formulários e testar no painel com dados reais. Portanto `blocked`, não entregue. Próxima ação: implementação runtime do registry e preservação dos registros narrativos; depois retomar esta task.
