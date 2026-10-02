@@ -5,7 +5,7 @@ parentId: "cl-api-contract-integration-20260929"
 id: "cl-research-search-bounds-20260929"
 title: "Validar busca combinada local + exploratória e limites"
 type: "subtask"
-status: "in-progress"
+status: "blocked"
 priority: "high"
 start: "2026-09-30"
 due: ""
@@ -15,7 +15,7 @@ tags: ["api", "integracao", "contratos", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-api-contract-runtime-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T23:33:00-03:00"
+updatedAt: "2026-10-01T23:35:00-03:00"
 ---
 
 # Validar busca combinada local + exploratória e limites
@@ -84,3 +84,11 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Código/API/nota de execução documentam busca local e exploração em chamadas reais; rechecagem de política e concorrência foram cobertas por testes PostgreSQL reais na evidência acima.
 - **Gate não passou:** dois critérios permanecem desmarcados: (1) fronteira entre candidatos exploratórios e materiais salvos/consumo explícito na história; (2) metadados suficientes para explainability de query/domínio/data/truncamento/dedupe. A entrada havia sido colocada `in-review`, mas a auditoria confirma que não pode ser concluída.
 - Status voltou para `in-progress`, progresso 90%. Próximo passo é validar/fechar os dois contratos ponta a ponta, inclusive UI MegaBrain e resposta real da API, antes de novo review. Não aprovar por evidência de search isolada.
+
+
+## Auditoria final do fluxo atual — 2026-10-01 23:35 -03:00
+
+- UI MegaBrain (`apps/studio/app/historias/page.tsx`) só anexa candidatos ao grupo após seleção explícita e envia IDs, sem persistir texto-fonte localmente. Collector `/v2/research/candidates/search` diferencia `stored_material`/`exploratory_discovery` no payload e associa `query_id`; a resolução de fonte é chamada separadamente.
+- Porém a implementação Collector também persiste resultados exploratórios em `research_materials` e o catálogo geral lista essa mesma tabela; não existe estado durável `candidate`/`promoted` nem endpoint de promoção/seleção. Assim, o resultado candidato fica visível como material salvo fora da história antes da escolha, contrariando o primeiro critério. Isso é limitação de arquitetura real, não apenas teste pendente.
+- O esquema mantém `retrieval_source`, query IDs, datas e truncamento nas associações; a resposta de candidatos retorna domínio por URL, IDs de consulta, fonte de recuperação, hash/revisão/data/truncamento. A distinção está parcialmente presente, mas o ciclo de vida não está fechado.
+- **Status `blocked`:** precisa mudança coordenada de modelo/contrato Collector + integração MegaBrain para separar persistência de candidato e promoção explícita (compatibilidade com catálogo legado e IDs já salvos). Fazer mudança superficial no catálogo sem endpoint/estado canônico pode quebrar IDs e histórias existentes. Próxima tarefa independente pode seguir; parent 02 permanece aberto. Nenhum dado real alterado nesta auditoria.
