@@ -5,7 +5,7 @@ parentId: "mb-live-story-flow-20260929"
 id: "mb-real-group-synopsis-20260929"
 title: "Gerar e auditar agrupamento/sinopse com rota autorizada"
 type: "subtask"
-status: "in-progress"
+status: "done"
 priority: "high"
 start: ""
 due: ""
@@ -15,7 +15,7 @@ tags: ["api", "historias", "collector", "e2e", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["mb-live-integration-smoke-20260929", "mb-provider-cost-qualification-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T23:14:00-03:00"
+updatedAt: "2026-10-01T23:20:00-03:00"
 ---
 
 # Gerar e auditar agrupamento/sinopse com rota autorizada
@@ -53,3 +53,16 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 ## Revisão reaberta — 2026-10-01 23:14 -03:00
 
 - Reaberta por transição Todo → In-progress para conferir estado real dos dois grupos, referências via Collector, qualidade das sinopses e gates de edição, sem criar outro grupo ou gastar rota de IA.
+
+
+## Auditoria de aceite — 2026-10-01 23:20 -03:00
+
+- Runtime consultado por HTTP: grupo 1 fica `draft`, 3 textos disponíveis/3 domínios, sem truncamento e contém janela literal copiada da fonte; não promovido. Grupo 2 fica `defined`, sinopse recente, 4 referências selecionadas/4 domínios; 1 texto marcado truncado. A sinopse tem começo, conflito, consequência e reparação autoral, e não reproduz janela literal de 10 palavras dos textos selecionados.
+- UI `historias` exibe origem, estado de texto cortado/desconhecido e ação de editar/desselecionar; grupo 1 demonstra retenção editorial de saída fraca. API preserva só IDs opacos e consulta texto transitoriamente no Collector.
+- Testes workflow e seleção de rota: 39 passaram; Ruff nos módulos de grupos passou. Nenhuma nova chamada de modelo nem mutação em dados reais durante essa revisão.
+- Grupo vai a `in-review`, aguardando auditoria conjunta com 02a e 02c; status definido não significa roteiro/vídeo aprovado.
+
+
+## Revisão do grupo — 2026-10-01 23:24 -03:00
+
+- Critérios desta subtarefa rechecados contra runtime atual, API, dados existentes, evidência de execução anterior e testes do fluxo. Sem falha impeditiva; conclusão mantida com a ressalva de que grupo definido/sinopse não equivale a roteiro nem vídeo aprovado.

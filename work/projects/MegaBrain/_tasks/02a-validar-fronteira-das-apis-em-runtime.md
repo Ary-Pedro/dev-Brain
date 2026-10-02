@@ -5,7 +5,7 @@ parentId: "mb-live-story-flow-20260929"
 id: "mb-live-integration-smoke-20260929"
 title: "Validar fronteira das APIs em runtime"
 type: "subtask"
-status: "in-review"
+status: "done"
 priority: "high"
 start: ""
 due: ""
@@ -15,7 +15,7 @@ tags: ["api", "historias", "collector", "e2e", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T23:12:00-03:00"
+updatedAt: "2026-10-01T23:24:00-03:00"
 ---
 
 # Validar fronteira das APIs em runtime
@@ -58,3 +58,8 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - Proxy real MegaBrain→Collector: `GET /story-groups/categories` 200, 6 categorias; formatos 200, 16 perfis ativos e um formato de vídeo; listagem de grupos 200, 2 grupos. Resposta de categorias obtida via API, sem SQL/cruzamento de arquivos.
 - Fila admin Collector em smoke autenticado: pending 0, rejected 8; sem texto-fonte registrado no relatório.
 - Evidência antiga já cobre paginação, busca `stored_only` e resolução por cliente real; status vai para `in-review` para revisão de grupo, não `done` isolado.
+
+
+## Revisão do grupo — 2026-10-01 23:24 -03:00
+
+- Critérios desta subtarefa rechecados contra runtime atual, API, dados existentes, evidência de execução anterior e testes do fluxo. Sem falha impeditiva; conclusão mantida com a ressalva de que grupo definido/sinopse não equivale a roteiro nem vídeo aprovado.
