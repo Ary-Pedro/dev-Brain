@@ -5,17 +5,17 @@ parentId: "cl-observability-slo-20260929"
 id: "cl-operational-diagnostics-20260929"
 title: "Fechar alertas e diagnóstico operacional acionável"
 type: "subtask"
-status: "backlog"
+status: "in-progress"
 priority: "medium"
 start: ""
 due: ""
-progress: 0
+progress: 20
 assignees: ["[[pedro cezar]]"]
 tags: ["observability", "slo", "operations", "backlog-2026-09-29"]
 subtaskIds: []
 dependencies: ["cl-slo-definition-20260929", "cl-minimal-telemetry-20260929"]
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-10-02T14:26:00-03:00"
 ---
 
 # Fechar alertas e diagnóstico operacional acionável
