@@ -5,17 +5,17 @@ parentId: ""
 id: "mb-audiovisual-mp4-20260929"
 title: "P1 — Fechar produção audiovisual real até MP4 validado"
 type: "task"
-status: "backlog"
+status: "blocked"
 priority: "high"
 start: ""
 due: ""
-progress: 0
+progress: 75
 assignees: ["[[pedro cezar]]"]
 tags: ["video", "midia", "mp4", "backlog-2026-09-29"]
 subtaskIds: ["mb-media-capability-map-20260929", "mb-scene-media-review-20260929", "mb-final-render-validation-20260929", "mb-audio-video-formats-20260929"]
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-10-02T08:23:01-03:00"
 ---
 
 # P1 — Fechar produção audiovisual real até MP4 validado
@@ -36,3 +36,8 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - [ ] [[04b-midia-por-cena-e-gates-de-producao|Fechar mídia por cena, revisão e invalidação de gates]]
 - [ ] [[04c-render-mp4-e-validacao-final|Renderizar e inspecionar MP4 final real]]
 - [ ] [[04d-formatos-audio-e-saida-final|Definir saída áudio/vídeo para formatos sem elenco]]
+
+
+## Status — 2026-10-02
+
+04a/04b/04d estão done; 04c segue blocked por falta de roteiro aprovado e assets reais permitidos. Especificações não substituem MP4. Parent permanece blocked até render real, ffprobe/QC e inspeção humana.
