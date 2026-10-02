@@ -5,17 +5,17 @@ parentId: ""
 id: "cl-data-quality-20260929"
 title: "P1/P2 — Medir qualidade, frescor e cobertura do conhecimento real"
 type: "task"
-status: "backlog"
+status: "in-progress"
 priority: "high"
 start: ""
 due: ""
-progress: 0
+progress: 85
 assignees: ["[[pedro cezar]]"]
 tags: ["quality", "data", "freshness", "backlog-2026-09-29"]
 subtaskIds: ["cl-human-quality-sample-20260929", "cl-quality-thresholds-20260929", "cl-quality-dashboard-20260929"]
 dependencies: []
 createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-29T12:10:00-03:00"
+updatedAt: "2026-10-02T00:54:00-03:00"
 ---
 
 # P1/P2 — Medir qualidade, frescor e cobertura do conhecimento real
@@ -35,3 +35,15 @@ README.md e PLANEJAMENTO.md atuais; auditoria Makesure de 29/09 e snapshot opera
 - [ ] [[04a-amostrar-e-rotular-conhecimento-real|Amostrar e rotular conhecimento real]]
 - [ ] [[04b-definir-limiares-de-qualidade-e-cobertura|Definir limiares de qualidade e cobertura]]
 - [ ] [[04c-relatorio-operacional-de-qualidade|Produzir relatório operacional de qualidade do acervo]]
+
+## Consolidação das subtarefas — 2026-10-02 00:54 -03:00
+
+- Concluídas após review individual: 04a (lote real 19 propostas/4 claims aceitos/15 rejeitados; métricas e limites de inferência), 04b (limiares por unidade, fonte, janela, dono e ação) e 04c (snapshot read-only real, status/grãos separados, frescor/truncamento desconhecidos identificados).
+- Review de grupo iniciado. O conjunto entrega uma linha de base útil e não confunde pesquisa salva, outbox completa e claims aceitos.
+- Gap de critério do pai: alvo original pede cobertura/qualidade/frescor por categoria e origem. 04c traz contagem por categoria para pesquisa, mas frescor de publicação apenas global no journal e truncamento apenas agregado; a categoria e host não estão vinculados aos knowledge claims do lote. Sem dado relacional canônico, não dá para atribuir a qualidade dos quatro claims por categoria/origem. Esse vínculo precisa ser medido/registrado sem inferir categoria pelo texto/URL.
+- Não concluir o pai apenas porque as três subtarefas de snapshot/política/amostra estão feitas. Próximo trabalho: definir e implementar associação de proveniência `document_id/revision_id → material/category/source` para relatório segmentado, e recarregar com leitura real; então fazer review final do grupo.
+
+### Resultado do review de grupo — 2026-10-02 00:54 -03:00
+
+- Gate reprovado para `done` por segmentação ausente: não há ligação persistida entre conhecimento revisado e categoria/origem de pesquisa. Relatório confirma a lacuna, mas não mede qualidade/frescor por esses grupos.
+- Status voltou de `in-review` para `in-progress`, conforme o fluxo. As subtarefas 04a/04b/04c ficam `done`; o próximo passo é tarefa de proveniência/relatório, sem alterar contagens artificiais nem inferir classificação.
