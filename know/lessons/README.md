@@ -93,3 +93,7 @@ Ver [[routing]] · [[_strategy]] · daily em `daily/`.
 
 - [[criterio-aceite-nao-e-estrategia-implementacao]] — aceite, escopo, restrição gratuita, planejamento, evidências
 | [[evidencia-antes-da-identidade-em-extracao-llm]] | llm, evidence, entity-resolution, quote, transaction, html-boilerplate |
+
+| [[testes-temporais-fixture-expirada]] | time-dependent-test, ttl, fixture, fake-clock, freshness |
+| [[python-wheel-assets-sysconfig]] | pyproject, wheel, package-data, data-files, sysconfig, setuptools, cross-platform |
+| [[saida-estruturada-prefixo-progresso]] | scanner, stdout, json, exit-code, progresso, bandit, findings |

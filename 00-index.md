@@ -29,6 +29,7 @@ tags: [meta, moc]
 - [[corrections]] — vícios detectados a corrigir · [[_toolbox]] — skills/agents/plugins (auto)
 - [[_mailerweb-access]] — 🔒 mailerweb-brain é SOMENTE LEITURA (regra dura)
 - [[lessons]] — memória reutilizável (problema→solução keyworded) · `daily/` — diário de sessões
+- [[utf8-console-versus-served-artifact]] — distinguir encoding do terminal, bytes UTF-8 e assets de servidores antigos.
 
 ### Por stack / domínio técnico
 - [[python-django]] · [[java-spring]] · [[typescript-next]] · [[database]] (SQL/ORM) · [[frontend]] (UI/UX/a11y)
