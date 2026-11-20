@@ -24,7 +24,7 @@ up: "[[00-index]]"
 
 ## Objetivo
 
-Site de portfólio profissional que apresenta o perfil, as tecnologias e os projetos do autor e oferece caminhos para contato. A página inclui busca e filtros de projetos e alternância entre temas claro e escuro. Os dados dos projetos estão em `app/page.tsx`. Projeto operacional: [[work/projects/Portfolio/Portfolio]].
+Site de portfólio profissional que apresenta o perfil, as tecnologias e os projetos do autor e oferece caminhos para contato. A página inclui busca e filtros de projetos e alternância entre temas claro e escuro. Os dados tipados dos projetos e os filtros estão em `lib/projects.ts`. Projeto operacional: [[work/projects/Portfolio/Portfolio]].
 
 ## Contexto confirmado
 
@@ -32,7 +32,9 @@ Site de portfólio profissional que apresenta o perfil, as tecnologias e os proj
 - Next.js 15, React 19, TypeScript e Tailwind CSS 3, conforme `package.json`.
 - Entradas e componentes: `app/`, `components/`, `hooks/`, `lib/` e `public/`.
 - Scripts disponíveis: `npm run dev`, `npm run build`, `npm start` e `npm run lint`.
-- Grafo local do código: [[portfolio-grafo]], gerado com extração AST; não inclui análise semântica de documentos ou imagens.
+- Imagens WebP versionadas em `public/images/projetos/v1/`; o cache imutável é configurado em `next.config.mjs` e cada alteração exige novo caminho de versão.
+- O build verifica TypeScript; a instalação do lockfile existente exige `npm ci --legacy-peer-deps` devido a um conflito de peer dependencies.
+- Grafo local do código: [[portfolio-grafo]], gerado com extração AST antes desta atualização; pode estar desatualizado e não inclui análise semântica de documentos ou imagens.
 
 ## Ao trabalhar
 
