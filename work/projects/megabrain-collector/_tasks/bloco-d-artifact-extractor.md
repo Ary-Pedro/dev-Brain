@@ -1,22 +1,26 @@
 ---
 pm-task: true
-projectId: 3pm9jk24mtvrrmkl
+projectId: "[[megabrain-collector|megabrain-collector]]"
 parentId:
 id: collector-artifact-extractor-20260924
-title: "Bloco D — Artifact/Extractor (acesso ≠ formato)"
+title: Bloco D — Artifact/Extractor (acesso ≠ formato)
 type: task
 status: done
 priority: medium
-start: "2026-09-24"
+start: 2026-09-24
 due: ""
 progress: 100
 assignees: []
-tags: ["arquitetura", "extractor", "refactor"]
+tags:
+  - arquitetura
+  - extractor
+  - refactor
 subtaskIds: []
-dependencies: ["collector-source-gateway-20260924"]
-createdAt: "2026-09-24T15:10:00-03:00"
-updatedAt: "2026-09-24T15:20:00-03:00"
-completed: "2026-09-24"
+dependencies:
+  - "[[bloco-c-source-gateway|Bloco C — SourceGateway (HN/Wikipedia como implementações do contrato)]]"
+createdAt: 2026-09-24T15:10:00-03:00
+updatedAt: 2026-09-24T15:20:00-03:00
+completed: 2026-09-24
 ---
 
 Project: [[megabrain-collector|megabrain-collector]]

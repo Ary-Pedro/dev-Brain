@@ -6,8 +6,8 @@ description: "feito integração e homologação  da API: BLING e OMIE."
 color: "#ff0000"
 icon: lucide-anchor
 taskIds:
-  - nfgu256zmtvt072m
-  - 511m2py9mtvt0e2r
+  - "[[bling|bling]]"
+  - "[[omie|omie]]"
 parent: "[[finalizados_paid]]"
 customFields: []
 teamMembers:

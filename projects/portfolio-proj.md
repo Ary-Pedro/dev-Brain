@@ -1,0 +1,39 @@
+---
+type: project
+project: Portfolio
+scope: portfolio
+repo_path: D:/Usuarios/KzAryan/Documents/programar/Portfolio
+stack: [typescript, nextjs, react, tailwindcss]
+brain_policy: dev-brain
+write_policy: dev-brain-only
+domain_brain: (nenhum)
+status: active
+priority: medium
+token_weight: baixo
+source: human+repository
+audience: ai
+confidence: high
+last_verified: 2026-11-20
+token_policy: summary-first
+tags: [project, portfolio, nextjs, react]
+operational_project: "[[work/projects/Portfolio/Portfolio]]"
+up: "[[00-index]]"
+---
+
+# Portfolio — guia do projeto
+
+## Objetivo
+
+Site de portfólio profissional que apresenta o perfil, as tecnologias e os projetos do autor e oferece caminhos para contato. A página inclui busca e filtros de projetos e alternância entre temas claro e escuro. Os dados dos projetos estão em `app/page.tsx`. Projeto operacional: [[work/projects/Portfolio/Portfolio]].
+
+## Contexto confirmado
+
+- Repositório: `D:/Usuarios/KzAryan/Documents/programar/Portfolio`.
+- Next.js 15, React 19, TypeScript e Tailwind CSS 3, conforme `package.json`.
+- Entradas e componentes: `app/`, `components/`, `hooks/`, `lib/` e `public/`.
+- Scripts disponíveis: `npm run dev`, `npm run build`, `npm start` e `npm run lint`.
+- Grafo local do código: [[portfolio-grafo]], gerado com extração AST; não inclui análise semântica de documentos ou imagens.
+
+## Ao trabalhar
+
+Leia as instruções locais e o código relacionado antes de alterar; procure experiências relevantes em [[codex-memoria]]. Execute apenas as verificações autorizadas e proporcionais ao pedido.

@@ -1,21 +1,27 @@
 ---
 pm-task: true
-projectId: "344gtwckmtvrno5c"
-parentId: "mb-video-modes-20260929"
-id: "mb-vlog-collection-modes-20260929"
-title: "Projetar modos de vlog e coletânea visual"
-type: "subtask"
-status: "done"
-priority: "medium"
-start: "2026-10-02"
+projectId: "[[work/projects/MegaBrain/MegaBrain|MegaBrain]]"
+parentId: "[[05-modos-proprios-noticias-vlogs-coletaneas|P2 — Criar modos de vídeo próprios, sem herdar regras de ficção]]"
+id: mb-vlog-collection-modes-20260929
+title: Projetar modos de vlog e coletânea visual
+type: subtask
+status: done
+priority: medium
+start: 2026-10-02
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["formatos", "produto", "ux", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - formatos
+  - produto
+  - ux
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["mb-content-mode-contracts-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T07:25:00-03:00"
+dependencies:
+  - "[[05a-modelar-modos-e-subtopicos-de-projeto|Modelar modos e subtópicos de projeto]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T07:25:00-03:00
 ---
 
 # Projetar modos de vlog e coletânea visual

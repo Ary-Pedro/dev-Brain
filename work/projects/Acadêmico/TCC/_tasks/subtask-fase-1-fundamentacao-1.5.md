@@ -1,21 +1,22 @@
 ---
 pm-task: true
-projectId: "3lr4d144mu1rhrgp"
-parentId: "fase-1-fundamentacao"
-id: "t0110mu2v0210"
-title: "1.5 — Criptografia para web"
+projectId: "[[TCC|TCC — Engenharia Criptográfica]]"
+parentId: "[[fase-1-—-fundamentação-teórica|Fase 1 — Fundamentação Teórica]]"
+id: t0110mu2v0210
+title: 1.5 — Criptografia para web
 type: subtask
 status: backlog
 priority: medium
-start: "2026-09-15"
+start: 2026-09-15
 due: ""
 progress: 0
-assignees: ["[[pedro cezar]]"]
+assignees:
+  - "[[pedro cezar]]"
 tags: []
 subtaskIds: []
 dependencies: []
-createdAt: "2026-09-15T00:00:00.000Z"
-updatedAt: "2026-09-15T00:00:00.000Z"
+createdAt: 2026-09-15T00:00:00.000Z
+updatedAt: 2026-09-15T00:00:00.000Z
 completed: ""
 ---
 

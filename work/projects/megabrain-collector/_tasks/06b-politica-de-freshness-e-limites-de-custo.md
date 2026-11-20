@@ -1,21 +1,28 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-idempotency-freshness-20260929"
-id: "cl-freshness-policy-20260929"
-title: "Definir política de freshness antes de agendar revisão"
-type: "subtask"
-status: "blocked"
-priority: "medium"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[06-idempotencia-frescor-e-reavaliacao|P1/P2 — Fechar idempotência, retry e política de freshness]]"
+id: cl-freshness-policy-20260929
+title: Definir política de freshness antes de agendar revisão
+type: subtask
+status: blocked
+priority: medium
 start: ""
 due: ""
 progress: 30
-assignees: ["[[pedro cezar]]"]
-tags: ["jobs", "idempotencia", "freshness", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - jobs
+  - idempotencia
+  - freshness
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["cl-job-idempotency-20260929", "cl-quality-thresholds-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T12:10:00-03:00"
+dependencies:
+  - "[[06a-garantir-idempotencia-de-jobs-e-retries|Garantir idempotência dos dois fluxos de jobs]]"
+  - "[[04b-definir-limiares-de-qualidade-e-cobertura|Definir limiares de qualidade e cobertura]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T12:10:00-03:00
 ---
 
 # Definir política de freshness antes de agendar revisão

@@ -1,21 +1,29 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: ""
-id: "cl-security-retention-20260929"
-title: "P1/P2 — Fechar segurança, retenção e governança do acervo"
-type: "task"
-status: "blocked"
-priority: "high"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId:
+id: cl-security-retention-20260929
+title: P1/P2 — Fechar segurança, retenção e governança do acervo
+type: task
+status: blocked
+priority: high
 start: ""
 due: ""
 progress: 30
-assignees: ["[[pedro cezar]]"]
-tags: ["security", "data-governance", "retention", "backlog-2026-09-29"]
-subtaskIds: ["cl-auth-security-audit-20260929", "cl-retention-erasure-20260929", "cl-source-policy-quotas-20260929"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - security
+  - data-governance
+  - retention
+  - backlog-2026-09-29
+subtaskIds:
+  - "[[09a-auditar-auth-escopos-segredos-e-egress|Auditar auth, escopos, segredos e egress]]"
+  - "[[09b-definir-retencao-expurgo-e-auditoria|Definir retenção, expurgo e auditoria de dados]]"
+  - "[[09c-governar-origens-cotas-e-revisao|Governar origens, quotas e revisão de coleta]]"
 dependencies: []
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T12:25:00-03:00"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T12:25:00-03:00
 ---
 
 # P1/P2 — Fechar segurança, retenção e governança do acervo

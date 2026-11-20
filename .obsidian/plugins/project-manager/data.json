@@ -8,6 +8,7 @@
   "defaultView": "kanban",
   "ganttGranularity": "week",
   "ganttWeekLabel": "weekNumber",
+  "holidays": [],
   "statuses": [
     {
       "id": "backlog",
@@ -123,9 +124,8 @@
   "globalTeamMembers": [],
   "showSubtreeConnections": true,
   "lineBorders": "none",
-  "kanbanShowSubtasks": false,
-  "kanbanShowDescriptionPreview": false,
   "showTagColors": true,
+  "dateFormat": "",
   "notificationsEnabled": true,
   "notificationLeadDays": 2,
   "autoArchiveDays": 0,
@@ -134,21 +134,36 @@
   "pullForwardOnEarlyFinish": false,
   "saveTaskOnClose": true,
   "taskEditorSurface": "modal",
+  "editorSaveModifier": "Shift",
   "projectSurface": "overview",
   "projectFilters": {
     "project:work/projects/self-paid/Cariocars/Cariocars.md": {
       "filter": {
-        "text": "concluiso",
-        "statuses": [],
-        "priorities": [],
-        "assignees": [],
-        "tags": [],
-        "dueDateFilter": "any",
+        "conditions": [
+          {
+            "field": "title",
+            "op": "contains",
+            "value": "concluiso"
+          }
+        ],
         "showArchived": false
       },
-      "activeSavedViewId": null
+      "activeSavedViewId": null,
+      "sort": [
+        {
+          "key": "status",
+          "dir": "asc"
+        }
+      ],
+      "group": {
+        "field": "status"
+      },
+      "fields": {},
+      "ganttGranularity": "week",
+      "nonWorkingDays": {}
     }
   },
+  "defaultFields": {},
   "scopeViews": {},
   "collapsedTasks": {
     "work/projects/dev-Brain/dev-Brain.md": []
@@ -159,5 +174,18 @@
     "work/projects/games/finalizados_games/finalizados_games.md",
     "work/projects/games/games.md",
     "work/projects/self-paid/finalizados_paid/finalizados_paid.md"
-  ]
+  ],
+  "showArchivedProjects": false,
+  "projectList": {
+    "filter": {},
+    "sort": [],
+    "group": "none",
+    "activeViewId": null
+  },
+  "projectListViews": [],
+  "localApiEnabled": false,
+  "localApiPort": 27162,
+  "localApiToken": "1fb5ecd7e36b2a417704354b277efe0b08bd234dc575d0e9",
+  "showReleaseNotes": true,
+  "lastSeenVersion": "2.6.0"
 }

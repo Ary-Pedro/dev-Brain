@@ -1,21 +1,25 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-prevent-blockers-20261002"
-id: "cl-prev-domain-approval-queue-20261002"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[work/projects/megabrain-collector/_tasks/11-prevencao-de-impedimentos-recorrentes|P0 — Prevenção de impedimentos recorrentes (causas raiz dos bloqueios)]]"
+id: cl-prev-domain-approval-queue-20261002
 title: "Escoar a aprovação de domínios: fila de revisão em lote, quota padrão e política por tipo de domínio"
-type: "subtask"
-status: "todo"
-priority: "high"
+type: subtask
+status: todo
+priority: high
 start: ""
 due: ""
 progress: 0
-assignees: ["[[pedro cezar]]"]
-tags: ["prevencao", "discovery", "governanca"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - prevencao
+  - discovery
+  - governanca
 subtaskIds: []
 dependencies: []
-createdAt: "2026-10-02T09:00:00-03:00"
-updatedAt: "2026-10-02T09:00:00-03:00"
+createdAt: 2026-10-02T09:00:00-03:00
+updatedAt: 2026-10-02T09:00:00-03:00
 ---
 
 # Escoar a aprovação de domínios: fila de revisão em lote, quota padrão e política por tipo de domínio

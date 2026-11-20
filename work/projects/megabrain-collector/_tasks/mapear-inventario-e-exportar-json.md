@@ -1,22 +1,25 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "collector-operational-validation-20260924"
-id: "collector-inventory-json-20260924"
-title: "Mapear inventário e exportar JSON"
-type: "subtask"
-status: "done"
-priority: "high"
-start: "2026-09-24"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[validar-limites-operacionais-e-exportar-diagnóstico|Validar limites operacionais e exportar diagnóstico]]"
+id: collector-inventory-json-20260924
+title: Mapear inventário e exportar JSON
+type: subtask
+status: done
+priority: high
+start: 2026-09-24
 due: ""
 progress: 100
 assignees: []
-tags: [dados, diagnóstico, json]
+tags:
+  - dados
+  - diagnóstico
+  - json
 subtaskIds: []
 dependencies: []
-createdAt: "2026-09-24T00:00:00-03:00"
-updatedAt: "2026-09-24T09:15:00-03:00"
-completed: "2026-09-24"
+createdAt: 2026-09-24T00:00:00-03:00
+updatedAt: 2026-09-24T09:15:00-03:00
+completed: 2026-09-24
 ---
 
 Parent: [[validar-limites-operacionais-e-exportar-diagnóstico|Validar limites operacionais e exportar diagnóstico]]

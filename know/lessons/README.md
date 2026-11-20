@@ -97,3 +97,4 @@ Ver [[routing]] · [[_strategy]] · daily em `daily/`.
 | [[testes-temporais-fixture-expirada]] | time-dependent-test, ttl, fixture, fake-clock, freshness |
 | [[python-wheel-assets-sysconfig]] | pyproject, wheel, package-data, data-files, sysconfig, setuptools, cross-platform |
 | [[saida-estruturada-prefixo-progresso]] | scanner, stdout, json, exit-code, progresso, bandit, findings |
+| [[tarefa-concluida-nao-descreve-integracao]] | erp, integracao, bling, omie, tarefa concluida, evidencia |

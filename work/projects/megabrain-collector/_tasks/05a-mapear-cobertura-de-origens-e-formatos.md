@@ -1,21 +1,26 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-discovery-coverage-20260929"
-id: "cl-source-coverage-map-20260929"
-title: "Mapear cobertura de fontes, formatos e lacunas"
-type: "subtask"
-status: "done"
-priority: "medium"
-start: "2026-10-01"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[05-discovery-cobertura-e-politica-de-origens|P2 — Ampliar cobertura com descoberta genérica e governada]]"
+id: cl-source-coverage-map-20260929
+title: Mapear cobertura de fontes, formatos e lacunas
+type: subtask
+status: done
+priority: medium
+start: 2026-10-01
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["discovery", "sources", "governance", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - discovery
+  - sources
+  - governance
+  - backlog-2026-09-29
 subtaskIds: []
 dependencies: []
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T23:33:00-03:00"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-01T23:33:00-03:00
 ---
 
 # Mapear cobertura de fontes, formatos e lacunas

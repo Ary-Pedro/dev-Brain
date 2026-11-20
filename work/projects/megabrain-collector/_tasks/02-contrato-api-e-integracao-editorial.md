@@ -1,21 +1,30 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: ""
-id: "cl-api-contract-integration-20260929"
-title: "P1 — Garantir contrato de API claro e confiável para MegaBrain"
-type: "task"
-status: "blocked"
-priority: "high"
-start: "2026-09-30"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId:
+id: cl-api-contract-integration-20260929
+title: P1 — Garantir contrato de API claro e confiável para MegaBrain
+type: task
+status: blocked
+priority: high
+start: 2026-09-30
 due: ""
 progress: 10
-assignees: ["[[pedro cezar]]"]
-tags: ["api", "integracao", "contratos", "backlog-2026-09-29"]
-subtaskIds: ["cl-api-contract-runtime-20260929", "cl-research-search-bounds-20260929", "cl-api-docs-sync-20260929", "cl-knowledge-query-contract-20260929"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - api
+  - integracao
+  - contratos
+  - backlog-2026-09-29
+subtaskIds:
+  - "[[02a-validar-endpoints-escopos-e-paginacao|Validar endpoints, auth scopes, paginação e erros]]"
+  - "[[02b-busca-combinada-e-limites-de-descoberta|Validar busca combinada local + exploratória e limites]]"
+  - "[[02c-sincronizar-openapi-readme-postman|Sincronizar contrato, OpenAPI, README e Postman]]"
+  - "[[02d-contrato-de-consulta-de-conhecimento|Fechar contrato de consulta com evidências, limites e lacunas]]"
 dependencies: []
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T04:03:00-03:00"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T04:03:00-03:00
 ---
 
 # P1 — Garantir contrato de API claro e confiável para MegaBrain

@@ -1,21 +1,31 @@
 ---
 pm-task: true
-projectId: "344gtwckmtvrno5c"
-parentId: 
-id: "mb-prevent-blockers-20261002"
-title: "P0 — Prevenção de impedimentos recorrentes (causas raiz dos bloqueios)"
-type: "task"
-status: "todo"
-priority: "high"
+projectId: "[[work/projects/MegaBrain/MegaBrain|MegaBrain]]"
+parentId:
+id: mb-prevent-blockers-20261002
+title: P0 — Prevenção de impedimentos recorrentes (causas raiz dos bloqueios)
+type: task
+status: todo
+priority: high
 start: ""
 due: ""
 progress: 0
-assignees: ["[[pedro cezar]]"]
-tags: ["prevencao", "processo", "backlog-2026-10-02"]
-subtaskIds: ["mb-prev-provider-qualification-20261002", "mb-prev-stale-synopsis-20261002", "mb-prev-content-modes-runtime-20261002", "mb-prev-approved-script-flow-20261002", "mb-prev-studio-reflects-backend-20261002", "mb-prev-release-smoke-20261002"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - prevencao
+  - processo
+  - backlog-2026-10-02
+subtaskIds:
+  - "[[11a-provedor-sem-429-custo-e-cota-qualificados|Provedores qualificados: 429, custo e cota conhecidos antes de depender deles]]"
+  - "[[11b-sinopse-obsoleta-e-ressintese-controlada|Sinopse obsoleta: refazer/revisar após mudança de fontes sem quebrar o fluxo]]"
+  - "[[11c-modos-de-conteudo-no-runtime|Modos de conteúdo (notícias, vlog, coletânea) no runtime, não só em especificação]]"
+  - "[[11d-roteiro-real-aprovado-com-fila-de-revisao|Roteiro real aprovado: fila de revisão humana e critérios dos gates calibrados]]"
+  - "[[11e-studio-reflete-as-regras-do-backend|Studio reflete as regras do backend: 409 Retry-After, replay idempotente, falhas do gate]]"
+  - "[[11f-migration-restart-e-smoke-de-release|Release do MegaBrain: aplicar migration, reiniciar workers e provar o runtime atual]]"
 dependencies: []
-createdAt: "2026-10-02T09:10:00-03:00"
-updatedAt: "2026-10-02T09:10:00-03:00"
+createdAt: 2026-10-02T09:10:00-03:00
+updatedAt: 2026-10-02T09:10:00-03:00
 ---
 
 # P0 — Prevenção de impedimentos recorrentes (causas raiz dos bloqueios)

@@ -1,21 +1,29 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
+projectId: "[[megabrain-collector|megabrain-collector]]"
 parentId:
-id: "cl-runtime-data-release-20260929"
-title: "P1 — Restabelecer evidência de runtime, dados e release"
-type: "task"
-status: "blocked"
-priority: "high"
-start: "2026-09-30"
+id: cl-runtime-data-release-20260929
+title: P1 — Restabelecer evidência de runtime, dados e release
+type: task
+status: blocked
+priority: high
+start: 2026-09-30
 due: ""
 progress: 65
-assignees: ["[[pedro cezar]]"]
-tags: ["runtime", "dba", "release", "backlog-2026-09-29"]
-subtaskIds: ["cl-current-runtime-baseline-20260929", "cl-migration-backup-rollback-20260929", "cl-cross-service-readiness-20260929"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - runtime
+  - dba
+  - release
+  - backlog-2026-09-29
+subtaskIds:
+  - "[[01a-levantar-runtime-e-banco-atuais|Levantar runtime e banco reais em modo seguro]]"
+  - "[[01b-aplicar-migrations-e-ensaiar-rollback|Aplicar migrations aditivas e ensaiar backup/restore/rollback]]"
+  - "[[01c-readiness-e-smoke-cruzado|Validar readiness cruzada Collector ↔ MegaBrain]]"
 dependencies: []
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T04:03:01-03:00"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T04:03:01-03:00
 ---
 
 # P1 — Restabelecer evidência de runtime, dados e release

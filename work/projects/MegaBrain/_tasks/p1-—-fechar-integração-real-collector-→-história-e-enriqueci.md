@@ -1,21 +1,30 @@
 ---
 pm-task: true
-projectId: "344gtwckmtvrno5c"
+projectId: "[[work/projects/MegaBrain/MegaBrain|MegaBrain]]"
 parentId:
-id: "mb-live-story-flow-20260929"
-title: "P1 — Fechar integração real Collector → história e enriquecimento"
-type: "task"
-status: "in-progress"
-priority: "high"
+id: mb-live-story-flow-20260929
+title: P1 — Fechar integração real Collector → história e enriquecimento
+type: task
+status: in-progress
+priority: high
 start: ""
 due: ""
 progress: 90
-assignees: ["[[pedro cezar]]"]
-tags: ["api", "historias", "collector", "e2e", "backlog-2026-09-29"]
-subtaskIds: ["mb-live-integration-smoke-20260929", "mb-real-group-synopsis-20260929", "mb-gap-search-rewrite-20260929"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - api
+  - historias
+  - collector
+  - e2e
+  - backlog-2026-09-29
+subtaskIds:
+  - "[[02a-validar-fronteira-das-apis-em-runtime|Validar fronteira das APIs em runtime]]"
+  - "[[02b-gerar-e-auditar-agrupamento-real|Gerar e auditar agrupamento/sinopse com rota autorizada]]"
+  - "[[02c-fechar-pesquisa-de-lacuna-e-reescrita|Fechar ciclo de lacuna, candidatos e reescrita]]"
 dependencies: []
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T13:34:00-03:00"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T13:34:00-03:00
 ---
 
 # P1 — Fechar integração real Collector → história e enriquecimento

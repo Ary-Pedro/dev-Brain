@@ -1,21 +1,26 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-observability-slo-20260929"
-id: "cl-slo-definition-20260929"
-title: "Definir SLO por API, worker e fila"
-type: "subtask"
-status: "done"
-priority: "medium"
-start: "2026-10-01"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[08-observabilidade-slo-e-diagnostico-operacional|P2 — Definir SLOs e observabilidade mínima útil]]"
+id: cl-slo-definition-20260929
+title: Definir SLO por API, worker e fila
+type: subtask
+status: done
+priority: medium
+start: 2026-10-01
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["observability", "slo", "operations", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - observability
+  - slo
+  - operations
+  - backlog-2026-09-29
 subtaskIds: []
 dependencies: []
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T14:20:00-03:00"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T14:20:00-03:00
 ---
 
 # Definir SLO por API, worker e fila

@@ -1,21 +1,26 @@
 ---
 pm-task: true
-projectId: "344gtwckmtvrno5c"
-parentId: "mb-reliability-quality-audit-20260929"
-id: "mb-code-audit-performance-20260929"
-title: "Auditar código morto, redundâncias e gargalos com evidência"
-type: "subtask"
-status: "done"
-priority: "medium"
-start: "2026-10-02"
+projectId: "[[work/projects/MegaBrain/MegaBrain|MegaBrain]]"
+parentId: "[[07-confiabilidade-custo-auditoria-e-documentacao|P1/P2 — Controlar custo, velocidade, código morto e documentação]]"
+id: mb-code-audit-performance-20260929
+title: Auditar código morto, redundâncias e gargalos com evidência
+type: subtask
+status: done
+priority: medium
+start: 2026-10-02
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["arquitetura", "performance", "confiabilidade", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - arquitetura
+  - performance
+  - confiabilidade
+  - backlog-2026-09-29
 subtaskIds: []
 dependencies: []
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T11:25:00-03:00"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T11:25:00-03:00
 ---
 
 # Auditar código morto, redundâncias e gargalos com evidência

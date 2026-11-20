@@ -1,21 +1,28 @@
 ---
 pm-task: true
-projectId: "344gtwckmtvrno5c"
-parentId: "mb-provider-catalog-20260929"
-id: "mb-provider-cost-qualification-20260929"
-title: "Exibir custo, cotas e qualificação real das rotas"
-type: "subtask"
-status: "blocked"
-priority: "high"
-start: "2026-09-30"
+projectId: "[[work/projects/MegaBrain/MegaBrain|MegaBrain]]"
+parentId: "[[01-catalogo-provedores-e-configuracao|P1 — Catálogo e configuração clara de provedores por modalidade]]"
+id: mb-provider-cost-qualification-20260929
+title: Exibir custo, cotas e qualificação real das rotas
+type: subtask
+status: blocked
+priority: high
+start: 2026-09-30
 due: ""
 progress: 85
-assignees: ["[[pedro cezar]]"]
-tags: ["provedores", "ux", "integracao", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - provedores
+  - ux
+  - integracao
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["mb-provider-inventory-20260929", "mb-provider-setup-ux-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T04:01:00-03:00"
+dependencies:
+  - "[[01a-inventariar-provedores-por-modalidade|Inventariar provedores e capacidades por modalidade]]"
+  - "[[01b-configurar-provedor-no-painel|Simplificar configuração de provedor no painel]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T04:01:00-03:00
 ---
 
 # Exibir custo, cotas e qualificação real das rotas

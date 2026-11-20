@@ -69,6 +69,8 @@ Sem destilação, nota bonita no Obsidian = inútil pra IA. Toda aprendizagem ca
 
 Antes de chamar a IA numa tarefa, gere o pacote mínimo: `python3 scripts/context-packet.py <slug> "<tarefa>"`. É a **camada 2** (ver abaixo). Nunca "lê tudo aí e vê o que acha".
 
+No Codex, [[codex-memoria]] complementa esse pacote com busca por palavras específicas entre projetos e registro ao fim da rotina, inclusive quando o projeto ainda não tem card técnico.
+
 ```text
 camada 0: regra curta fixa (CLAUDE.md <200 linhas)
 camada 1: skill sob demanda

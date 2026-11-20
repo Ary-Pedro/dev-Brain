@@ -1,21 +1,28 @@
 ---
 pm-task: true
-projectId: "344gtwckmtvrno5c"
-parentId: "mb-audiovisual-mp4-20260929"
-id: "mb-scene-media-review-20260929"
-title: "Fechar mídia por cena, revisão e invalidação de gates"
-type: "subtask"
-status: "done"
-priority: "high"
+projectId: "[[work/projects/MegaBrain/MegaBrain|MegaBrain]]"
+parentId: "[[04-producao-audiovisual-ate-mp4|P1 — Fechar produção audiovisual real até MP4 validado]]"
+id: mb-scene-media-review-20260929
+title: Fechar mídia por cena, revisão e invalidação de gates
+type: subtask
+status: done
+priority: high
 start: ""
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["video", "midia", "mp4", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - video
+  - midia
+  - mp4
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["mb-media-capability-map-20260929", "mb-script-contract-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T23:51:00-03:00"
+dependencies:
+  - "[[04a-especificar-capacidades-de-midia|Mapear capacidades de mídia e responsabilidade do composer]]"
+  - "[[03a-contrato-de-roteiro-e-perfis|Definir contrato de roteiro e campos por perfil]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-01T23:51:00-03:00
 ---
 
 # Fechar mídia por cena, revisão e invalidação de gates

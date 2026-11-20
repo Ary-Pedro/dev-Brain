@@ -1,21 +1,28 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-discovery-coverage-20260929"
-id: "cl-search-diversity-20260929"
-title: "Avaliar diversidade e eficácia das pesquisas exploratórias"
-type: "subtask"
-status: "done"
-priority: "medium"
-start: "2026-10-02"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[05-discovery-cobertura-e-politica-de-origens|P2 — Ampliar cobertura com descoberta genérica e governada]]"
+id: cl-search-diversity-20260929
+title: Avaliar diversidade e eficácia das pesquisas exploratórias
+type: subtask
+status: done
+priority: medium
+start: 2026-10-02
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["discovery", "sources", "governance", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - discovery
+  - sources
+  - governance
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["cl-research-search-bounds-20260929", "cl-source-coverage-map-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T05:22:00-03:00"
+dependencies:
+  - "[[02b-busca-combinada-e-limites-de-descoberta|Validar busca combinada local + exploratória e limites]]"
+  - "[[05a-mapear-cobertura-de-origens-e-formatos|Mapear cobertura de fontes, formatos e lacunas]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T05:22:00-03:00
 ---
 
 # Avaliar diversidade e eficácia das pesquisas exploratórias

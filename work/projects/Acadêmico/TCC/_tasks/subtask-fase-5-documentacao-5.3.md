@@ -1,21 +1,22 @@
 ---
 pm-task: true
-projectId: "3lr4d144mu1rhrgp"
-parentId: "fase-5-documentacao"
-id: "t0145mu2v0245"
-title: "5.3 — Resultados e conclusão"
+projectId: "[[TCC|TCC — Engenharia Criptográfica]]"
+parentId: "[[fase-5-—-documentação-e-apresentação|Fase 5 — Documentação e Apresentação]]"
+id: t0145mu2v0245
+title: 5.3 — Resultados e conclusão
 type: subtask
 status: backlog
 priority: medium
-start: "2026-09-15"
+start: 2026-09-15
 due: ""
 progress: 0
-assignees: ["[[pedro cezar]]"]
+assignees:
+  - "[[pedro cezar]]"
 tags: []
 subtaskIds: []
 dependencies: []
-createdAt: "2026-09-15T00:00:00.000Z"
-updatedAt: "2026-09-15T00:00:00.000Z"
+createdAt: 2026-09-15T00:00:00.000Z
+updatedAt: 2026-09-15T00:00:00.000Z
 completed: ""
 ---
 

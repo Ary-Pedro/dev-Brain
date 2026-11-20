@@ -1,21 +1,27 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-runtime-data-release-20260929"
-id: "cl-migration-backup-rollback-20260929"
-title: "Aplicar migrations aditivas e ensaiar backup/restore/rollback"
-type: "subtask"
-status: "blocked"
-priority: "high"
-start: "2026-09-30"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[p1-—-restabelecer-evidência-de-runtime,-dados-e-release|P1 — Restabelecer evidência de runtime, dados e release]]"
+id: cl-migration-backup-rollback-20260929
+title: Aplicar migrations aditivas e ensaiar backup/restore/rollback
+type: subtask
+status: blocked
+priority: high
+start: 2026-09-30
 due: ""
 progress: 95
-assignees: ["[[pedro cezar]]"]
-tags: ["runtime", "dba", "release", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - runtime
+  - dba
+  - release
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["cl-current-runtime-baseline-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T02:33:00-03:00"
+dependencies:
+  - "[[01a-levantar-runtime-e-banco-atuais|Levantar runtime e banco reais em modo seguro]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T02:33:00-03:00
 ---
 
 # Aplicar migrations aditivas e ensaiar backup/restore/rollback

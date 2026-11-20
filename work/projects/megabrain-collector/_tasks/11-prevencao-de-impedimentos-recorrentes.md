@@ -1,21 +1,33 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: 
-id: "cl-prevent-blockers-20261002"
-title: "P0 — Prevenção de impedimentos recorrentes (causas raiz dos bloqueios)"
-type: "task"
-status: "todo"
-priority: "high"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId:
+id: cl-prevent-blockers-20261002
+title: P0 — Prevenção de impedimentos recorrentes (causas raiz dos bloqueios)
+type: task
+status: todo
+priority: high
 start: ""
 due: ""
 progress: 0
-assignees: ["[[pedro cezar]]"]
-tags: ["prevencao", "processo", "backlog-2026-10-02"]
-subtaskIds: ["cl-prev-authorized-extraction-20261002", "cl-prev-domain-approval-queue-20261002", "cl-prev-recovery-ci-postgres-20261002", "cl-prev-retention-completeness-20261002", "cl-prev-measurement-readiness-20261002", "cl-prev-docs-freshness-20261002", "cl-prev-integration-release-20261002", "cl-prev-review-gate-20261002"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - prevencao
+  - processo
+  - backlog-2026-10-02
+subtaskIds:
+  - "[[11a-producao-autorizada-de-conhecimento-sem-travar|Destravar a produção de conhecimento real: autorização, preflight e execução sob controle do dono]]"
+  - "[[11b-fila-de-aprovacao-de-dominios-em-lote|Escoar a aprovação de domínios: fila de revisão em lote, quota padrão e política por tipo de domínio]]"
+  - "[[11c-esquema-recuperacao-e-ci-com-postgres|Recuperação alinhada ao schema atual e CI obrigatório com PostgreSQL descartável]]"
+  - "[[11d-retencao-completa-e-expurgo-de-derivados|Fechar retenção: prazo padrão, texto integral em research_materials e janela de expiração de 23/10]]"
+  - "[[11e-medicao-operacional-sem-bloqueio|Medições operacionais sem depender de chave manual: probe autenticado, SLOs e baseline sob carga]]"
+  - "[[11f-diagramas-e-documentos-sempre-no-head|Diagramas Makesure/C4 e documentos derivados com prova de frescor contra o HEAD]]"
+  - "[[11g-integracao-e-release-sem-divergencia-de-arvores|Integração e release: unificar worktrees, runtime e árvore local; checklist de deploy]]"
+  - "[[11h-gate-de-revisao-evidencia-antes-de-done|Gate de revisão: critérios [x] só com evidência reproduzível e dependências refletidas nos cards-pai]]"
 dependencies: []
-createdAt: "2026-10-02T09:00:00-03:00"
-updatedAt: "2026-10-02T09:00:00-03:00"
+createdAt: 2026-10-02T09:00:00-03:00
+updatedAt: 2026-10-02T09:00:00-03:00
 ---
 
 # P0 — Prevenção de impedimentos recorrentes (causas raiz dos bloqueios)

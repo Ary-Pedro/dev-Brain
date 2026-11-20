@@ -1,22 +1,27 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-optional-projections-p9-20260929"
-id: "cl-projection-contract-20260929"
-title: "Definir contrato, ciclo de vida e opções do protótipo"
-type: "subtask"
-status: "done"
-priority: "medium"
-start: "2026-09-29"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[10-projecoes-vetoriais-grafo-cache|P9 — Prototipar projeções opcionais sem tocar a fonte da verdade]]"
+id: cl-projection-contract-20260929
+title: Definir contrato, ciclo de vida e opções do protótipo
+type: subtask
+status: done
+priority: medium
+start: 2026-09-29
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["architecture", "vector-search", "prototype", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - architecture
+  - vector-search
+  - prototype
+  - backlog-2026-09-29
 subtaskIds: []
 dependencies: []
-createdAt: "2026-09-29T13:47:00-03:00"
-updatedAt: "2026-09-29T13:47:00-03:00"
-completed: "2026-09-29"
+createdAt: 2026-09-29T13:47:00-03:00
+updatedAt: 2026-09-29T13:47:00-03:00
+completed: 2026-09-29
 ---
 
 # Definir contrato, ciclo de vida e opções do protótipo

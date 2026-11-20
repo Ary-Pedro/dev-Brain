@@ -1,21 +1,27 @@
 ---
 pm-task: true
-projectId: "344gtwckmtvrno5c"
-parentId: "mb-script-quality-20260929"
-id: "mb-script-quality-review-20260929"
-title: "Aprimorar gate literário e revisão humana"
-type: "subtask"
-status: "done"
-priority: "high"
+projectId: "[[work/projects/MegaBrain/MegaBrain|MegaBrain]]"
+parentId: "[[03-roteiro-completo-e-qualidade-editorial|P1 — Garantir roteiro completo, campo a campo, com aprovação humana]]"
+id: mb-script-quality-review-20260929
+title: Aprimorar gate literário e revisão humana
+type: subtask
+status: done
+priority: high
 start: ""
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["roteiro", "qualidade", "workflow", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - roteiro
+  - qualidade
+  - workflow
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["mb-script-contract-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T17:20:00-03:00"
+dependencies:
+  - "[[03a-contrato-de-roteiro-e-perfis|Definir contrato de roteiro e campos por perfil]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-01T17:20:00-03:00
 ---
 
 # Aprimorar gate literário e revisão humana

@@ -1,21 +1,27 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-architecture-code-performance-20260929"
-id: "cl-dead-code-cycle-audit-20260929"
-title: "Auditar ciclos, código morto e rotas legadas atuais"
-type: "subtask"
-status: "done"
-priority: "medium"
-start: "2026-10-01"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[07-arquitetura-codigo-performance-e-documentacao-tecnica|P2 — Reauditar arquitetura, código morto e gargalos com evidência atual]]"
+id: cl-dead-code-cycle-audit-20260929
+title: Auditar ciclos, código morto e rotas legadas atuais
+type: subtask
+status: done
+priority: medium
+start: 2026-10-01
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["arquitetura", "performance", "maintainability", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - arquitetura
+  - performance
+  - maintainability
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["cl-refresh-makesure-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T18:10:00-03:00"
+dependencies:
+  - "[[07a-atualizar-makesure-e-diagramas-do-codigo|Atualizar Makesure/C4 a partir do código e do runtime atuais]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-01T18:10:00-03:00
 ---
 
 # Auditar ciclos, código morto e rotas legadas atuais

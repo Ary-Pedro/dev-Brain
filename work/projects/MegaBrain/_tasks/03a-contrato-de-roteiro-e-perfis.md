@@ -1,21 +1,26 @@
 ---
 pm-task: true
-projectId: "344gtwckmtvrno5c"
-parentId: "mb-script-quality-20260929"
-id: "mb-script-contract-20260929"
-title: "Definir contrato de roteiro e campos por perfil"
-type: "subtask"
-status: "done"
-priority: "high"
-start: "2026-10-01T11:00:00-03:00"
+projectId: "[[work/projects/MegaBrain/MegaBrain|MegaBrain]]"
+parentId: "[[03-roteiro-completo-e-qualidade-editorial|P1 — Garantir roteiro completo, campo a campo, com aprovação humana]]"
+id: mb-script-contract-20260929
+title: Definir contrato de roteiro e campos por perfil
+type: subtask
+status: done
+priority: high
+start: 2026-10-01T11:00:00-03:00
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["roteiro", "qualidade", "workflow", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - roteiro
+  - qualidade
+  - workflow
+  - backlog-2026-09-29
 subtaskIds: []
 dependencies: []
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T17:20:00-03:00"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-01T17:20:00-03:00
 ---
 
 # Definir contrato de roteiro e campos por perfil

@@ -1,17 +1,20 @@
 ---
 pm-project: true
-id: "2plb6ubymtvt1tsn"
-title: "Acion Desktop"
+id: 2plb6ubymtvt1tsn
+title: Acion Desktop
 description: ""
 color: "#8b72be"
-icon: "lucide-anchor"
-taskIds: ["ty9t5uepmtvt4oqq"]
+icon: lucide-anchor
+taskIds:
+  - "[[arquitetura|arquitetura]]"
 parent: "[[work/projects/self-paid/finalizados_paid/finalizados_paid]]"
 customFields: []
-teamMembers: ["[[pedro cezar]]", "pedro vinicius"]
+teamMembers:
+  - "[[pedro cezar]]"
+  - pedro vinicius
 savedViews: []
-createdAt: "2026-09-10T17:32:23.447Z"
-updatedAt: "2026-09-10T17:48:39.830Z"
+createdAt: 2026-09-10T17:32:23.447Z
+updatedAt: 2026-09-10T17:48:39.830Z
 ---
 
 # lucide-anchor Acion Desktop

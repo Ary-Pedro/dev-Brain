@@ -1,21 +1,26 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-architecture-code-performance-20260929"
-id: "cl-refresh-makesure-20260929"
-title: "Atualizar Makesure/C4 a partir do código e do runtime atuais"
-type: "subtask"
-status: "in-progress"
-priority: "medium"
-start: "2026-10-01"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[07-arquitetura-codigo-performance-e-documentacao-tecnica|P2 — Reauditar arquitetura, código morto e gargalos com evidência atual]]"
+id: cl-refresh-makesure-20260929
+title: Atualizar Makesure/C4 a partir do código e do runtime atuais
+type: subtask
+status: in-progress
+priority: medium
+start: 2026-10-01
 due: ""
 progress: 80
-assignees: ["[[pedro cezar]]"]
-tags: ["arquitetura", "performance", "maintainability", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - arquitetura
+  - performance
+  - maintainability
+  - backlog-2026-09-29
 subtaskIds: []
 dependencies: []
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T13:34:00-03:00"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T13:34:00-03:00
 ---
 
 # Atualizar Makesure/C4 a partir do código e do runtime atuais

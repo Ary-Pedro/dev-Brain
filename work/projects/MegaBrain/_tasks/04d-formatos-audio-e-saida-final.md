@@ -1,21 +1,26 @@
 ---
 pm-task: true
-projectId: "344gtwckmtvrno5c"
-parentId: "mb-audiovisual-mp4-20260929"
-id: "mb-audio-video-formats-20260929"
-title: "Definir saída áudio/vídeo para formatos sem elenco"
-type: "subtask"
-status: "done"
-priority: "medium"
-start: "2026-10-02"
+projectId: "[[work/projects/MegaBrain/MegaBrain|MegaBrain]]"
+parentId: "[[04-producao-audiovisual-ate-mp4|P1 — Fechar produção audiovisual real até MP4 validado]]"
+id: mb-audio-video-formats-20260929
+title: Definir saída áudio/vídeo para formatos sem elenco
+type: subtask
+status: done
+priority: medium
+start: 2026-10-02
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["video", "midia", "mp4", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - video
+  - midia
+  - mp4
+  - backlog-2026-09-29
 subtaskIds: []
 dependencies: []
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T08:23:00-03:00"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T08:23:00-03:00
 ---
 
 # Definir saída áudio/vídeo para formatos sem elenco

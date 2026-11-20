@@ -1,21 +1,26 @@
 ---
 pm-task: true
-projectId: "344gtwckmtvrno5c"
-parentId: "mb-prevent-blockers-20261002"
-id: "mb-prev-stale-synopsis-20261002"
+projectId: "[[work/projects/MegaBrain/MegaBrain|MegaBrain]]"
+parentId: "[[work/projects/MegaBrain/_tasks/11-prevencao-de-impedimentos-recorrentes|P0 — Prevenção de impedimentos recorrentes (causas raiz dos bloqueios)]]"
+id: mb-prev-stale-synopsis-20261002
 title: "Sinopse obsoleta: refazer/revisar após mudança de fontes sem quebrar o fluxo"
-type: "subtask"
-status: "todo"
-priority: "high"
+type: subtask
+status: todo
+priority: high
 start: ""
 due: ""
 progress: 0
-assignees: ["[[pedro cezar]]"]
-tags: ["prevencao", "integracao", "historias", "ux"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - prevencao
+  - integracao
+  - historias
+  - ux
 subtaskIds: []
 dependencies: []
-createdAt: "2026-10-02T09:10:00-03:00"
-updatedAt: "2026-10-02T09:10:00-03:00"
+createdAt: 2026-10-02T09:10:00-03:00
+updatedAt: 2026-10-02T09:10:00-03:00
 ---
 
 # Sinopse obsoleta: refazer/revisar após mudança de fontes sem quebrar o fluxo

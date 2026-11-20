@@ -1,21 +1,28 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-api-contract-integration-20260929"
-id: "cl-api-docs-sync-20260929"
-title: "Sincronizar contrato, OpenAPI, README e Postman"
-type: "subtask"
-status: "done"
-priority: "high"
-start: "2026-10-01"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[02-contrato-api-e-integracao-editorial|P1 — Garantir contrato de API claro e confiável para MegaBrain]]"
+id: cl-api-docs-sync-20260929
+title: Sincronizar contrato, OpenAPI, README e Postman
+type: subtask
+status: done
+priority: high
+start: 2026-10-01
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["api", "integracao", "contratos", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - api
+  - integracao
+  - contratos
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["cl-api-contract-runtime-20260929", "cl-research-search-bounds-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T12:30:00-03:00"
+dependencies:
+  - "[[02a-validar-endpoints-escopos-e-paginacao|Validar endpoints, auth scopes, paginação e erros]]"
+  - "[[02b-busca-combinada-e-limites-de-descoberta|Validar busca combinada local + exploratória e limites]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-01T12:30:00-03:00
 ---
 
 # Sincronizar contrato, OpenAPI, README e Postman

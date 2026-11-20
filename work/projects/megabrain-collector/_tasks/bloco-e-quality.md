@@ -1,22 +1,26 @@
 ---
 pm-task: true
-projectId: 3pm9jk24mtvrrmkl
+projectId: "[[megabrain-collector|megabrain-collector]]"
 parentId:
 id: collector-quality-framework-20260924
-title: "Bloco E — Quality (ExtractionQuality como parte do dado e do controle de fluxo)"
+title: Bloco E — Quality (ExtractionQuality como parte do dado e do controle de fluxo)
 type: task
 status: done
 priority: medium
-start: "2026-09-24"
+start: 2026-09-24
 due: ""
 progress: 100
 assignees: []
-tags: ["arquitetura", "quality", "refactor"]
+tags:
+  - arquitetura
+  - quality
+  - refactor
 subtaskIds: []
-dependencies: ["collector-artifact-extractor-20260924"]
-createdAt: "2026-09-24T15:15:00-03:00"
-updatedAt: "2026-09-24T15:33:00-03:00"
-completed: "2026-09-24"
+dependencies:
+  - "[[bloco-d-artifact-extractor|Bloco D — Artifact/Extractor (acesso ≠ formato)]]"
+createdAt: 2026-09-24T15:15:00-03:00
+updatedAt: 2026-09-24T15:33:00-03:00
+completed: 2026-09-24
 ---
 
 Project: [[megabrain-collector|megabrain-collector]]

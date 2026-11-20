@@ -1,6 +1,6 @@
 ---
 pm-task: true
-projectId: 3gwdj9jkmtvsjkoa
+projectId: "[[labs - naty|labs - naty]]"
 parentId:
 id: naty-fix-lamina-cards
 title: Lâmina detalhada — manter só "Como identificar"

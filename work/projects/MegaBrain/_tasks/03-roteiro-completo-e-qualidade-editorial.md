@@ -1,21 +1,29 @@
 ---
 pm-task: true
-projectId: "344gtwckmtvrno5c"
-parentId: ""
-id: "mb-script-quality-20260929"
-title: "P1 — Garantir roteiro completo, campo a campo, com aprovação humana"
-type: "task"
-status: "blocked"
-priority: "high"
+projectId: "[[work/projects/MegaBrain/MegaBrain|MegaBrain]]"
+parentId:
+id: mb-script-quality-20260929
+title: P1 — Garantir roteiro completo, campo a campo, com aprovação humana
+type: task
+status: blocked
+priority: high
 start: ""
 due: ""
 progress: 80
-assignees: ["[[pedro cezar]]"]
-tags: ["roteiro", "qualidade", "workflow", "backlog-2026-09-29"]
-subtaskIds: ["mb-script-contract-20260929", "mb-script-quality-review-20260929", "mb-approved-real-script-20260929"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - roteiro
+  - qualidade
+  - workflow
+  - backlog-2026-09-29
+subtaskIds:
+  - "[[03a-contrato-de-roteiro-e-perfis|Definir contrato de roteiro e campos por perfil]]"
+  - "[[03b-gate-de-qualidade-e-revisao-humana|Aprimorar gate literário e revisão humana]]"
+  - "[[03c-produzir-um-roteiro-real-aprovado|Concluir uma história real até roteiro aprovado]]"
 dependencies: []
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T08:40:00-03:00"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T08:40:00-03:00
 ---
 
 # P1 — Garantir roteiro completo, campo a campo, com aprovação humana

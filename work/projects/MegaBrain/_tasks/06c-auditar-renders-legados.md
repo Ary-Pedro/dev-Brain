@@ -1,21 +1,26 @@
 ---
 pm-task: true
-projectId: "344gtwckmtvrno5c"
-parentId: "mb-reconciliation-and-legacy-20260929"
-id: "mb-legacy-render-audit-20260929"
-title: "Auditar renders legados antes de validação ou publicação"
-type: "subtask"
-status: "done"
-priority: "medium"
+projectId: "[[work/projects/MegaBrain/MegaBrain|MegaBrain]]"
+parentId: "[[06-reconciliacao-global-e-renders-legados|P2 — Reconciliar histórias paginadas e proteger artefatos legados]]"
+id: mb-legacy-render-audit-20260929
+title: Auditar renders legados antes de validação ou publicação
+type: subtask
+status: done
+priority: medium
 start: ""
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["acervo", "integridade", "legado", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - acervo
+  - integridade
+  - legado
+  - backlog-2026-09-29
 subtaskIds: []
 dependencies: []
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T07:03:00-03:00"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T07:03:00-03:00
 ---
 
 # Auditar renders legados antes de validação ou publicação

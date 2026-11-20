@@ -1,22 +1,28 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-architecture-code-performance-20260929"
-id: "cl-protect-search-benchmark-20260929"
-title: "Remover benchmark sintético que gravava no banco"
-type: "subtask"
-status: "done"
-priority: "high"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[07-arquitetura-codigo-performance-e-documentacao-tecnica|P2 — Reauditar arquitetura, código morto e gargalos com evidência atual]]"
+id: cl-protect-search-benchmark-20260929
+title: Remover benchmark sintético que gravava no banco
+type: subtask
+status: done
+priority: high
 start: ""
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["benchmark", "database", "safety", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - benchmark
+  - database
+  - safety
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["cl-current-runtime-baseline-20260929"]
-createdAt: "2026-09-29T13:47:00-03:00"
-updatedAt: "2026-09-29T14:05:00-03:00"
-completed: "2026-09-29"
+dependencies:
+  - "[[01a-levantar-runtime-e-banco-atuais|Levantar runtime e banco reais em modo seguro]]"
+createdAt: 2026-09-29T13:47:00-03:00
+updatedAt: 2026-09-29T14:05:00-03:00
+completed: 2026-09-29
 ---
 
 # Remover benchmark sintético que gravava no banco

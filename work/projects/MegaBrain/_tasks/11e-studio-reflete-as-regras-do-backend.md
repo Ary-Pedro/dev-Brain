@@ -1,21 +1,25 @@
 ---
 pm-task: true
-projectId: "344gtwckmtvrno5c"
-parentId: "mb-prevent-blockers-20261002"
-id: "mb-prev-studio-reflects-backend-20261002"
+projectId: "[[work/projects/MegaBrain/MegaBrain|MegaBrain]]"
+parentId: "[[work/projects/MegaBrain/_tasks/11-prevencao-de-impedimentos-recorrentes|P0 — Prevenção de impedimentos recorrentes (causas raiz dos bloqueios)]]"
+id: mb-prev-studio-reflects-backend-20261002
 title: "Studio reflete as regras do backend: 409 Retry-After, replay idempotente, falhas do gate"
-type: "subtask"
-status: "todo"
-priority: "medium"
+type: subtask
+status: todo
+priority: medium
 start: ""
 due: ""
 progress: 0
-assignees: ["[[pedro cezar]]"]
-tags: ["prevencao", "frontend", "ux"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - prevencao
+  - frontend
+  - ux
 subtaskIds: []
 dependencies: []
-createdAt: "2026-10-02T09:10:00-03:00"
-updatedAt: "2026-10-02T09:10:00-03:00"
+createdAt: 2026-10-02T09:10:00-03:00
+updatedAt: 2026-10-02T09:10:00-03:00
 ---
 
 # Studio reflete as regras do backend: 409 Retry-After, replay idempotente, falhas do gate

@@ -1,21 +1,27 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-knowledge-pipeline-20260929"
-id: "cl-real-knowledge-batch-20260929"
-title: "Materializar lote real autorizado com evidências"
-type: "subtask"
-status: "blocked"
-priority: "high"
-start: "2026-09-30"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[p1-—-provar-pipeline-real-de-documento-para-conhecimento-aud|P1 — Provar pipeline real de documento para conhecimento auditável]]"
+id: cl-real-knowledge-batch-20260929
+title: Materializar lote real autorizado com evidências
+type: subtask
+status: blocked
+priority: high
+start: 2026-09-30
 due: ""
 progress: 75
-assignees: ["[[pedro cezar]]"]
-tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - knowledge
+  - dados
+  - extracao
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["cl-extractor-status-reconcile-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T03:05:00-03:00"
+dependencies:
+  - "[[03a-reconciliar-extractor-worker-e-documentacao|Reconciliar estado de extractor, worker e documentação]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T03:05:00-03:00
 ---
 
 # Materializar lote real autorizado com evidências

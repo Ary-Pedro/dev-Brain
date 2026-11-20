@@ -1,6 +1,6 @@
 ---
 pm-task: true
-projectId: 3gwdj9jkmtvsjkoa
+projectId: "[[labs - naty|labs - naty]]"
 parentId:
 id: naty-fix-mag4x
 title: Objetiva inicial sempre 4x (nunca entrar direto em 40x)

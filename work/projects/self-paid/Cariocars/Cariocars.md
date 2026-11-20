@@ -8,7 +8,7 @@ description: "feito sistema de aluguel de veículos de luxo, esportivos para com
 color: "#ff0000"
 icon: lucide-anchor
 taskIds:
-  - kfh5obe4mtvsvx5r
+  - "[[work/projects/self-paid/Cariocars/_tasks/new-task|New Task]]"
 parent: "[[finalizados_paid]]"
 customFields: []
 teamMembers:

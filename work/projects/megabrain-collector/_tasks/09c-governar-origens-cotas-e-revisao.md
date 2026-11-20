@@ -1,21 +1,28 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-security-retention-20260929"
-id: "cl-source-policy-quotas-20260929"
-title: "Governar origens, quotas e revisão de coleta"
-type: "subtask"
-status: "blocked"
-priority: "medium"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[09-seguranca-retencao-e-governanca-de-dados|P1/P2 — Fechar segurança, retenção e governança do acervo]]"
+id: cl-source-policy-quotas-20260929
+title: Governar origens, quotas e revisão de coleta
+type: subtask
+status: blocked
+priority: medium
 start: ""
 due: ""
 progress: 35
-assignees: ["[[pedro cezar]]"]
-tags: ["security", "data-governance", "retention", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - security
+  - data-governance
+  - retention
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["cl-source-coverage-map-20260929", "cl-discovery-policy-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T12:24:00-03:00"
+dependencies:
+  - "[[05a-mapear-cobertura-de-origens-e-formatos|Mapear cobertura de fontes, formatos e lacunas]]"
+  - "[[05b-validar-policy-discovery-crawl-e-limites|Validar policy de discovery/crawl e limites por origem]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T12:24:00-03:00
 ---
 
 # Governar origens, quotas e revisão de coleta

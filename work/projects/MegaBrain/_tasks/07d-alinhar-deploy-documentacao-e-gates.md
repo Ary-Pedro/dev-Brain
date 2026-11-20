@@ -1,21 +1,28 @@
 ---
 pm-task: true
-projectId: "344gtwckmtvrno5c"
-parentId: "mb-reliability-quality-audit-20260929"
-id: "mb-runtime-docs-release-20260929"
-title: "Alinhar deploy, documentação e gates de release"
-type: "subtask"
-status: "done"
-priority: "medium"
-start: "2026-10-02T11:30:00-03:00"
+projectId: "[[work/projects/MegaBrain/MegaBrain|MegaBrain]]"
+parentId: "[[07-confiabilidade-custo-auditoria-e-documentacao|P1/P2 — Controlar custo, velocidade, código morto e documentação]]"
+id: mb-runtime-docs-release-20260929
+title: Alinhar deploy, documentação e gates de release
+type: subtask
+status: done
+priority: medium
+start: 2026-10-02T11:30:00-03:00
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["arquitetura", "performance", "confiabilidade", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - arquitetura
+  - performance
+  - confiabilidade
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["mb-live-integration-smoke-20260929", "mb-provider-setup-ux-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T11:42:00-03:00"
+dependencies:
+  - "[[02a-validar-fronteira-das-apis-em-runtime|Validar fronteira das APIs em runtime]]"
+  - "[[01b-configurar-provedor-no-painel|Simplificar configuração de provedor no painel]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T11:42:00-03:00
 ---
 
 # Alinhar deploy, documentação e gates de release

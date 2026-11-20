@@ -1,21 +1,30 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: ""
-id: "cl-observability-slo-20260929"
-title: "P2 — Definir SLOs e observabilidade mínima útil"
-type: "task"
-status: "done"
-priority: "medium"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId:
+id: cl-observability-slo-20260929
+title: P2 — Definir SLOs e observabilidade mínima útil
+type: task
+status: done
+priority: medium
 start: ""
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["observability", "slo", "operations", "backlog-2026-09-29"]
-subtaskIds: ["cl-slo-definition-20260929", "cl-minimal-telemetry-20260929", "cl-operational-diagnostics-20260929", "cl-local-dashboard-hardening-20260929"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - observability
+  - slo
+  - operations
+  - backlog-2026-09-29
+subtaskIds:
+  - "[[08a-definir-slo-por-rota-e-fila|Definir SLO por API, worker e fila]]"
+  - "[[08b-escolher-telemetria-minima|Escolher telemetria mínima e decidir OTel/SigNoz]]"
+  - "[[08c-alertas-e-diagnostico-de-falhas|Fechar alertas e diagnóstico operacional acionável]]"
+  - "[[08d-dashboard-local-seguro-e-responsivo|Endurecer UX e segurança do dashboard local]]"
 dependencies: []
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T15:20:00-03:00"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T15:20:00-03:00
 ---
 
 # P2 — Definir SLOs e observabilidade mínima útil

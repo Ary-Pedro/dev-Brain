@@ -6,7 +6,7 @@ description: 100Hrs no projeto de games da faculdade unilasalle, onde desenvolvi
 color: "#8b72be"
 icon: lucide-alarm-clock-off
 taskIds:
-  - 3qtde2qgmtvtdz57
+  - "[[aerofobiavr|aerofobiaVR]]"
 parent: "[[finalizados_games]]"
 customFields: []
 teamMembers: []

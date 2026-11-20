@@ -1,6 +1,6 @@
 ---
 pm-task: true
-projectId: 3pm9jk24mtvrrmkl
+projectId: "[[megabrain-collector|megabrain-collector]]"
 parentId:
 id: collector-domains-e2e-20260923
 title: Paginar domínios e validar contratos da API
@@ -16,9 +16,9 @@ tags:
   - discovery
   - e2e
 subtaskIds:
-  - collector-domain-pagination-20260923
-  - collector-candidate-pagination-20260923
-  - collector-contract-e2e-20260923
+  - "[[paginar-domínios|Paginar inventário de domínios]]"
+  - "[[paginar-candidatos|Paginar candidatos para revisão]]"
+  - "[[validar-contrato-e2e|Validar contrato e fluxo ponta a ponta]]"
 dependencies: []
 createdAt: 2026-09-23T23:30:00-03:00
 updatedAt: 2026-09-24T12:55:52.293Z

@@ -1,21 +1,26 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-prevent-blockers-20261002"
-id: "cl-prev-integration-release-20261002"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[work/projects/megabrain-collector/_tasks/11-prevencao-de-impedimentos-recorrentes|P0 — Prevenção de impedimentos recorrentes (causas raiz dos bloqueios)]]"
+id: cl-prev-integration-release-20261002
 title: "Integração e release: unificar worktrees, runtime e árvore local; checklist de deploy"
-type: "subtask"
-status: "todo"
-priority: "high"
+type: subtask
+status: todo
+priority: high
 start: ""
 due: ""
 progress: 0
-assignees: ["[[pedro cezar]]"]
-tags: ["prevencao", "release", "git", "devops"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - prevencao
+  - release
+  - git
+  - devops
 subtaskIds: []
 dependencies: []
-createdAt: "2026-10-02T09:00:00-03:00"
-updatedAt: "2026-10-02T09:00:00-03:00"
+createdAt: 2026-10-02T09:00:00-03:00
+updatedAt: 2026-10-02T09:00:00-03:00
 ---
 
 # Integração e release: unificar worktrees, runtime e árvore local; checklist de deploy

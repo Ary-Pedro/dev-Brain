@@ -1,21 +1,27 @@
 ---
 pm-task: true
-projectId: "344gtwckmtvrno5c"
-parentId: "mb-audiovisual-mp4-20260929"
-id: "mb-media-capability-map-20260929"
-title: "Mapear capacidades de mídia e responsabilidade do composer"
-type: "subtask"
-status: "done"
-priority: "high"
+projectId: "[[work/projects/MegaBrain/MegaBrain|MegaBrain]]"
+parentId: "[[04-producao-audiovisual-ate-mp4|P1 — Fechar produção audiovisual real até MP4 validado]]"
+id: mb-media-capability-map-20260929
+title: Mapear capacidades de mídia e responsabilidade do composer
+type: subtask
+status: done
+priority: high
 start: ""
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["video", "midia", "mp4", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - video
+  - midia
+  - mp4
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["mb-provider-inventory-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T23:46:00-03:00"
+dependencies:
+  - "[[01a-inventariar-provedores-por-modalidade|Inventariar provedores e capacidades por modalidade]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-01T23:46:00-03:00
 ---
 
 # Mapear capacidades de mídia e responsabilidade do composer

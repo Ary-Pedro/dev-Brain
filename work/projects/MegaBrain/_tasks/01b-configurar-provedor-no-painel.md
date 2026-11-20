@@ -1,21 +1,27 @@
 ---
 pm-task: true
-projectId: "344gtwckmtvrno5c"
-parentId: "mb-provider-catalog-20260929"
-id: "mb-provider-setup-ux-20260929"
-title: "Simplificar configuração de provedor no painel"
-type: "subtask"
-status: "done"
-priority: "high"
-start: "2026-09-29"
+projectId: "[[work/projects/MegaBrain/MegaBrain|MegaBrain]]"
+parentId: "[[01-catalogo-provedores-e-configuracao|P1 — Catálogo e configuração clara de provedores por modalidade]]"
+id: mb-provider-setup-ux-20260929
+title: Simplificar configuração de provedor no painel
+type: subtask
+status: done
+priority: high
+start: 2026-09-29
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["provedores", "ux", "integracao", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - provedores
+  - ux
+  - integracao
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["mb-provider-inventory-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T23:51:00-03:00"
+dependencies:
+  - "[[01a-inventariar-provedores-por-modalidade|Inventariar provedores e capacidades por modalidade]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-01T23:51:00-03:00
 ---
 
 # Simplificar configuração de provedor no painel

@@ -1,21 +1,28 @@
 ---
 pm-task: true
-projectId: "344gtwckmtvrno5c"
-parentId: "mb-live-story-flow-20260929"
-id: "mb-gap-search-rewrite-20260929"
-title: "Fechar ciclo de lacuna, candidatos e reescrita"
-type: "subtask"
-status: "in-progress"
-priority: "high"
+projectId: "[[work/projects/MegaBrain/MegaBrain|MegaBrain]]"
+parentId: "[[p1-—-fechar-integração-real-collector-→-história-e-enriqueci|P1 — Fechar integração real Collector → história e enriquecimento]]"
+id: mb-gap-search-rewrite-20260929
+title: Fechar ciclo de lacuna, candidatos e reescrita
+type: subtask
+status: in-progress
+priority: high
 start: ""
 due: ""
 progress: 85
-assignees: ["[[pedro cezar]]"]
-tags: ["api", "historias", "collector", "e2e", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - api
+  - historias
+  - collector
+  - e2e
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["mb-real-group-synopsis-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T13:34:00-03:00"
+dependencies:
+  - "[[02b-gerar-e-auditar-agrupamento-real|Gerar e auditar agrupamento/sinopse com rota autorizada]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T13:34:00-03:00
 ---
 
 # Fechar ciclo de lacuna, candidatos e reescrita

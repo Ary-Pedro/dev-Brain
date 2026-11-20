@@ -1,22 +1,25 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "collector-operational-validation-20260924"
-id: "collector-controlled-crawl-validation-20260924"
-title: "Validar crawl controlado e limites"
-type: "subtask"
-status: "done"
-priority: "high"
-start: "2026-09-24"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[validar-limites-operacionais-e-exportar-diagnóstico|Validar limites operacionais e exportar diagnóstico]]"
+id: collector-controlled-crawl-validation-20260924
+title: Validar crawl controlado e limites
+type: subtask
+status: done
+priority: high
+start: 2026-09-24
 due: ""
 progress: 100
 assignees: []
-tags: [crawl, qa, limites]
+tags:
+  - crawl
+  - qa
+  - limites
 subtaskIds: []
 dependencies: []
-createdAt: "2026-09-24T00:00:00-03:00"
-updatedAt: "2026-09-24T09:10:00-03:00"
-completed: "2026-09-24"
+createdAt: 2026-09-24T00:00:00-03:00
+updatedAt: 2026-09-24T09:10:00-03:00
+completed: 2026-09-24
 ---
 
 Parent: [[validar-limites-operacionais-e-exportar-diagnostico|Validar limites operacionais e exportar diagnóstico]]

@@ -1,21 +1,29 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: ""
-id: "cl-discovery-coverage-20260929"
-title: "P2 — Ampliar cobertura com descoberta genérica e governada"
-type: "task"
-status: "blocked"
-priority: "medium"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId:
+id: cl-discovery-coverage-20260929
+title: P2 — Ampliar cobertura com descoberta genérica e governada
+type: task
+status: blocked
+priority: medium
 start: ""
 due: ""
 progress: 65
-assignees: ["[[pedro cezar]]"]
-tags: ["discovery", "sources", "governance", "backlog-2026-09-29"]
-subtaskIds: ["cl-source-coverage-map-20260929", "cl-discovery-policy-20260929", "cl-search-diversity-20260929"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - discovery
+  - sources
+  - governance
+  - backlog-2026-09-29
+subtaskIds:
+  - "[[05a-mapear-cobertura-de-origens-e-formatos|Mapear cobertura de fontes, formatos e lacunas]]"
+  - "[[05b-validar-policy-discovery-crawl-e-limites|Validar policy de discovery/crawl e limites por origem]]"
+  - "[[05c-pesquisa-variada-e-diversidade|Avaliar diversidade e eficácia das pesquisas exploratórias]]"
 dependencies: []
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T15:29:00-03:00"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T15:29:00-03:00
 ---
 
 # P2 — Ampliar cobertura com descoberta genérica e governada

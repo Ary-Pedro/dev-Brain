@@ -1,21 +1,27 @@
 ---
 pm-task: true
-projectId: "344gtwckmtvrno5c"
-parentId: "mb-reliability-quality-audit-20260929"
-id: "mb-cost-idempotency-20260929"
-title: "Limitar custo, duplicação e fan-out de geração"
-type: "subtask"
-status: "done"
-priority: "high"
+projectId: "[[work/projects/MegaBrain/MegaBrain|MegaBrain]]"
+parentId: "[[07-confiabilidade-custo-auditoria-e-documentacao|P1/P2 — Controlar custo, velocidade, código morto e documentação]]"
+id: mb-cost-idempotency-20260929
+title: Limitar custo, duplicação e fan-out de geração
+type: subtask
+status: done
+priority: high
 start: ""
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["arquitetura", "performance", "confiabilidade", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - arquitetura
+  - performance
+  - confiabilidade
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["mb-provider-cost-qualification-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T10:50:00-03:00"
+dependencies:
+  - "[[01c-custo-cotas-e-qualificacao-de-rotas|Exibir custo, cotas e qualificação real das rotas]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-01T10:50:00-03:00
 ---
 
 # Limitar custo, duplicação e fan-out de geração

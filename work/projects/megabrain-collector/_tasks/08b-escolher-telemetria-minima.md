@@ -1,21 +1,27 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-observability-slo-20260929"
-id: "cl-minimal-telemetry-20260929"
-title: "Escolher telemetria mínima e decidir OTel/SigNoz"
-type: "subtask"
-status: "done"
-priority: "medium"
-start: "2026-10-01"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[08-observabilidade-slo-e-diagnostico-operacional|P2 — Definir SLOs e observabilidade mínima útil]]"
+id: cl-minimal-telemetry-20260929
+title: Escolher telemetria mínima e decidir OTel/SigNoz
+type: subtask
+status: done
+priority: medium
+start: 2026-10-01
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["observability", "slo", "operations", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - observability
+  - slo
+  - operations
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["cl-slo-definition-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T23:33:00-03:00"
+dependencies:
+  - "[[08a-definir-slo-por-rota-e-fila|Definir SLO por API, worker e fila]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-01T23:33:00-03:00
 ---
 
 # Escolher telemetria mínima e decidir OTel/SigNoz

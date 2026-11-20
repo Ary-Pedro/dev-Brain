@@ -1,7 +1,7 @@
 ---
 pm-task: true
-projectId: 3lr4d144mu1rhrgp
-parentId: t0101mu2v0201
+projectId: "[[TCC|TCC — Engenharia Criptográfica]]"
+parentId: "[[0.1-—-problema-da-aplicação|0.1 — Problema da aplicação]]"
 id: d2kzo1f8mu5sdp1p
 title: "Segurança tem relação direta com arquitetura. a ideia central é : A era da IA, falta de processos e segurança. Usuario perdeu a confiança em plataformas online"
 type: subtask

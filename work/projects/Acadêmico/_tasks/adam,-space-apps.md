@@ -1,6 +1,6 @@
 ---
 pm-task: true
-projectId: 1sc94acnmtvttsho
+projectId: "[[Acadêmico|Acadêmico]]"
 parentId:
 id: uc9o1mslmtvu3hyu
 title: adam, SPACE APPS

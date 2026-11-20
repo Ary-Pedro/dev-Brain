@@ -1,16 +1,19 @@
 ---
 pm-project: true
-id: "ndn45oc7mtvsevmi"
-title: "Portfolio"
-description: "Tudo sobre min\n"
+id: ndn45oc7mtvsevmi
+title: Portfolio
+description: |
+  Tudo sobre min
 color: "#8b72be"
-icon: "lucide-person-standing"
-taskIds: ["a9fva1vamtvuakx0"]
+icon: lucide-person-standing
+taskIds:
+  - "[[linkedin|Linkedin]]"
 customFields: []
-teamMembers: ["[[pedro cezar]]"]
+teamMembers:
+  - "[[pedro cezar]]"
 savedViews: []
-createdAt: "2026-09-10T17:14:32.729Z"
-updatedAt: "2026-09-10T18:29:09.896Z"
+createdAt: 2026-09-10T17:14:32.729Z
+updatedAt: 2026-09-10T18:29:09.896Z
 ---
 
 # lucide-person-standing Portfolio

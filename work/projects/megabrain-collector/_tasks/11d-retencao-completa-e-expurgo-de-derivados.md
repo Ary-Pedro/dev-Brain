@@ -1,21 +1,26 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-prevent-blockers-20261002"
-id: "cl-prev-retention-completeness-20261002"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[work/projects/megabrain-collector/_tasks/11-prevencao-de-impedimentos-recorrentes|P0 — Prevenção de impedimentos recorrentes (causas raiz dos bloqueios)]]"
+id: cl-prev-retention-completeness-20261002
 title: "Fechar retenção: prazo padrão, texto integral em research_materials e janela de expiração de 23/10"
-type: "subtask"
-status: "todo"
-priority: "high"
+type: subtask
+status: todo
+priority: high
 start: ""
 due: ""
 progress: 0
-assignees: ["[[pedro cezar]]"]
-tags: ["prevencao", "seguranca", "retencao", "lgpd"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - prevencao
+  - seguranca
+  - retencao
+  - lgpd
 subtaskIds: []
 dependencies: []
-createdAt: "2026-10-02T09:00:00-03:00"
-updatedAt: "2026-10-02T09:00:00-03:00"
+createdAt: 2026-10-02T09:00:00-03:00
+updatedAt: 2026-10-02T09:00:00-03:00
 ---
 
 # Fechar retenção: prazo padrão, texto integral em research_materials e janela de expiração de 23/10

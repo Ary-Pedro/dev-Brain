@@ -1,7 +1,7 @@
 ---
 pm-task: true
-projectId: 3lr4d144mu1rhrgp
-parentId: t0102mu2v0202
+projectId: "[[TCC|TCC — Engenharia Criptográfica]]"
+parentId: "[[0.2-—-perfil-dos-usuários|0.2 — Perfil dos usuários]]"
 id: vrtaiemjmu5szme1
 title: imaginei 3 paginas simples, uma rolagem infinita informando padrões de segurança e arquitetura. uma informativa referente a finalidade do projeto(pode ser um rodapé tbm) e uma com um exemplo pratico a pessoa manda um prompt ou anexa um projeto e sofre uma review o mesmo com base no texto base do estudo que vai servir de regua
 type: subtask

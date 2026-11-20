@@ -1,21 +1,28 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-runtime-data-release-20260929"
-id: "cl-cross-service-readiness-20260929"
-title: "Validar readiness cruzada Collector ↔ MegaBrain"
-type: "subtask"
-status: "done"
-priority: "high"
-start: "2026-09-30"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[p1-—-restabelecer-evidência-de-runtime,-dados-e-release|P1 — Restabelecer evidência de runtime, dados e release]]"
+id: cl-cross-service-readiness-20260929
+title: Validar readiness cruzada Collector ↔ MegaBrain
+type: subtask
+status: done
+priority: high
+start: 2026-09-30
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["runtime", "dba", "release", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - runtime
+  - dba
+  - release
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["cl-current-runtime-baseline-20260929", "cl-migration-backup-rollback-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-09-30T21:23:26-03:00"
+dependencies:
+  - "[[01a-levantar-runtime-e-banco-atuais|Levantar runtime e banco reais em modo seguro]]"
+  - "[[01b-aplicar-migrations-e-ensaiar-rollback|Aplicar migrations aditivas e ensaiar backup/restore/rollback]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-09-30T21:23:26-03:00
 ---
 
 # Validar readiness cruzada Collector ↔ MegaBrain

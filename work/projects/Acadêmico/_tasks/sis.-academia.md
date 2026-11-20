@@ -1,6 +1,6 @@
 ---
 pm-task: true
-projectId: 1sc94acnmtvttsho
+projectId: "[[Acadêmico|Acadêmico]]"
 parentId:
 id: g6bqglecmtvu094t
 title: Sis. academia

@@ -1,6 +1,6 @@
 ---
 pm-task: true
-projectId: 3lr4d144mu1rhrgp
+projectId: "[[TCC|TCC — Engenharia Criptográfica]]"
 parentId:
 id: fase-2-design
 title: Fase 2 — Design e Arquitetura
@@ -14,15 +14,15 @@ assignees:
   - "[[pedro cezar]]"
 tags: []
 subtaskIds:
-  - t0113mu2v0213
-  - t0114mu2v0214
-  - t0115mu2v0215
-  - t0116mu2v0216
-  - t0117mu2v0217
-  - t0118mu2v0218
-  - t0119mu2v0219
+  - "[[subtask-fase-2-design-2.1|2.1 — Modelagem de dados]]"
+  - "[[subtask-fase-2-design-2.2|2.2 — Arquitetura do sistema]]"
+  - "[[2.3-—-protocolos-de-segurança-web|2.3 — Protocolos de segurança web]]"
+  - "[[subtask-fase-2-design-2.4|2.4 — Fluxo de autenticação]]"
+  - "[[2.5-—-design-de-interface|2.5 — Design de interface]]"
+  - "[[subtask-fase-2-design-2.6|2.6 — Plano de criptografia]]"
+  - "[[subtask-fase-2-design-2.7|2.7 — Contratos de API]]"
 dependencies:
-  - fase-1-fundamentacao
+  - "[[fase-1-—-fundamentação-teórica|Fase 1 — Fundamentação Teórica]]"
 createdAt: 2026-09-15T00:00:00.000Z
 updatedAt: 2026-09-17T22:58:02.682Z
 ---

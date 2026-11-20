@@ -1,21 +1,27 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-api-contract-integration-20260929"
-id: "cl-api-contract-runtime-20260929"
-title: "Validar endpoints, auth scopes, paginação e erros"
-type: "subtask"
-status: "done"
-priority: "high"
-start: "2026-09-30"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[02-contrato-api-e-integracao-editorial|P1 — Garantir contrato de API claro e confiável para MegaBrain]]"
+id: cl-api-contract-runtime-20260929
+title: Validar endpoints, auth scopes, paginação e erros
+type: subtask
+status: done
+priority: high
+start: 2026-09-30
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["api", "integracao", "contratos", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - api
+  - integracao
+  - contratos
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["cl-cross-service-readiness-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T12:30:00-03:00"
+dependencies:
+  - "[[01c-readiness-e-smoke-cruzado|Validar readiness cruzada Collector ↔ MegaBrain]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-01T12:30:00-03:00
 ---
 
 # Validar endpoints, auth scopes, paginação e erros

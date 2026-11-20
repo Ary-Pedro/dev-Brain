@@ -23,6 +23,8 @@ tags: [meta, graph, moc]
 | meudinheiro-v2 | 653 | 1348 | 43 | [[meudinheiro-v2-grafo\|meudinheiro-v2]] |
 | megabrain | 1929 | 4353 | 146 | [[megabrain-grafo\|megabrain]] |
 
+Grafo local adicional, fora do `build-all.sh` e do grafo global: [[portfolio-grafo|Portfolio]] — 527 nós, 1.053 arestas e 54 comunidades.
+
 **Grafo global cross-repo:** `graph/devspace-merged.json` — **35903 nós · 61180 arestas** (merge de 4 repos).
 
 > Composição por repo: mailerweb-panel-v2 (32490) + megabrain (1929) + mailerweb-portal (831) + meudinheiro-v2 (653).

@@ -1,21 +1,26 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-security-retention-20260929"
-id: "cl-auth-security-audit-20260929"
-title: "Auditar auth, escopos, segredos e egress"
-type: "subtask"
-status: "done"
-priority: "high"
-start: "2026-09-30T23:45:42-03:00"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[09-seguranca-retencao-e-governanca-de-dados|P1/P2 — Fechar segurança, retenção e governança do acervo]]"
+id: cl-auth-security-audit-20260929
+title: Auditar auth, escopos, segredos e egress
+type: subtask
+status: done
+priority: high
+start: 2026-09-30T23:45:42-03:00
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["security", "data-governance", "retention", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - security
+  - data-governance
+  - retention
+  - backlog-2026-09-29
 subtaskIds: []
 dependencies: []
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T02:10:00-03:00"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-01T02:10:00-03:00
 ---
 
 # Auditar auth, escopos, segredos e egress

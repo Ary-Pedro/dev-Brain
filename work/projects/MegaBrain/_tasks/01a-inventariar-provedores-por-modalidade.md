@@ -1,21 +1,26 @@
 ---
 pm-task: true
-projectId: "344gtwckmtvrno5c"
-parentId: "mb-provider-catalog-20260929"
-id: "mb-provider-inventory-20260929"
-title: "Inventariar provedores e capacidades por modalidade"
-type: "subtask"
-status: "done"
-priority: "high"
-start: "2026-09-29"
+projectId: "[[work/projects/MegaBrain/MegaBrain|MegaBrain]]"
+parentId: "[[01-catalogo-provedores-e-configuracao|P1 — Catálogo e configuração clara de provedores por modalidade]]"
+id: mb-provider-inventory-20260929
+title: Inventariar provedores e capacidades por modalidade
+type: subtask
+status: done
+priority: high
+start: 2026-09-29
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["provedores", "ux", "integracao", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - provedores
+  - ux
+  - integracao
+  - backlog-2026-09-29
 subtaskIds: []
 dependencies: []
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T11:55:00-03:00"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-01T11:55:00-03:00
 ---
 
 # Inventariar provedores e capacidades por modalidade

@@ -1,21 +1,28 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-optional-projections-p9-20260929"
-id: "cl-graph-cache-measurement-20260929"
-title: "Medir necessidade real de grafo e cache"
-type: "subtask"
-status: "done"
-priority: "low"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[10-projecoes-vetoriais-grafo-cache|P9 — Prototipar projeções opcionais sem tocar a fonte da verdade]]"
+id: cl-graph-cache-measurement-20260929
+title: Medir necessidade real de grafo e cache
+type: subtask
+status: done
+priority: low
 start: ""
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["graph", "cache", "performance", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - graph
+  - cache
+  - performance
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["cl-worker-performance-audit-20260929", "cl-projection-contract-20260929"]
-createdAt: "2026-09-29T13:47:00-03:00"
-updatedAt: "2026-10-02T15:29:00-03:00"
+dependencies:
+  - "[[07c-medir-workers-e-performance-de-banco|Medir gargalos de workers, filas e banco]]"
+  - "[[10a-contrato-de-projecoes-e-selecao-vetorial|Definir contrato, ciclo de vida e opções do protótipo]]"
+createdAt: 2026-09-29T13:47:00-03:00
+updatedAt: 2026-10-02T15:29:00-03:00
 ---
 
 # Medir necessidade real de grafo e cache

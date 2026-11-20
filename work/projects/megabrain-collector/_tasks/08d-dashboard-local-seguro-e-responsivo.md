@@ -1,22 +1,28 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-observability-slo-20260929"
-id: "cl-local-dashboard-hardening-20260929"
-title: "Endurecer UX e segurança do dashboard local"
-type: "subtask"
-status: "done"
-priority: "high"
-start: "2026-09-29"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId:
+id: cl-local-dashboard-hardening-20260929
+title: Endurecer UX e segurança do dashboard local
+type: subtask
+status: done
+priority: high
+start: 2026-09-29
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["dashboard", "ux", "security", "operations", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - dashboard
+  - ux
+  - security
+  - operations
+  - backlog-2026-09-29
 subtaskIds: []
 dependencies: []
-createdAt: "2026-09-29T14:52:00-03:00"
-updatedAt: "2026-09-29T14:52:00-03:00"
-completed: "2026-09-29"
+createdAt: 2026-09-29T14:52:00-03:00
+updatedAt: 2026-09-29T14:52:00-03:00
+completed: 2026-09-29
 ---
 
 # Endurecer UX e segurança do dashboard local

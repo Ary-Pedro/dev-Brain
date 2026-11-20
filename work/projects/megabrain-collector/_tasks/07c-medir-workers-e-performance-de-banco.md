@@ -1,21 +1,28 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-architecture-code-performance-20260929"
-id: "cl-worker-performance-audit-20260929"
-title: "Medir gargalos de workers, filas e banco"
-type: "subtask"
-status: "blocked"
-priority: "medium"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[07-arquitetura-codigo-performance-e-documentacao-tecnica|P2 — Reauditar arquitetura, código morto e gargalos com evidência atual]]"
+id: cl-worker-performance-audit-20260929
+title: Medir gargalos de workers, filas e banco
+type: subtask
+status: blocked
+priority: medium
 start: ""
 due: ""
 progress: 85
-assignees: ["[[pedro cezar]]"]
-tags: ["arquitetura", "performance", "maintainability", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - arquitetura
+  - performance
+  - maintainability
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["cl-current-runtime-baseline-20260929", "cl-refresh-makesure-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T07:13:00-03:00"
+dependencies:
+  - "[[01a-levantar-runtime-e-banco-atuais|Levantar runtime e banco reais em modo seguro]]"
+  - "[[07a-atualizar-makesure-e-diagramas-do-codigo|Atualizar Makesure/C4 a partir do código e do runtime atuais]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T07:13:00-03:00
 ---
 
 # Medir gargalos de workers, filas e banco

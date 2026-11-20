@@ -1,21 +1,27 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-data-quality-20260929"
-id: "cl-quality-dashboard-20260929"
-title: "Produzir relatório operacional de qualidade do acervo"
-type: "subtask"
-status: "done"
-priority: "medium"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[04-qualidade-e-medicao-de-dados-reais|P1/P2 — Medir qualidade, frescor e cobertura do conhecimento real]]"
+id: cl-quality-dashboard-20260929
+title: Produzir relatório operacional de qualidade do acervo
+type: subtask
+status: done
+priority: medium
 start: ""
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["quality", "data", "freshness", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - quality
+  - data
+  - freshness
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["cl-quality-thresholds-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T03:36:00-03:00"
+dependencies:
+  - "[[04b-definir-limiares-de-qualidade-e-cobertura|Definir limiares de qualidade e cobertura]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T03:36:00-03:00
 ---
 
 # Produzir relatório operacional de qualidade do acervo

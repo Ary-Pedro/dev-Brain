@@ -1,6 +1,6 @@
 ---
 pm-task: true
-projectId: 3gwdj9jkmtvsjkoa
+projectId: "[[labs - naty|labs - naty]]"
 parentId:
 id: naty-verify-e2e
 title: E2E — todas as fotos do todo presentes + amplitudes 4x-100x por lâmina
@@ -15,10 +15,10 @@ tags:
   - labs-naty
 subtaskIds: []
 dependencies:
-  - naty-fix-header
-  - naty-fix-footer
-  - naty-fix-mag4x
-  - naty-fix-lovable
+  - '[[fix-header-remove-eic-subtitle|Remover subtítulo "EIC • Ciência interativa" do header]]'
+  - '[[fix-footer-remove-prototipo|Remover "Protótipo navegável" do footer]]'
+  - "[[fix-default-magnification-4x|Objetiva inicial sempre 4x (nunca entrar direto em 40x)]]"
+  - "[[fix-lovable-meta-cleanup|Limpar resíduos Lovable (meta tags + badge)]]"
 createdAt: 2026-09-11T00:00:00.000Z
 updatedAt: 2026-09-11T00:00:00.000Z
 customFields:

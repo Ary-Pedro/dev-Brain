@@ -1,21 +1,26 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-runtime-data-release-20260929"
-id: "cl-current-runtime-baseline-20260929"
-title: "Levantar runtime e banco reais em modo seguro"
-type: "subtask"
-status: "done"
-priority: "high"
-start: "2026-09-30"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[p1-—-restabelecer-evidência-de-runtime,-dados-e-release|P1 — Restabelecer evidência de runtime, dados e release]]"
+id: cl-current-runtime-baseline-20260929
+title: Levantar runtime e banco reais em modo seguro
+type: subtask
+status: done
+priority: high
+start: 2026-09-30
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["runtime", "dba", "release", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - runtime
+  - dba
+  - release
+  - backlog-2026-09-29
 subtaskIds: []
 dependencies: []
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T23:31:10-03:00"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-01T23:31:10-03:00
 ---
 
 # Levantar runtime e banco reais em modo seguro

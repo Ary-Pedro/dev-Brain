@@ -1,6 +1,6 @@
 ---
 pm-task: true
-projectId: 3gwdj9jkmtvsjkoa
+projectId: "[[labs - naty|labs - naty]]"
 parentId:
 id: naty-fix-padrao-40x
 title: Padronizar legenda só a partir de 40x (tecidos + sistemas + esfregaço)

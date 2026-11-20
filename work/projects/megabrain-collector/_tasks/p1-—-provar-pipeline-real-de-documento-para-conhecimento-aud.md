@@ -1,21 +1,30 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
+projectId: "[[megabrain-collector|megabrain-collector]]"
 parentId:
-id: "cl-knowledge-pipeline-20260929"
-title: "P1 — Provar pipeline real de documento para conhecimento auditável"
-type: "task"
-status: "blocked"
-priority: "high"
+id: cl-knowledge-pipeline-20260929
+title: P1 — Provar pipeline real de documento para conhecimento auditável
+type: task
+status: blocked
+priority: high
 start: ""
 due: ""
 progress: 25
-assignees: ["[[pedro cezar]]"]
-tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
-subtaskIds: ["cl-extractor-status-reconcile-20260929", "cl-real-knowledge-batch-20260929", "cl-human-entity-review-20260929", "cl-relation-semantics-20260929"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - knowledge
+  - dados
+  - extracao
+  - backlog-2026-09-29
+subtaskIds:
+  - "[[03a-reconciliar-extractor-worker-e-documentacao|Reconciliar estado de extractor, worker e documentação]]"
+  - "[[03b-materializar-lote-real-com-evidencias|Materializar lote real autorizado com evidências]]"
+  - "[[03c-revisao-humana-de-resolucao-de-entidades|Fechar revisão humana de resolução de entidades]]"
+  - "[[decidir-semântica-de-atualização-temporal-de-claims|Decidir semântica de atualização temporal de claims]]"
 dependencies: []
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T11:52:00-03:00"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T11:52:00-03:00
 ---
 
 # P1 — Provar pipeline real de documento para conhecimento auditável

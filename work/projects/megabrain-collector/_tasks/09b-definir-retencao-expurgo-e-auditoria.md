@@ -1,21 +1,27 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-security-retention-20260929"
-id: "cl-retention-erasure-20260929"
-title: "Definir retenção, expurgo e auditoria de dados"
-type: "subtask"
-status: "blocked"
-priority: "medium"
-start: "2026-10-01"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[09-seguranca-retencao-e-governanca-de-dados|P1/P2 — Fechar segurança, retenção e governança do acervo]]"
+id: cl-retention-erasure-20260929
+title: Definir retenção, expurgo e auditoria de dados
+type: subtask
+status: blocked
+priority: medium
+start: 2026-10-01
 due: ""
 progress: 60
-assignees: ["[[pedro cezar]]"]
-tags: ["security", "data-governance", "retention", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - security
+  - data-governance
+  - retention
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["cl-migration-backup-rollback-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T16:40:00-03:00"
+dependencies:
+  - "[[01b-aplicar-migrations-e-ensaiar-rollback|Aplicar migrations aditivas e ensaiar backup/restore/rollback]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-01T16:40:00-03:00
 ---
 
 # Definir retenção, expurgo e auditoria de dados

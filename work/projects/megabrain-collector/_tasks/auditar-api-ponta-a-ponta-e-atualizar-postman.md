@@ -1,6 +1,6 @@
 ---
 pm-task: true
-projectId: 3pm9jk24mtvrrmkl
+projectId: "[[megabrain-collector|megabrain-collector]]"
 parentId:
 id: collector-api-e2e-postman-20260923
 title: Auditar API ponta a ponta e atualizar Postman
@@ -17,9 +17,9 @@ tags:
   - docs
   - postman
 subtaskIds:
-  - collector-api-contract-audit-20260923
-  - collector-api-e2e-audit-20260923
-  - collector-postman-update-20260923
+  - "[[auditar-contratos-api|Auditar promessas e textos da API]]"
+  - "[[validar-fluxos-ponta-a-ponta-da-api|Validar fluxos ponta a ponta da API]]"
+  - "[[atualizar-coleção-postman|Atualizar coleção Postman]]"
 dependencies: []
 createdAt: 2026-09-23T23:50:00-03:00
 updatedAt: 2026-09-24T03:17:56.952Z

@@ -1,21 +1,28 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-api-contract-integration-20260929"
-id: "cl-knowledge-query-contract-20260929"
-title: "Fechar contrato de consulta com evidências, limites e lacunas"
-type: "subtask"
-status: "blocked"
-priority: "high"
-start: "2026-10-01"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[02-contrato-api-e-integracao-editorial|P1 — Garantir contrato de API claro e confiável para MegaBrain]]"
+id: cl-knowledge-query-contract-20260929
+title: Fechar contrato de consulta com evidências, limites e lacunas
+type: subtask
+status: blocked
+priority: high
+start: 2026-10-01
 due: ""
 progress: 75
-assignees: ["[[pedro cezar]]"]
-tags: ["api", "knowledge", "provenance", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - api
+  - knowledge
+  - provenance
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["cl-api-contract-runtime-20260929", "cl-real-knowledge-batch-20260929"]
-createdAt: "2026-09-29T13:47:00-03:00"
-updatedAt: "2026-10-02T01:24:00-03:00"
+dependencies:
+  - "[[02a-validar-endpoints-escopos-e-paginacao|Validar endpoints, auth scopes, paginação e erros]]"
+  - "[[03b-materializar-lote-real-com-evidencias|Materializar lote real autorizado com evidências]]"
+createdAt: 2026-09-29T13:47:00-03:00
+updatedAt: 2026-10-02T01:24:00-03:00
 ---
 
 # Fechar contrato de consulta de conhecimento

@@ -1,21 +1,29 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-optional-projections-p9-20260929"
-id: "cl-projection-go-no-go-20260929"
-title: "Registrar decisão go/no-go, adoção ou adiamento"
-type: "subtask"
-status: "blocked"
-priority: "medium"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[10-projecoes-vetoriais-grafo-cache|P9 — Prototipar projeções opcionais sem tocar a fonte da verdade]]"
+id: cl-projection-go-no-go-20260929
+title: Registrar decisão go/no-go, adoção ou adiamento
+type: subtask
+status: blocked
+priority: medium
 start: ""
 due: ""
 progress: 20
-assignees: ["[[pedro cezar]]"]
-tags: ["architecture", "adr", "release", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - architecture
+  - adr
+  - release
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["cl-vector-real-benchmark-20260929", "cl-graph-cache-measurement-20260929", "cl-migration-backup-rollback-20260929"]
-createdAt: "2026-09-29T13:47:00-03:00"
-updatedAt: "2026-10-02T15:27:00-03:00"
+dependencies:
+  - "[[10b-benchmark-vetorial-com-conhecimento-real|Benchmark vetorial com conhecimento real autorizado]]"
+  - "[[10c-medicao-grafo-e-cache|Medir necessidade real de grafo e cache]]"
+  - "[[01b-aplicar-migrations-e-ensaiar-rollback|Aplicar migrations aditivas e ensaiar backup/restore/rollback]]"
+createdAt: 2026-09-29T13:47:00-03:00
+updatedAt: 2026-10-02T15:27:00-03:00
 ---
 
 # Registrar decisão go/no-go, adoção ou adiamento

@@ -1,21 +1,25 @@
 ---
 pm-task: true
-projectId: "344gtwckmtvrno5c"
-parentId: "mb-prevent-blockers-20261002"
-id: "mb-prev-content-modes-runtime-20261002"
-title: "Modos de conteúdo (notícias, vlog, coletânea) no runtime, não só em especificação"
-type: "subtask"
-status: "todo"
-priority: "medium"
+projectId: "[[work/projects/MegaBrain/MegaBrain|MegaBrain]]"
+parentId: "[[work/projects/MegaBrain/_tasks/11-prevencao-de-impedimentos-recorrentes|P0 — Prevenção de impedimentos recorrentes (causas raiz dos bloqueios)]]"
+id: mb-prev-content-modes-runtime-20261002
+title: Modos de conteúdo (notícias, vlog, coletânea) no runtime, não só em especificação
+type: subtask
+status: todo
+priority: medium
 start: ""
 due: ""
 progress: 0
-assignees: ["[[pedro cezar]]"]
-tags: ["prevencao", "produto", "modos"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - prevencao
+  - produto
+  - modos
 subtaskIds: []
 dependencies: []
-createdAt: "2026-10-02T09:10:00-03:00"
-updatedAt: "2026-10-02T09:10:00-03:00"
+createdAt: 2026-10-02T09:10:00-03:00
+updatedAt: 2026-10-02T09:10:00-03:00
 ---
 
 # Modos de conteúdo (notícias, vlog, coletânea) no runtime, não só em especificação

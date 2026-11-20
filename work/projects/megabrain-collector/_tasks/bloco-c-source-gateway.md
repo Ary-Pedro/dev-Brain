@@ -1,22 +1,26 @@
 ---
 pm-task: true
-projectId: 3pm9jk24mtvrrmkl
+projectId: "[[megabrain-collector|megabrain-collector]]"
 parentId:
 id: collector-source-gateway-20260924
-title: "Bloco C — SourceGateway (HN/Wikipedia como implementações do contrato)"
+title: Bloco C — SourceGateway (HN/Wikipedia como implementações do contrato)
 type: task
 status: done
 priority: medium
-start: "2026-09-24"
+start: 2026-09-24
 due: ""
 progress: 100
 assignees: []
-tags: ["arquitetura", "gateway", "refactor"]
+tags:
+  - arquitetura
+  - gateway
+  - refactor
 subtaskIds: []
-dependencies: ["collector-knowledge-extraction-pipeline-20260924"]
-createdAt: "2026-09-24T14:50:00-03:00"
-updatedAt: "2026-09-24T14:55:00-03:00"
-completed: "2026-09-24"
+dependencies:
+  - "[[bloco-b-pipeline-coleta-para-conhecimento|Bloco B — pipeline automático documento → claim/evidência]]"
+createdAt: 2026-09-24T14:50:00-03:00
+updatedAt: 2026-09-24T14:55:00-03:00
+completed: 2026-09-24
 ---
 
 Project: [[megabrain-collector|megabrain-collector]]

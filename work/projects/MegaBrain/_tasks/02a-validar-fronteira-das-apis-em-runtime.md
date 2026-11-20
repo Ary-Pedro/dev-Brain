@@ -1,21 +1,27 @@
 ---
 pm-task: true
-projectId: "344gtwckmtvrno5c"
-parentId: "mb-live-story-flow-20260929"
-id: "mb-live-integration-smoke-20260929"
-title: "Validar fronteira das APIs em runtime"
-type: "subtask"
-status: "done"
-priority: "high"
+projectId: "[[work/projects/MegaBrain/MegaBrain|MegaBrain]]"
+parentId: "[[p1-—-fechar-integração-real-collector-→-história-e-enriqueci|P1 — Fechar integração real Collector → história e enriquecimento]]"
+id: mb-live-integration-smoke-20260929
+title: Validar fronteira das APIs em runtime
+type: subtask
+status: done
+priority: high
 start: ""
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["api", "historias", "collector", "e2e", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - api
+  - historias
+  - collector
+  - e2e
+  - backlog-2026-09-29
 subtaskIds: []
 dependencies: []
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T23:24:00-03:00"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-01T23:24:00-03:00
 ---
 
 # Validar fronteira das APIs em runtime

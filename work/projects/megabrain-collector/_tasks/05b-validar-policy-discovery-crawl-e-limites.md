@@ -1,21 +1,27 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-discovery-coverage-20260929"
-id: "cl-discovery-policy-20260929"
-title: "Validar policy de discovery/crawl e limites por origem"
-type: "subtask"
-status: "blocked"
-priority: "medium"
-start: "2026-10-01"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[05-discovery-cobertura-e-politica-de-origens|P2 — Ampliar cobertura com descoberta genérica e governada]]"
+id: cl-discovery-policy-20260929
+title: Validar policy de discovery/crawl e limites por origem
+type: subtask
+status: blocked
+priority: medium
+start: 2026-10-01
 due: ""
 progress: 70
-assignees: ["[[pedro cezar]]"]
-tags: ["discovery", "sources", "governance", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - discovery
+  - sources
+  - governance
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["cl-source-coverage-map-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T11:40:00-03:00"
+dependencies:
+  - "[[05a-mapear-cobertura-de-origens-e-formatos|Mapear cobertura de fontes, formatos e lacunas]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-01T11:40:00-03:00
 ---
 
 # Validar policy de discovery/crawl e limites por origem

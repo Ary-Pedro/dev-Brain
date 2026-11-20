@@ -1,21 +1,29 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: ""
-id: "cl-idempotency-freshness-20260929"
-title: "P1/P2 — Fechar idempotência, retry e política de freshness"
-type: "task"
-status: "blocked"
-priority: "high"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId:
+id: cl-idempotency-freshness-20260929
+title: P1/P2 — Fechar idempotência, retry e política de freshness
+type: task
+status: blocked
+priority: high
 start: ""
 due: ""
 progress: 25
-assignees: ["[[pedro cezar]]"]
-tags: ["jobs", "idempotencia", "freshness", "backlog-2026-09-29"]
-subtaskIds: ["cl-job-idempotency-20260929", "cl-freshness-policy-20260929", "cl-research-reevaluation-20260929"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - jobs
+  - idempotencia
+  - freshness
+  - backlog-2026-09-29
+subtaskIds:
+  - "[[06a-garantir-idempotencia-de-jobs-e-retries|Garantir idempotência dos dois fluxos de jobs]]"
+  - "[[06b-politica-de-freshness-e-limites-de-custo|Definir política de freshness antes de agendar revisão]]"
+  - "[[06c-fechar-reavaliacao-de-lacuna-apos-extracao|Provar reavaliação de lacuna após materialização]]"
 dependencies: []
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T12:13:00-03:00"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T12:13:00-03:00
 ---
 
 # P1/P2 — Fechar idempotência, retry e política de freshness

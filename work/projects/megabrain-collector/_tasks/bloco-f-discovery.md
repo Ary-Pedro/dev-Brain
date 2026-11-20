@@ -1,22 +1,26 @@
 ---
 pm-task: true
-projectId: 3pm9jk24mtvrrmkl
+projectId: "[[megabrain-collector|megabrain-collector]]"
 parentId:
 id: collector-discovery-gap-priority-20260924
-title: "Bloco F — Discovery (parar de maximizar URLs, priorizar ganho de conhecimento)"
+title: Bloco F — Discovery (parar de maximizar URLs, priorizar ganho de conhecimento)
 type: task
 status: done
 priority: medium
-start: "2026-09-24"
+start: 2026-09-24
 due: ""
 progress: 100
 assignees: []
-tags: ["arquitetura", "discovery", "refactor"]
+tags:
+  - arquitetura
+  - discovery
+  - refactor
 subtaskIds: []
-dependencies: ["collector-quality-framework-20260924"]
-createdAt: "2026-09-24T18:35:00-03:00"
-updatedAt: "2026-09-24T18:45:00-03:00"
-completed: "2026-09-24"
+dependencies:
+  - "[[bloco-e-quality|Bloco E — Quality (ExtractionQuality como parte do dado e do controle de fluxo)]]"
+createdAt: 2026-09-24T18:35:00-03:00
+updatedAt: 2026-09-24T18:45:00-03:00
+completed: 2026-09-24
 ---
 
 Project: [[megabrain-collector|megabrain-collector]]

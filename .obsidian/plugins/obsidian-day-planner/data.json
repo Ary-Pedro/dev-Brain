@@ -27,7 +27,7 @@
   "showSubtasksInTaskBlocks": true,
   "icals": [],
   "colorOverrides": [],
-  "releaseNotes": false,
+  "releaseNotes": true,
   "taskStatusOnCreation": " ",
   "eventFormatOnCreation": "task",
   "sortTasksInPlanAfterEdit": false,
@@ -37,7 +37,5 @@
   "timelineColumns": {
     "planner": true,
     "timeTracker": false
-  },
-  "showUncheduledTasks": true,
-  "showTimelineInSidebar": true
+  }
 }

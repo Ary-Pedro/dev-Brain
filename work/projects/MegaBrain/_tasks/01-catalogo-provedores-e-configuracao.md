@@ -1,21 +1,29 @@
 ---
 pm-task: true
-projectId: "344gtwckmtvrno5c"
-parentId: ""
-id: "mb-provider-catalog-20260929"
-title: "P1 — Catálogo e configuração clara de provedores por modalidade"
-type: "task"
-status: "blocked"
-priority: "high"
-start: "2026-09-29"
+projectId: "[[work/projects/MegaBrain/MegaBrain|MegaBrain]]"
+parentId:
+id: mb-provider-catalog-20260929
+title: P1 — Catálogo e configuração clara de provedores por modalidade
+type: task
+status: blocked
+priority: high
+start: 2026-09-29
 due: ""
 progress: 60
-assignees: ["[[pedro cezar]]"]
-tags: ["provedores", "ux", "integracao", "backlog-2026-09-29"]
-subtaskIds: ["mb-provider-inventory-20260929", "mb-provider-setup-ux-20260929", "mb-provider-cost-qualification-20260929"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - provedores
+  - ux
+  - integracao
+  - backlog-2026-09-29
+subtaskIds:
+  - "[[01a-inventariar-provedores-por-modalidade|Inventariar provedores e capacidades por modalidade]]"
+  - "[[01b-configurar-provedor-no-painel|Simplificar configuração de provedor no painel]]"
+  - "[[01c-custo-cotas-e-qualificacao-de-rotas|Exibir custo, cotas e qualificação real das rotas]]"
 dependencies: []
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T04:02:00-03:00"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T04:02:00-03:00
 ---
 
 # P1 — Catálogo e configuração clara de provedores por modalidade

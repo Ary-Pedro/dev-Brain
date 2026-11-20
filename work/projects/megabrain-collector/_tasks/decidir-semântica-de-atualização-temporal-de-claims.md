@@ -1,21 +1,27 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-knowledge-pipeline-20260929"
-id: "cl-relation-semantics-20260929"
-title: "Decidir semântica de atualização temporal de claims"
-type: "subtask"
-status: "blocked"
-priority: "medium"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[p1-—-provar-pipeline-real-de-documento-para-conhecimento-aud|P1 — Provar pipeline real de documento para conhecimento auditável]]"
+id: cl-relation-semantics-20260929
+title: Decidir semântica de atualização temporal de claims
+type: subtask
+status: blocked
+priority: medium
 start: ""
 due: ""
 progress: 20
-assignees: ["[[pedro cezar]]"]
-tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - knowledge
+  - dados
+  - extracao
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["cl-real-knowledge-batch-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T15:32:00-03:00"
+dependencies:
+  - "[[03b-materializar-lote-real-com-evidencias|Materializar lote real autorizado com evidências]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T15:32:00-03:00
 ---
 
 # Decidir semântica de atualização temporal de claims

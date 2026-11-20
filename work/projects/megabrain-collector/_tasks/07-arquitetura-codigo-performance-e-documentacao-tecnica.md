@@ -1,21 +1,30 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: ""
-id: "cl-architecture-code-performance-20260929"
-title: "P2 — Reauditar arquitetura, código morto e gargalos com evidência atual"
-type: "task"
-status: "blocked"
-priority: "medium"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId:
+id: cl-architecture-code-performance-20260929
+title: P2 — Reauditar arquitetura, código morto e gargalos com evidência atual
+type: task
+status: blocked
+priority: medium
 start: ""
 due: ""
 progress: 75
-assignees: ["[[pedro cezar]]"]
-tags: ["arquitetura", "performance", "maintainability", "backlog-2026-09-29"]
-subtaskIds: ["cl-refresh-makesure-20260929", "cl-dead-code-cycle-audit-20260929", "cl-worker-performance-audit-20260929", "cl-protect-search-benchmark-20260929"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - arquitetura
+  - performance
+  - maintainability
+  - backlog-2026-09-29
+subtaskIds:
+  - "[[07a-atualizar-makesure-e-diagramas-do-codigo|Atualizar Makesure/C4 a partir do código e do runtime atuais]]"
+  - "[[07b-auditar-codigo-morto-ciclos-e-rotas-legadas|Auditar ciclos, código morto e rotas legadas atuais]]"
+  - "[[07c-medir-workers-e-performance-de-banco|Medir gargalos de workers, filas e banco]]"
+  - "[[07d-proteger-benchmark-de-busca|Remover benchmark sintético que gravava no banco]]"
 dependencies: []
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-02T13:26:00-03:00"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-02T13:26:00-03:00
 ---
 
 # P2 — Reauditar arquitetura, código morto e gargalos com evidência atual

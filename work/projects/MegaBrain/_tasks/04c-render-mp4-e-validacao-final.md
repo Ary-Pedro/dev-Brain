@@ -1,21 +1,28 @@
 ---
 pm-task: true
-projectId: "344gtwckmtvrno5c"
-parentId: "mb-audiovisual-mp4-20260929"
-id: "mb-final-render-validation-20260929"
-title: "Renderizar e inspecionar MP4 final real"
-type: "subtask"
-status: "blocked"
-priority: "high"
+projectId: "[[work/projects/MegaBrain/MegaBrain|MegaBrain]]"
+parentId: "[[04-producao-audiovisual-ate-mp4|P1 — Fechar produção audiovisual real até MP4 validado]]"
+id: mb-final-render-validation-20260929
+title: Renderizar e inspecionar MP4 final real
+type: subtask
+status: blocked
+priority: high
 start: ""
 due: ""
 progress: 10
-assignees: ["[[pedro cezar]]"]
-tags: ["video", "midia", "mp4", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - video
+  - midia
+  - mp4
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["mb-scene-media-review-20260929", "mb-approved-real-script-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T23:49:00-03:00"
+dependencies:
+  - "[[04b-midia-por-cena-e-gates-de-producao|Fechar mídia por cena, revisão e invalidação de gates]]"
+  - "[[03c-produzir-um-roteiro-real-aprovado|Concluir uma história real até roteiro aprovado]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-01T23:49:00-03:00
 ---
 
 # Renderizar e inspecionar MP4 final real

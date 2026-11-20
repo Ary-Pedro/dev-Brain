@@ -1,21 +1,31 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-optional-projections-p9-20260929"
-id: "cl-vector-real-benchmark-20260929"
-title: "Benchmark vetorial com conhecimento real autorizado"
-type: "subtask"
-status: "blocked"
-priority: "medium"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[10-projecoes-vetoriais-grafo-cache|P9 — Prototipar projeções opcionais sem tocar a fonte da verdade]]"
+id: cl-vector-real-benchmark-20260929
+title: Benchmark vetorial com conhecimento real autorizado
+type: subtask
+status: blocked
+priority: medium
 start: ""
 due: ""
 progress: 20
-assignees: ["[[pedro cezar]]"]
-tags: ["vector-search", "data-quality", "benchmark", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - vector-search
+  - data-quality
+  - benchmark
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["cl-real-knowledge-batch-20260929", "cl-human-quality-sample-20260929", "cl-protect-search-benchmark-20260929", "cl-projection-contract-20260929", "cl-migration-backup-rollback-20260929"]
-createdAt: "2026-09-29T13:47:00-03:00"
-updatedAt: "2026-10-02T15:25:00-03:00"
+dependencies:
+  - "[[03b-materializar-lote-real-com-evidencias|Materializar lote real autorizado com evidências]]"
+  - "[[04a-amostrar-e-rotular-conhecimento-real|Amostrar e rotular conhecimento real]]"
+  - "[[07d-proteger-benchmark-de-busca|Remover benchmark sintético que gravava no banco]]"
+  - "[[10a-contrato-de-projecoes-e-selecao-vetorial|Definir contrato, ciclo de vida e opções do protótipo]]"
+  - "[[01b-aplicar-migrations-e-ensaiar-rollback|Aplicar migrations aditivas e ensaiar backup/restore/rollback]]"
+createdAt: 2026-09-29T13:47:00-03:00
+updatedAt: 2026-10-02T15:25:00-03:00
 ---
 
 # Benchmark vetorial com conhecimento real autorizado

@@ -1,21 +1,28 @@
 ---
 pm-task: true
-projectId: "3pm9jk24mtvrrmkl"
-parentId: "cl-knowledge-pipeline-20260929"
-id: "cl-extractor-status-reconcile-20260929"
-title: "Reconciliar estado de extractor, worker e documentação"
-type: "subtask"
-status: "done"
-priority: "high"
-start: "2026-09-30"
+projectId: "[[megabrain-collector|megabrain-collector]]"
+parentId: "[[p1-—-provar-pipeline-real-de-documento-para-conhecimento-aud|P1 — Provar pipeline real de documento para conhecimento auditável]]"
+id: cl-extractor-status-reconcile-20260929
+title: Reconciliar estado de extractor, worker e documentação
+type: subtask
+status: done
+priority: high
+start: 2026-09-30
 due: ""
 progress: 100
-assignees: ["[[pedro cezar]]"]
-tags: ["knowledge", "dados", "extracao", "backlog-2026-09-29"]
+assignees:
+  - "[[pedro cezar]]"
+tags:
+  - knowledge
+  - dados
+  - extracao
+  - backlog-2026-09-29
 subtaskIds: []
-dependencies: ["cl-current-runtime-baseline-20260929", "cl-migration-backup-rollback-20260929"]
-createdAt: "2026-09-29T12:10:00-03:00"
-updatedAt: "2026-10-01T02:10:00-03:00"
+dependencies:
+  - "[[01a-levantar-runtime-e-banco-atuais|Levantar runtime e banco reais em modo seguro]]"
+  - "[[01b-aplicar-migrations-e-ensaiar-rollback|Aplicar migrations aditivas e ensaiar backup/restore/rollback]]"
+createdAt: 2026-09-29T12:10:00-03:00
+updatedAt: 2026-10-01T02:10:00-03:00
 ---
 
 # Reconciliar estado de extractor, worker e documentação
