@@ -98,3 +98,5 @@ Ver [[routing]] · [[_strategy]] · daily em `daily/`.
 | [[python-wheel-assets-sysconfig]] | pyproject, wheel, package-data, data-files, sysconfig, setuptools, cross-platform |
 | [[saida-estruturada-prefixo-progresso]] | scanner, stdout, json, exit-code, progresso, bandit, findings |
 | [[tarefa-concluida-nao-descreve-integracao]] | erp, integracao, bling, omie, tarefa concluida, evidencia |
+
+| [[next-lcp-conteudo-inicial-oculto|Conteúdo inicial oculto e LCP]] | LCP, animação, opacidade, hidratação |

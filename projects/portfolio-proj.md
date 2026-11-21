@@ -29,11 +29,11 @@ Site de portfólio profissional que apresenta o perfil, as tecnologias e os proj
 ## Contexto confirmado
 
 - Repositório: `D:/Usuarios/KzAryan/Documents/programar/Portfolio`.
-- Next.js 15, React 19, TypeScript e Tailwind CSS 3, conforme `package.json`.
+- Next.js 16, React 19, TypeScript e Tailwind CSS 3, conforme `package.json`.
 - Entradas e componentes: `app/`, `components/`, `hooks/`, `lib/` e `public/`.
-- Scripts disponíveis: `npm run dev`, `npm run build`, `npm start` e `npm run lint`.
-- Imagens WebP versionadas em `public/images/projetos/v1/`; o cache imutável é configurado em `next.config.mjs` e cada alteração exige novo caminho de versão.
-- O build verifica TypeScript; a instalação do lockfile existente exige `npm ci --legacy-peer-deps` devido a um conflito de peer dependencies.
+- Scripts disponíveis: `npm run dev`, `npm run build` e `npm start`.
+- Imagens WebP versionadas em `public/images/projetos/v2/` (com v1 preservada); o cache imutável é configurado em `next.config.mjs` e cada alteração exige novo caminho de versão.
+- O build verifica TypeScript; `npm ci --dry-run` passou sem `--legacy-peer-deps` após atualização de dependências. O projeto não tem lint configurado.
 - Grafo local do código: [[portfolio-grafo]], gerado com extração AST antes desta atualização; pode estar desatualizado e não inclui análise semântica de documentos ou imagens.
 
 ## Ao trabalhar
