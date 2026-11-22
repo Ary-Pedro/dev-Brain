@@ -21,3 +21,4 @@ keywords: [LCP, framer-motion, opacity, renderização, performance]
 **Solução:** tornar o conteúdo principal visível no HTML inicial e preservar animações nas interações e seções posteriores.
 **Limites:** resultados dependem do navegador, CPU, rede e execução; comparar medições em condições equivalentes e não tratá-las como dados de usuários reais.
 **Visto em:** [[daily/2026-11-20]].
+**Medição adicional:** inicializar o navegador antes da amostra e desativar o cache evita confundir o tempo de abertura de um processo frio com o tempo de resposta do servidor. Comparar sempre condições equivalentes; veja [[daily/2026-11-21]].

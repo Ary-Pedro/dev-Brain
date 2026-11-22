@@ -1,4 +1,4 @@
----
+﻿---
 type: project
 project: Portfolio
 scope: portfolio
@@ -13,7 +13,7 @@ token_weight: baixo
 source: human+repository
 audience: ai
 confidence: high
-last_verified: 2026-11-20
+last_verified: 2026-11-22
 token_policy: summary-first
 tags: [project, portfolio, nextjs, react]
 operational_project: "[[work/projects/Portfolio/Portfolio]]"
@@ -32,7 +32,8 @@ Site de portfólio profissional que apresenta o perfil, as tecnologias e os proj
 - Next.js 16, React 19, TypeScript e Tailwind CSS 3, conforme `package.json`.
 - Entradas e componentes: `app/`, `components/`, `hooks/`, `lib/` e `public/`.
 - Scripts disponíveis: `npm run dev`, `npm run build` e `npm start`.
-- Imagens WebP versionadas em `public/images/projetos/v2/` (com v1 preservada); o cache imutável é configurado em `next.config.mjs` e cada alteração exige novo caminho de versão.
+- O catálogo em `lib/projects.ts` tem 39 cards agrupados por experiência profissional, projetos autônomos, pessoais/práticos e acadêmicos; ordena períodos conhecidos e permite ajustar a posição de cards relacionados; um projeto acadêmico fixado aparece primeiro dentro do seu grupo.
+- Imagens versionadas em `public/images/projetos/v1/`, `v2/` e `v3/`; o cache imutável é configurado em `next.config.mjs` e cada alteração exige novo caminho de versão.
 - O build verifica TypeScript; `npm ci --dry-run` passou sem `--legacy-peer-deps` após atualização de dependências. O projeto não tem lint configurado.
 - Grafo local do código: [[portfolio-grafo]], gerado com extração AST antes desta atualização; pode estar desatualizado e não inclui análise semântica de documentos ou imagens.
 
