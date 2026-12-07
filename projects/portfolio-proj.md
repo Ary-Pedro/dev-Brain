@@ -35,6 +35,7 @@ Site de portfólio profissional que apresenta o perfil, as tecnologias e os proj
 - O catálogo em `lib/projects.ts` tem 39 cards agrupados por experiência profissional, projetos autônomos, pessoais/práticos e acadêmicos; ordena períodos conhecidos e permite ajustar a posição de cards relacionados; um projeto acadêmico fixado aparece primeiro dentro do seu grupo.
 - Imagens versionadas em `public/images/projetos/v1/`, `v2/` e `v3/`; o cache imutável é configurado em `next.config.mjs` e cada alteração exige novo caminho de versão.
 - O build verifica TypeScript; `npm ci --dry-run` passou sem `--legacy-peer-deps` após atualização de dependências. O projeto não tem lint configurado.
+- Idiomas: português brasileiro, inglês, espanhol e chinês simplificado com seletor no cabeçalho; traduções estáticas em `lib/translations.json`, escolha no navegador e busca sobre textos traduzidos. As traduções automáticas ainda precisam de revisão linguística.
 - Grafo local do código: [[portfolio-grafo]], gerado com extração AST antes desta atualização; pode estar desatualizado e não inclui análise semântica de documentos ou imagens.
 
 ## Ao trabalhar
