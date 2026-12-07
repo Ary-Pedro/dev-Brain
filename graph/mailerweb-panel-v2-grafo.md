@@ -20,23 +20,23 @@ aliases: [mailerweb-panel-v2-graph]
 
 ## Módulos (comunidades, nomeadas pela pasta dominante)
 
-| Módulo | Nós | Pastas | Exemplos |
-|--------|-----|--------|----------|
-| **apps/integrations** | 440 | apps/integrations (127), apps/ai_engine (112), apps/metrics (59) | `TenantsClient`, `IsTenantUser`, `APIView`, `IsTenantAdmin` |
-| **frontend** | 382 | frontend (382) | `useToast()`, `useConfirm()`, `useAuth()`, `ConfirmDialog.jsx` |
-| **apps/webhooks** | 370 | apps/webhooks (95), apps/billing (93), apps/core (69) | `ContactsClient`, `MessagingClient`, `ChatClient`, `AccountsClient` |
-| **apps/automations** | 365 | apps/automations (61), apps/crm (39), apps/accounts (36) | `.reverse()`, `TestCRMViews`, `test_admin_contacts_views.py`, `ManualTaskViewSetTests` |
-| **apps/messaging** | 340 | apps/messaging (108), apps/contacts (72), apps/webhooks (39) | `EventBus`, `BillingClient`, `TenantBaseModel`, `AIClient` |
-| **frontend** | 325 | frontend (325) | `campaigns.js`, `WaTemplateFormModal.jsx`, `ABTestBuilder.jsx`, `CampaignReport.jsx` |
-| **apps/igaming** | 270 | apps/igaming (63), apps/ai_engine (32), apps/integrations (29) | `TenantFactory()`, `ContactFactory()`, `ResellerFactory()`, `InstanceFactory()` |
-| **frontend** | 239 | frontend (239) | `index.js`, `Modal.jsx`, `Modal()`, `LoadingState.jsx` |
-| **apps/accounts** | 171 | apps/accounts (111), apps/messaging (13), apps/community (11) | `UserFactory()`, `AdminUserFactory()`, `TestUserAPI`, `initialize_default_roles()` |
-| **apps/contacts** | 168 | apps/contacts (81), apps/chat (26), apps/crm (26) | `APITestCase`, `ContactViewSetMixin`, `test_contact_actions.py`, `PipelineActionTest` |
-| **apps/automations** | 166 | apps/automations (30), apps/campaigns (27), apps/contacts (25) | `TestCase`, `TestTenantIsolationClients`, `ABTestingServiceTests`, `ABQuotaValidationTests` |
-| **frontend** | 164 | frontend (164) | `ContactDetailModal.jsx`, `AdminClientsPage.jsx`, `ContactsTab.jsx`, `index.js` |
-| **frontend** | 163 | frontend (163) | `client.js`, `admin.js`, `adminApi`, `AdminHelpdeskPage.jsx` |
-| **frontend** | 159 | frontend (159) | `api`, `media.js`, `NodePropertiesPanel.jsx`, `mediaApi` |
-| **apps/affiliates** | 155 | apps/affiliates (152), apps/accounts (3) | `Affiliate`, `AffiliateProgram`, `Referral`, `Commission` |
+| Módulo                | Nós | Pastas                                                           | Exemplos                                                                                    |
+| --------------------- | --- | ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| **apps/integrations** | 440 | apps/integrations (127), apps/ai_engine (112), apps/metrics (59) | `TenantsClient`, `IsTenantUser`, `APIView`, `IsTenantAdmin`                                 |
+| **frontend**          | 382 | frontend (382)                                                   | `useToast()`, `useConfirm()`, `useAuth()`, `ConfirmDialog.jsx`                              |
+| **apps/webhooks**     | 370 | apps/webhooks (95), apps/billing (93), apps/core (69)            | `ContactsClient`, `MessagingClient`, `ChatClient`, `AccountsClient`                         |
+| **apps/automations**  | 365 | apps/automations (61), apps/crm (39), apps/accounts (36)         | `.reverse()`, `TestCRMViews`, `test_admin_contacts_views.py`, `ManualTaskViewSetTests`      |
+| **apps/messaging**    | 340 | apps/messaging (108), apps/contacts (72), apps/webhooks (39)     | `EventBus`, `BillingClient`, `TenantBaseModel`, `AIClient`                                  |
+| **frontend**          | 325 | frontend (325)                                                   | `campaigns.js`, `WaTemplateFormModal.jsx`, `ABTestBuilder.jsx`, `CampaignReport.jsx`        |
+| **apps/igaming**      | 270 | apps/igaming (63), apps/ai_engine (32), apps/integrations (29)   | `TenantFactory()`, `ContactFactory()`, `ResellerFactory()`, `InstanceFactory()`             |
+| **frontend**          | 239 | frontend (239)                                                   | `index.js`, `Modal.jsx`, `Modal()`, `LoadingState.jsx`                                      |
+| **apps/accounts**     | 171 | apps/accounts (111), apps/messaging (13), apps/community (11)    | `UserFactory()`, `AdminUserFactory()`, `TestUserAPI`, `initialize_default_roles()`          |
+| **apps/contacts**     | 168 | apps/contacts (81), apps/chat (26), apps/crm (26)                | `APITestCase`, `ContactViewSetMixin`, `test_contact_actions.py`, `PipelineActionTest`       |
+| **apps/automations**  | 166 | apps/automations (30), apps/campaigns (27), apps/contacts (25)   | `TestCase`, `TestTenantIsolationClients`, `ABTestingServiceTests`, `ABQuotaValidationTests` |
+| **frontend**          | 164 | frontend (164)                                                   | `ContactDetailModal.jsx`, `AdminClientsPage.jsx`, `ContactsTab.jsx`, `index.js`             |
+| **frontend**          | 163 | frontend (163)                                                   | `client.js`, `admin.js`, `adminApi`, `AdminHelpdeskPage.jsx`                                |
+| **frontend**          | 159 | frontend (159)                                                   | `api`, `media.js`, `NodePropertiesPanel.jsx`, `mediaApi`                                    |
+| **apps/affiliates**   | 155 | apps/affiliates (152), apps/accounts (3)                         | `Affiliate`, `AffiliateProgram`, `Referral`, `Commission`                                   |
 
 ## Hubs (god nodes — maior conectividade)
 
