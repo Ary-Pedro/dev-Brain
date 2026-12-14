@@ -54,3 +54,9 @@ ports:
 ## Visto em: [[daily/2026-06-19]]
 
 Ex.: o frontend do mailerweb ocupava a porta 3001.
+
+## Exemplo adicional — porta configurada por ambiente
+
+Quando o Compose já parametriza a porta publicada, primeiro identifique o listener local (em Windows, `Get-NetTCPConnection -State Listen`) e escolha outra porta livre. Altere somente a variável no `.env` local ignorado, valide a composição com o mesmo projeto/arquivos e confira o binding renderizado antes de iniciar. Preserve a porta interna do container e limite o publish a loopback quando o serviço for local.
+
+Exemplo confirmado no projeto `megabrain-collector-vagas` em 2026-12-10: relay WSL ocupava `127.0.0.1:8021` e `:8090`; trocar somente `.env` para API 8022/dashboard 8091 liberou o rebuild sem parar o relay. Evidência em `daily/2026-12-10`.

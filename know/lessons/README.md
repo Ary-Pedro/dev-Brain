@@ -100,3 +100,5 @@ Ver [[routing]] · [[_strategy]] · daily em `daily/`.
 | [[tarefa-concluida-nao-descreve-integracao]] | erp, integracao, bling, omie, tarefa concluida, evidencia |
 
 | [[next-lcp-conteudo-inicial-oculto|Conteúdo inicial oculto e LCP]] | LCP, animação, opacidade, hidratação |
+
+| [[filtro-relevancia-termo-generico-boilerplate|Termos genéricos de descrição contaminam filtros de relevância]] | search, relevância, filtro de área, boilerplate, termo genérico, substring, vaga |
