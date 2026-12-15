@@ -494,3 +494,11 @@ Um run de cinco consultas aprovadas concluiu, mas duas vagas ficaram pendentes p
 
 ## Retomada e pausa para reinicio (2026-12-14 17:59 BRT)
 A129-01.3.12 foi validada apos rebuild limitado: preview UI recusou a raiz `api.lever.co/v0/postings` (`rejected_query_scope`) e aprovou `api.lever.co/v0/postings/britecore` (1/1), sem run. Limite: a policy permite qualquer slug sob `/v0/postings`, nao e especifica de BriteCore. Run controlado `11dbe115-3af3-4974-b432-c1d23505a47d` encontrou somente vaga conhecida (`duplicate`), sem fetch novo ou vaga valida; JSON v1/v2 e XLSX alinharam o ID, workbook cinco abas, datas/status conferidos; SQL pos-run indicou zero runs/leases e browser/contexto fechados. QA independente confirmou. TODO `megabrain-collector-vagas/TODO-vagas.md`: 893 itens, 764 concluidos e 129 abertos; gates de coleta publica positiva e preview cache/leases continuam abertos. Nenhuma nova coleta prevista antes da pausa.
+
+
+## Retomada e exports verificados (2026-12-14 21:20 BRT)
+
+- Branch `megabrain-collector-vagas`; commits `9e0790fed28f10d41d989ddfbee227f817ed9c4c` e `9003695` foram enviados para `origin/megabrain-collector-vagas`; TODO e subitem T169.8.37 estao publicados.
+- Preview de cache/lease por consulta e UI foram implementados; nove self-checks offline passaram em paralelo dentro do container existente. Docker Compose manteve cinco servicos saudaveis; API/dashboard health 200.
+- Run Oowlish `80eb4ff3-7f91-49ef-820c-1e9a4dff6c93`: uma consulta aprovada, um hit ja conhecido (`duplicate`), nenhuma vaga nova; detalhe e JSON v1/v2 individual passaram schema. Downloads JSON v2 e XLSX pelo dashboard tiveram um ID comum, cinco abas, data de coleta e paridade de candidatura. Status permaneceu `desconhecida`, data null; nenhum PATCH de candidatura.
+- `T169.8.37` registra somente esse recorte. Selecao/revalidacao nao exercitada; T162.3 e macro T169.8 continuam abertos. Evidencia sanitizada em `artifacts/qa-vacancies/live-lever-oowlish-backend-20261214/completion.json`; arquivos de saida estao em `exports/`, ignorados pelo Git.
