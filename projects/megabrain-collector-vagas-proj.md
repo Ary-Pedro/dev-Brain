@@ -507,3 +507,13 @@ A129-01.3.12 foi validada apos rebuild limitado: preview UI recusou a raiz `api.
 ## Atualizacao verificada - 2026-12-14 22:13 BRT
 
 Commit `1a57611` foi enviado para `origin/megabrain-collector-vagas`. Rebuild seletivo da API terminou com sucesso; API readiness e dashboard health responderam 200, e os cinco servicos Compose do projeto estavam ativos. Os 10 self-checks offline passaram em quatro workers. Export real do run Oowlish `80eb4ff3-7f91-49ef-820c-1e9a4dff6c93`: JSON v2 e XLSX com um ID igual, `data_coleta` presente, candidatura `desconhecida` e data nula; workbook com cinco abas. O hit era duplicata existente, sem vaga nova. A129-02.2.2 provou idempotencia, uma unica extracao concorrente e isolamento de owner com fixtures em DB QA descartavel; isso nao fecha coleta publica nova. TODO atual: 901 caixas (777 concluidas, 124 abertas). T16/T169.8, imagem positiva e login/Try connect seguem pendentes. GPU nao usada: nao ha etapa GPU neste fluxo.
+
+## MegaBrain Collector Vagas - lote multi-fonte e export (2026-12-14 23:00 BRT)
+
+- Um unico run `7625c266-c7db-4c39-8139-bef65e213a08` concluiu 40/40 consultas aprovadas em oito escopos, cinco familias, `contact_variants=false`, limite de dez hits por consulta e concorrencia de fetch 5. Resultado: 23 hits, 22 duplicatas e uma leitura publica completa; dez linhas projetadas (nove pendentes, uma fora do escopo), uma nova unica e zero novas validas.
+- JSON v2 e XLSX filtrados tiveram os mesmos dez IDs, sem repeticoes; XLSX abriu com cinco abas. Artefatos locais em `megabrain-collector-vagas/artifacts/qa-vacancies/massive-moderate-7625c266-c7db-4c39-8139-bef65e213a08/`. Sem autenticacao, follow, bypass ou candidatura. T162.3 e T169.8 macro seguem abertos por falta de vaga nova valida e prova de cobertura; API nao lista leases globais.
+- Docker: cinco servicos ativos; API, dashboard, PostgreSQL e SearXNG healthy. README atualizado de nove para onze self-checks; a validacao 11/11 pertence ao rebuild anterior. GPU nao usada: coleta, parse e export nao tem etapa GPU. TODO: 915 (790 concluidas, 125 abertas). Commit/push ainda pendentes no momento do registro.
+
+## Commit e push confirmados - 2026-12-14 23:12 BRT
+
+O checkout `megabrain-collector-vagas` foi commitado no `7d395af` e enviado a `origin/megabrain-collector-vagas`; `git ls-remote` confirmou o mesmo hash e o working tree ficou limpo. API `/health/ready` respondeu `ready`, dashboard `/health` respondeu `ok`, e os cinco servicos Compose permaneceram ativos (quatro healthy; selective-browser sem healthcheck).
