@@ -517,3 +517,9 @@ Commit `1a57611` foi enviado para `origin/megabrain-collector-vagas`. Rebuild se
 ## Commit e push confirmados - 2026-12-14 23:12 BRT
 
 O checkout `megabrain-collector-vagas` foi commitado no `7d395af` e enviado a `origin/megabrain-collector-vagas`; `git ls-remote` confirmou o mesmo hash e o working tree ficou limpo. API `/health/ready` respondeu `ready`, dashboard `/health` respondeu `ok`, e os cinco servicos Compose permaneceram ativos (quatro healthy; selective-browser sem healthcheck).
+
+## Ajuste de classifica??o a partir do an?ncio real (2026-12-14 23:21 BRT)
+
+O XLSX/JSON do run `7625c266-c7db-4c39-8139-bef65e213a08` mostrou `Senior Java Engineer (AWS & Microservices)` sem ?rea/perfil apesar das tags Java/Spring. A regra ROLE_TITLE n?o reconhecia esse t?tulo e, mesmo ap?s reconhecer o perfil, sinais AWS no t?tulo produziam OUTRAS. O c?digo agora reconhece Java Engineer/Engenheiro Java e prioriza a regra Backend. Rebuild seletivo e readiness 200; diagn?stico focal no container com t?tulo/tags reais retornou BACKEND_LINGUAGENS/DEV_JAVA. N?o rodei su?te nem fiz nova coleta. Persist?ncia da classifica??o continua pendente pela janela de 24 h da revalida??o normal. TODO 918/791/127; T171.7.9 permanece aberto.
+
+Atualizacao final 2026-12-14 23:23 BRT: parser Java Engineer foi commitado em `a9784e0` e enviado a `origin/megabrain-collector-vagas`; hash remoto confirmado e checkout limpo.
